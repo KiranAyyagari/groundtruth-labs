@@ -1,0 +1,198 @@
+{
+ "id": "gt-0089",
+ "seed": "7:89",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "hospital",
+ "template": "stack_total",
+ "reasoning": "aggregation",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "What is the total admissions for Orthopedics (all series combined), in patients?",
+ "answer": 108,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 6,
+ "space": {
+  "lo": 0,
+  "hi": 160
+ },
+ "derivation": "37 + 49 + 22 = 108",
+ "params": {
+  "c": "Orthopedics",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Orthopedics",
+   "Pediatrics",
+   "Oncology",
+   "Surgery",
+   "Neurology"
+  ],
+  "series": [
+   "Inpatient",
+   "Outpatient",
+   "Transfers"
+  ],
+  "values": {
+   "Inpatient": [
+    37,
+    44,
+    15,
+    32,
+    25
+   ],
+   "Outpatient": [
+    49,
+    39,
+    20,
+    54,
+    25
+   ],
+   "Transfers": [
+    22,
+    58,
+    16,
+    33,
+    48
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#B279A2",
+    "#54A24B",
+    "#E45756",
+    "#9D755D",
+    "#F58518",
+    "#4C78A8"
+   ],
+   "fontsize": 10,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 180
+  }
+ },
+ "spec_sha": "7239053636f0c64ac7f60c37b4ac5a09e073ed6bb9b6064a3ee85876bd074c45",
+ "evidence": [
+  "bar:Inpatient:Orthopedics",
+  "bar:Outpatient:Orthopedics",
+  "bar:Transfers:Orthopedics"
+ ],
+ "highlight": [
+  "bar:Inpatient:Orthopedics",
+  "bar:Outpatient:Orthopedics",
+  "bar:Transfers:Orthopedics"
+ ],
+ "highlight_boxes": [
+  [
+   121.0,
+   352.1,
+   196.9,
+   432.0
+  ],
+  [
+   121.0,
+   246.2,
+   196.9,
+   352.1
+  ],
+  [
+   121.0,
+   198.7,
+   196.9,
+   246.2
+  ]
+ ],
+ "twin": {
+  "answer": 127,
+  "derivation": "37 + 29 + 61 = 127",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Orthopedics",
+    "Pediatrics",
+    "Oncology",
+    "Surgery",
+    "Neurology"
+   ],
+   "series": [
+    "Inpatient",
+    "Outpatient",
+    "Transfers"
+   ],
+   "values": {
+    "Inpatient": [
+     37,
+     44,
+     15,
+     32,
+     25
+    ],
+    "Outpatient": [
+     29,
+     39,
+     20,
+     54,
+     25
+    ],
+    "Transfers": [
+     61,
+     58,
+     16,
+     33,
+     48
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#B279A2",
+     "#54A24B",
+     "#E45756",
+     "#9D755D",
+     "#F58518",
+     "#4C78A8"
+    ],
+    "fontsize": 10,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 180
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

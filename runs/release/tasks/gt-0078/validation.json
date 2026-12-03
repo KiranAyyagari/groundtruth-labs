@@ -1,0 +1,72 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "name": "spec_solver",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "answer": "Jan"
+   }
+  },
+  {
+   "name": "readability",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "tick_overlap": false,
+    "label_overlap": false,
+    "evidence_found": true,
+    "min_evidence_area_px": 38071.3
+   }
+  },
+  {
+   "name": "pixel_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoded_answer": "Jan",
+    "reference": "Jan",
+    "decode_error": {
+     "max_abs_err": 0.706,
+     "mean_abs_err": 0.399,
+     "missing": 0
+    }
+   }
+  },
+  {
+   "name": "twin_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "twin_reference": "May",
+    "twin_decoded": "May",
+    "answers_differ": true
+   }
+  },
+  {
+   "name": "ablation",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoder_on_ablated": null,
+    "still_correct": false,
+    "chance_level_ok": false
+   }
+  },
+  {
+   "name": "text_leak",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "question": "Which period has the lowest parcels shipped for the Freight series?"
+   }
+  },
+  {
+   "name": "unique",
+   "passed": true,
+   "hard": true,
+   "detail": null
+  }
+ ]
+}

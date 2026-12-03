@@ -1,0 +1,176 @@
+{
+ "id": "gt-0094",
+ "seed": "7:94",
+ "family": "chart",
+ "kind": "line",
+ "theme": "retail",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "By how many $K does Apr exceed Mar for the Footwear series?",
+ "answer": 29,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 8,
+ "space": {
+  "lo": 0,
+  "hi": 175
+ },
+ "derivation": "Apr=114 minus Mar=85 = 29",
+ "params": {
+  "s": "Footwear",
+  "c1": "Apr",
+  "c2": "Mar",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "retail",
+  "period_kind": "period",
+  "title": "Revenue by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Accessories",
+   "Footwear"
+  ],
+  "values": {
+   "Accessories": [
+    123,
+    142,
+    133,
+    42,
+    146
+   ],
+   "Footwear": [
+    46,
+    58,
+    85,
+    114,
+    130
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#4C78A8",
+    "#9D755D",
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#E45756",
+    "#F58518"
+   ],
+   "fontsize": 11,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 285
+  }
+ },
+ "spec_sha": "a16896ac7b7fb05e1e71433654d2e5886d88e233d41ac02704a45ae9ea6841db",
+ "evidence": [
+  "pt:Footwear:Apr",
+  "pt:Footwear:Mar"
+ ],
+ "highlight": [
+  "pt:Footwear:Apr",
+  "pt:Footwear:Mar"
+ ],
+ "highlight_boxes": [
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 48,
+  "derivation": "Apr=86 minus Mar=38 = 48",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "retail",
+   "period_kind": "period",
+   "title": "Revenue by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Accessories",
+    "Footwear"
+   ],
+   "values": {
+    "Accessories": [
+     123,
+     142,
+     133,
+     42,
+     146
+    ],
+    "Footwear": [
+     46,
+     58,
+     38,
+     86,
+     130
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#4C78A8",
+     "#9D755D",
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#E45756",
+     "#F58518"
+    ],
+    "fontsize": 11,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 285
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

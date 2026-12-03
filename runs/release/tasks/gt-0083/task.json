@@ -1,0 +1,223 @@
+{
+ "id": "gt-0083",
+ "seed": "7:83",
+ "family": "chart",
+ "kind": "line",
+ "theme": "retail",
+ "template": "trend_rise",
+ "reasoning": "trend",
+ "difficulty": 5,
+ "labeled": false,
+ "question": "Between which two consecutive periods did revenue for the Footwear series rise the most?",
+ "answer": "Feb to Mar",
+ "answer_type": "category",
+ "options": [
+  "Jan to Feb",
+  "Feb to Mar",
+  "Mar to Apr",
+  "Apr to May",
+  "May to Jun"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Jan to Feb",
+   "Feb to Mar",
+   "Mar to Apr",
+   "Apr to May",
+   "May to Jun"
+  ]
+ },
+ "derivation": "changes [-40, 54, -44, -7, 45] -> largest rise at Feb to Mar",
+ "params": {
+  "s": "Footwear",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "retail",
+  "period_kind": "period",
+  "title": "Revenue by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "series": [
+   "Apparel",
+   "Footwear"
+  ],
+  "values": {
+   "Apparel": [
+    43,
+    64,
+    82,
+    94,
+    110,
+    132
+   ],
+   "Footwear": [
+    86,
+    46,
+    100,
+    56,
+    49,
+    94
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#F58518",
+    "#E45756",
+    "#4C78A8",
+    "#9D755D"
+   ],
+   "fontsize": 10,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 45
+  }
+ },
+ "spec_sha": "4045b522b0e5bd2fc4cc9a8f49be5a15c08c41fe1de148c0f51f2f916eeb4117",
+ "evidence": [
+  "pt:Footwear:Jan",
+  "pt:Footwear:Feb",
+  "pt:Footwear:Mar",
+  "pt:Footwear:Apr",
+  "pt:Footwear:May",
+  "pt:Footwear:Jun"
+ ],
+ "highlight": [
+  "pt:Footwear:Jan",
+  "pt:Footwear:Feb",
+  "pt:Footwear:Mar",
+  "pt:Footwear:Apr",
+  "pt:Footwear:May",
+  "pt:Footwear:Jun"
+ ],
+ "highlight_boxes": [
+  [
+   90.6,
+   86.4,
+   182.4,
+   432.0
+  ],
+  [
+   192.6,
+   86.4,
+   284.4,
+   432.0
+  ],
+  [
+   294.6,
+   86.4,
+   386.4,
+   432.0
+  ],
+  [
+   396.6,
+   86.4,
+   488.4,
+   432.0
+  ],
+  [
+   498.6,
+   86.4,
+   590.4,
+   432.0
+  ],
+  [
+   600.6,
+   86.4,
+   692.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Apr to May",
+  "derivation": "changes [-40, -17, 27, 73, -35] -> largest rise at Apr to May",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "retail",
+   "period_kind": "period",
+   "title": "Revenue by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    "Apparel",
+    "Footwear"
+   ],
+   "values": {
+    "Apparel": [
+     43,
+     64,
+     82,
+     94,
+     110,
+     132
+    ],
+    "Footwear": [
+     86,
+     46,
+     29,
+     56,
+     129,
+     94
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#F58518",
+     "#E45756",
+     "#4C78A8",
+     "#9D755D"
+    ],
+    "fontsize": 10,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 45
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

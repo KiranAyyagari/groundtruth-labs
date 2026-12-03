@@ -1,0 +1,181 @@
+{
+ "id": "gt-0070",
+ "seed": "7:70",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "hospital",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": false,
+ "question": "Comparing Orthopedics with Pediatrics for the Inpatient series, which has the greater admissions?",
+ "answer": "Orthopedics",
+ "answer_type": "category",
+ "options": [
+  "Orthopedics",
+  "Pediatrics"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Orthopedics",
+   "Pediatrics"
+  ]
+ },
+ "derivation": "Orthopedics=44, Pediatrics=38 -> Orthopedics",
+ "params": {
+  "s": "Inpatient",
+  "c1": "Orthopedics",
+  "c2": "Pediatrics",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Surgery",
+   "Orthopedics",
+   "Oncology",
+   "Emergency",
+   "Pediatrics"
+  ],
+  "series": [
+   "Inpatient",
+   "Transfers"
+  ],
+  "values": {
+   "Inpatient": [
+    28,
+    44,
+    20,
+    58,
+    38
+   ],
+   "Transfers": [
+    28,
+    44,
+    41,
+    51,
+    10
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#F58518",
+    "#E45756",
+    "#9D755D",
+    "#4C78A8"
+   ],
+   "fontsize": 11,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 90
+  }
+ },
+ "spec_sha": "8c7667842f2f1b49025e19e53ad92f66851a7118e87fec1f4760f29cf5499327",
+ "evidence": [
+  "bar:Inpatient:Orthopedics",
+  "bar:Inpatient:Pediatrics"
+ ],
+ "highlight": [
+  "bar:Inpatient:Orthopedics",
+  "bar:Inpatient:Pediatrics"
+ ],
+ "highlight_boxes": [
+  [
+   243.4,
+   323.4,
+   319.3,
+   432.0
+  ],
+  [
+   610.6,
+   338.2,
+   686.5,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Pediatrics",
+  "derivation": "Orthopedics=33, Pediatrics=40 -> Pediatrics",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Surgery",
+    "Orthopedics",
+    "Oncology",
+    "Emergency",
+    "Pediatrics"
+   ],
+   "series": [
+    "Inpatient",
+    "Transfers"
+   ],
+   "values": {
+    "Inpatient": [
+     28,
+     33,
+     20,
+     58,
+     40
+    ],
+    "Transfers": [
+     28,
+     44,
+     41,
+     51,
+     10
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#F58518",
+     "#E45756",
+     "#9D755D",
+     "#4C78A8"
+    ],
+    "fontsize": 11,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 90
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

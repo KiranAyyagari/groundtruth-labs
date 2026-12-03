@@ -1,0 +1,196 @@
+{
+ "id": "gt-0044",
+ "seed": "7:44",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "logistics",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Add the values of Denver and Chicago for the Ground series. What do you get?",
+ "answer": 92,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 8,
+ "space": {
+  "lo": 0,
+  "hi": 175
+ },
+ "derivation": "Denver=19 + Chicago=73 = 92",
+ "params": {
+  "s": "Ground",
+  "c1": "Denver",
+  "c2": "Chicago",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Boston",
+   "Denver",
+   "Gary",
+   "Chicago"
+  ],
+  "series": [
+   "Ground",
+   "Air",
+   "Freight"
+  ],
+  "values": {
+   "Ground": [
+    49,
+    19,
+    62,
+    73
+   ],
+   "Air": [
+    52,
+    37,
+    15,
+    43
+   ],
+   "Freight": [
+    36,
+    67,
+    15,
+    28
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#72B7B2",
+    "#9D755D",
+    "#54A24B",
+    "#B279A2",
+    "#4C78A8",
+    "#F58518"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 180
+  }
+ },
+ "spec_sha": "b5ca2323fc29ab807c5ceba3214b2ae39c38e33e5ff861f35bc873de96c70a01",
+ "evidence": [
+  "bar:Ground:Denver",
+  "bar:Ground:Chicago"
+ ],
+ "highlight": [
+  "bar:Ground:Denver",
+  "bar:Ground:Chicago"
+ ],
+ "highlight_boxes": [
+  [
+   282.9,
+   394.5,
+   377.7,
+   432.0
+  ],
+  [
+   321.3,
+   407.0,
+   339.3,
+   419.5
+  ],
+  [
+   588.9,
+   287.8,
+   683.7,
+   432.0
+  ],
+  [
+   627.3,
+   353.7,
+   645.3,
+   366.2
+  ]
+ ],
+ "twin": {
+  "answer": 46,
+  "derivation": "Denver=15 + Chicago=31 = 46",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Boston",
+    "Denver",
+    "Gary",
+    "Chicago"
+   ],
+   "series": [
+    "Ground",
+    "Air",
+    "Freight"
+   ],
+   "values": {
+    "Ground": [
+     49,
+     15,
+     62,
+     31
+    ],
+    "Air": [
+     52,
+     37,
+     15,
+     43
+    ],
+    "Freight": [
+     36,
+     67,
+     15,
+     28
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#72B7B2",
+     "#9D755D",
+     "#54A24B",
+     "#B279A2",
+     "#4C78A8",
+     "#F58518"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 180
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "faults": {
+  "wrong_answer": {
+   "n": 96,
+   "detected": 96,
+   "note": "",
+   "rate": 1.0
+  },
+  "stale_image": {
+   "n": 96,
+   "detected": 96,
+   "note": "",
+   "rate": 1.0
+  },
+  "redacted_image": {
+   "n": 84,
+   "detected": 84,
+   "note": "binary yes/no and two-option questions excluded (50% chance by construction)",
+   "rate": 1.0
+  },
+  "thin_margin": {
+   "n": 26,
+   "detected": 26,
+   "note": "applies to compare, extremum, threshold_count",
+   "rate": 1.0
+  }
+ },
+ "undetected": []
+}

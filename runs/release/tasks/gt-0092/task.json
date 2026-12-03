@@ -1,0 +1,194 @@
+{
+ "id": "gt-0092",
+ "seed": "7:92",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "logistics",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Which depot has the lowest parcels shipped?",
+ "answer": "Chicago",
+ "answer_type": "category",
+ "options": [
+  "Austin",
+  "Eugene",
+  "Fresno",
+  "Chicago",
+  "Denver"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Austin",
+   "Eugene",
+   "Fresno",
+   "Chicago",
+   "Denver"
+  ]
+ },
+ "derivation": "lowest: Chicago=55 (next Denver=75)",
+ "params": {
+  "s": "Total",
+  "mode": "lowest",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Austin",
+   "Eugene",
+   "Fresno",
+   "Chicago",
+   "Denver"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    156,
+    136,
+    142,
+    55,
+    75
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#4C78A8",
+    "#B279A2",
+    "#72B7B2",
+    "#54A24B",
+    "#9D755D",
+    "#E45756",
+    "#F58518"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 165
+  }
+ },
+ "spec_sha": "d180df840e775f01031f560ba57e33fc429a5a52e3e2e1328afcc47a94661f1f",
+ "evidence": [
+  "bar:Total:Austin",
+  "bar:Total:Eugene",
+  "bar:Total:Fresno",
+  "bar:Total:Chicago",
+  "bar:Total:Denver"
+ ],
+ "highlight": [
+  "bar:Total:Austin",
+  "bar:Total:Eugene",
+  "bar:Total:Fresno",
+  "bar:Total:Chicago",
+  "bar:Total:Denver"
+ ],
+ "highlight_boxes": [
+  [
+   130.4,
+   123.9,
+   226.4,
+   432.0
+  ],
+  [
+   285.2,
+   163.4,
+   381.2,
+   432.0
+  ],
+  [
+   440.0,
+   151.6,
+   536.0,
+   432.0
+  ],
+  [
+   594.8,
+   323.4,
+   690.8,
+   432.0
+  ],
+  [
+   749.6,
+   283.9,
+   845.6,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Austin",
+  "derivation": "lowest: Austin=29 (next Chicago=55)",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Austin",
+    "Eugene",
+    "Fresno",
+    "Chicago",
+    "Denver"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     29,
+     136,
+     142,
+     55,
+     75
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#4C78A8",
+     "#B279A2",
+     "#72B7B2",
+     "#54A24B",
+     "#9D755D",
+     "#E45756",
+     "#F58518"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 165
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

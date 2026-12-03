@@ -1,0 +1,195 @@
+{
+ "id": "gt-0080",
+ "seed": "7:80",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "retail",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "Count the regions whose value is greater than 60.",
+ "answer": 5,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 6
+ },
+ "derivation": "values [105, 46, 77, 143, 137, 149], threshold 60 -> 5 above",
+ "params": {
+  "s": "Total",
+  "t": 60,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "Coastal",
+   "Island",
+   "West",
+   "South",
+   "North",
+   "East"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    105,
+    46,
+    77,
+    143,
+    137,
+    149
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#F58518",
+    "#72B7B2",
+    "#B279A2",
+    "#4C78A8",
+    "#54A24B",
+    "#9D755D"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 105
+  }
+ },
+ "spec_sha": "d0c9a4b9ab80ba6280f933e714f8f8a84f1c85f1dd41288edd40b4a65a2888b5",
+ "evidence": [
+  "bar:Total:Coastal",
+  "bar:Total:Island",
+  "bar:Total:West",
+  "bar:Total:South",
+  "bar:Total:North",
+  "bar:Total:East"
+ ],
+ "highlight": [
+  "bar:Total:Coastal",
+  "bar:Total:Island",
+  "bar:Total:West",
+  "bar:Total:South",
+  "bar:Total:North",
+  "bar:Total:East"
+ ],
+ "highlight_boxes": [
+  [
+   122.9,
+   224.6,
+   202.9,
+   432.0
+  ],
+  [
+   251.9,
+   341.2,
+   331.9,
+   432.0
+  ],
+  [
+   380.9,
+   279.9,
+   460.9,
+   432.0
+  ],
+  [
+   509.9,
+   149.6,
+   589.9,
+   432.0
+  ],
+  [
+   638.9,
+   161.4,
+   718.9,
+   432.0
+  ],
+  [
+   767.9,
+   137.7,
+   847.9,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 4,
+  "derivation": "values [24, 46, 77, 143, 137, 149], threshold 60 -> 4 above",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "Coastal",
+    "Island",
+    "West",
+    "South",
+    "North",
+    "East"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     24,
+     46,
+     77,
+     143,
+     137,
+     149
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#F58518",
+     "#72B7B2",
+     "#B279A2",
+     "#4C78A8",
+     "#54A24B",
+     "#9D755D"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 105
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

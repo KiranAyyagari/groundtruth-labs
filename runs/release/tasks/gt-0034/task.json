@@ -1,0 +1,315 @@
+{
+ "id": "gt-0034",
+ "seed": "7:33",
+ "family": "chart",
+ "kind": "line",
+ "theme": "hospital",
+ "template": "cross_count",
+ "reasoning": "counting",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "Count the periods where Transfers beats Outpatient.",
+ "answer": 4,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 5
+ },
+ "derivation": "Transfers=[128, 79, 53, 138, 100] vs Outpatient=[67, 127, 23, 122, 46] -> 4",
+ "params": {
+  "s1": "Transfers",
+  "s2": "Outpatient",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "hospital",
+  "period_kind": "period",
+  "title": "Admissions by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Transfers",
+   "Inpatient",
+   "Outpatient"
+  ],
+  "values": {
+   "Transfers": [
+    128,
+    79,
+    53,
+    138,
+    100
+   ],
+   "Inpatient": [
+    36,
+    51,
+    74,
+    97,
+    125
+   ],
+   "Outpatient": [
+    67,
+    127,
+    23,
+    122,
+    46
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#72B7B2",
+    "#F58518",
+    "#B279A2",
+    "#54A24B",
+    "#9D755D",
+    "#4C78A8"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 90
+  }
+ },
+ "spec_sha": "82a52edb885ab570f30f3aa5768d75f8564ea52cc4e290f03321d48b17689f45",
+ "evidence": [
+  "pt:Transfers:Jan",
+  "pt:Transfers:Feb",
+  "pt:Transfers:Mar",
+  "pt:Transfers:Apr",
+  "pt:Transfers:May",
+  "pt:Outpatient:Jan",
+  "pt:Outpatient:Feb",
+  "pt:Outpatient:Mar",
+  "pt:Outpatient:Apr",
+  "pt:Outpatient:May"
+ ],
+ "highlight": [
+  "pt:Transfers:Jan",
+  "pt:Transfers:Feb",
+  "pt:Transfers:Mar",
+  "pt:Transfers:Apr",
+  "pt:Transfers:May",
+  "pt:Outpatient:Jan",
+  "pt:Outpatient:Feb",
+  "pt:Outpatient:Mar",
+  "pt:Outpatient:Apr",
+  "pt:Outpatient:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   133.2,
+   129.5,
+   160.2,
+   143.4
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   260.1,
+   235.4,
+   278.1,
+   249.3
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   382.5,
+   291.5,
+   400.5,
+   305.4
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   500.4,
+   107.9,
+   527.4,
+   121.8
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   622.8,
+   190.0,
+   649.8,
+   203.9
+  ],
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   137.7,
+   261.3,
+   155.7,
+   275.2
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   255.6,
+   131.7,
+   282.6,
+   145.6
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   382.5,
+   356.3,
+   400.5,
+   370.2
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   500.4,
+   142.5,
+   527.4,
+   156.4
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   627.3,
+   306.7,
+   645.3,
+   320.5
+  ]
+ ],
+ "twin": {
+  "answer": 3,
+  "derivation": "Transfers=[128, 79, 53, 138, 100] vs Outpatient=[67, 127, 101, 73, 46] -> 3",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "hospital",
+   "period_kind": "period",
+   "title": "Admissions by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Transfers",
+    "Inpatient",
+    "Outpatient"
+   ],
+   "values": {
+    "Transfers": [
+     128,
+     79,
+     53,
+     138,
+     100
+    ],
+    "Inpatient": [
+     36,
+     51,
+     74,
+     97,
+     125
+    ],
+    "Outpatient": [
+     67,
+     127,
+     101,
+     73,
+     46
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#72B7B2",
+     "#F58518",
+     "#B279A2",
+     "#54A24B",
+     "#9D755D",
+     "#4C78A8"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 90
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

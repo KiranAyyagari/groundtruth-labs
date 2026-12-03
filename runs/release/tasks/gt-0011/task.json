@@ -1,0 +1,195 @@
+{
+ "id": "gt-0011",
+ "seed": "7:10",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "energy",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Count the slices with a share above 18%.",
+ "answer": 3,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 4
+ },
+ "derivation": "values [30, 23, 12, 35], threshold 18 -> 3 above",
+ "params": {
+  "s": "Share",
+  "t": 18,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "energy",
+  "period_kind": "entity",
+  "title": "Share of output by plant",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Output (GWh)",
+  "legend_title": "Share",
+  "unit": "GWh",
+  "metric": "output",
+  "entity_singular": "plant",
+  "entity_plural": "plants",
+  "categories": [
+   "Birch",
+   "Fjord",
+   "Grove",
+   "Dune"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    30,
+    23,
+    12,
+    35
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#9D755D",
+    "#54A24B",
+    "#72B7B2",
+    "#F58518",
+    "#E45756",
+    "#4C78A8",
+    "#B279A2"
+   ],
+   "fontsize": 10,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 240
+  }
+ },
+ "spec_sha": "3d92ed1e45c54d1074191165a573da3bf5b175fe21ac28b5f6c3f6bf103bef60",
+ "evidence": [
+  "slice:Birch",
+  "slice:Fjord",
+  "slice:Grove",
+  "slice:Dune"
+ ],
+ "highlight": [
+  "slice:Birch",
+  "slice:Fjord",
+  "slice:Grove",
+  "slice:Dune"
+ ],
+ "highlight_boxes": [
+  [
+   124.2,
+   152.4,
+   297.0,
+   430.4
+  ],
+  [
+   152.8,
+   287.2,
+   186.8,
+   301.1
+  ],
+  [
+   181.4,
+   108.0,
+   409.9,
+   280.8
+  ],
+  [
+   278.7,
+   146.0,
+   312.7,
+   159.9
+  ],
+  [
+   297.0,
+   150.0,
+   468.9,
+   280.8
+  ],
+  [
+   393.3,
+   214.6,
+   427.3,
+   228.5
+  ],
+  [
+   210.6,
+   262.7,
+   469.8,
+   453.6
+  ],
+  [
+   349.6,
+   381.1,
+   383.6,
+   395.0
+  ]
+ ],
+ "twin": {
+  "answer": 2,
+  "derivation": "values [30, 9, 12, 49], threshold 18 -> 2 above",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "energy",
+   "period_kind": "entity",
+   "title": "Share of output by plant",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Output (GWh)",
+   "legend_title": "Share",
+   "unit": "GWh",
+   "metric": "output",
+   "entity_singular": "plant",
+   "entity_plural": "plants",
+   "categories": [
+    "Birch",
+    "Fjord",
+    "Grove",
+    "Dune"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     30,
+     9,
+     12,
+     49
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#9D755D",
+     "#54A24B",
+     "#72B7B2",
+     "#F58518",
+     "#E45756",
+     "#4C78A8",
+     "#B279A2"
+    ],
+    "fontsize": 10,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 240
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

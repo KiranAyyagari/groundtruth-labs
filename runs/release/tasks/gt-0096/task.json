@@ -1,0 +1,195 @@
+{
+ "id": "gt-0096",
+ "seed": "7:96",
+ "family": "chart",
+ "kind": "line",
+ "theme": "hospital",
+ "template": "monotonic",
+ "reasoning": "trend",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Is each period higher than the one before for the Outpatient series? Answer yes or no.",
+ "answer": false,
+ "answer_type": "boolean",
+ "options": null,
+ "tolerance": 0,
+ "space": {},
+ "derivation": "changes [50, 26, -64, 93] -> not always rising",
+ "params": {
+  "s": "Outpatient",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "hospital",
+  "period_kind": "period",
+  "title": "Admissions by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25"
+  ],
+  "series": [
+   "Outpatient",
+   "Inpatient"
+  ],
+  "values": {
+   "Outpatient": [
+    25,
+    75,
+    101,
+    37,
+    130
+   ],
+   "Inpatient": [
+    123,
+    93,
+    71,
+    84,
+    46
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#4C78A8",
+    "#E45756",
+    "#F58518",
+    "#9D755D"
+   ],
+   "fontsize": 9,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 120
+  }
+ },
+ "spec_sha": "20b16a9e60a38abcc6d0fa8fca1fca7ea2262dd48bbb23b98a2331288f5b9de1",
+ "evidence": [
+  "pt:Outpatient:Q1 '24",
+  "pt:Outpatient:Q2 '24",
+  "pt:Outpatient:Q3 '24",
+  "pt:Outpatient:Q4 '24",
+  "pt:Outpatient:Q1 '25"
+ ],
+ "highlight": [
+  "pt:Outpatient:Q1 '24",
+  "pt:Outpatient:Q2 '24",
+  "pt:Outpatient:Q3 '24",
+  "pt:Outpatient:Q4 '24",
+  "pt:Outpatient:Q1 '25"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": true,
+  "derivation": "changes [53, 26, 15, 14] -> always rising",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "hospital",
+   "period_kind": "period",
+   "title": "Admissions by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+   ],
+   "series": [
+    "Outpatient",
+    "Inpatient"
+   ],
+   "values": {
+    "Outpatient": [
+     22,
+     75,
+     101,
+     116,
+     130
+    ],
+    "Inpatient": [
+     123,
+     93,
+     71,
+     84,
+     46
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#4C78A8",
+     "#E45756",
+     "#F58518",
+     "#9D755D"
+    ],
+    "fontsize": 9,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 120
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

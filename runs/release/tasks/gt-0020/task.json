@@ -1,0 +1,172 @@
+{
+ "id": "gt-0020",
+ "seed": "7:19",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "logistics",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "What is the difference between Gary and Eugene, in percentage points? (Gary minus Eugene)",
+ "answer": 4,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Gary=19 minus Eugene=15 = 4",
+ "params": {
+  "s": "Share",
+  "c1": "Gary",
+  "c2": "Eugene",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Share of parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Share",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Chicago",
+   "Fresno",
+   "Boston",
+   "Gary",
+   "Eugene"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    24,
+    33,
+    9,
+    19,
+    15
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#72B7B2",
+    "#E45756",
+    "#4C78A8",
+    "#54A24B",
+    "#9D755D",
+    "#F58518",
+    "#B279A2"
+   ],
+   "fontsize": 9,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 300
+  }
+ },
+ "spec_sha": "e20cca09ce866597d519a56eebbc4b047cc2a34e1cbd742a64b25bf9fddc3c8b",
+ "evidence": [
+  "slice:Gary",
+  "slice:Eugene"
+ ],
+ "highlight": [
+  "slice:Gary",
+  "slice:Eugene"
+ ],
+ "highlight_boxes": [
+  [
+   297.0,
+   127.7,
+   469.8,
+   298.9
+  ],
+  [
+   394.2,
+   214.1,
+   425.2,
+   226.6
+  ],
+  [
+   297.0,
+   280.8,
+   468.9,
+   430.4
+  ],
+  [
+   388.7,
+   344.2,
+   419.7,
+   356.7
+  ]
+ ],
+ "twin": {
+  "answer": 22,
+  "derivation": "Gary=37 minus Eugene=15 = 22",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Share of parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Share",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Chicago",
+    "Fresno",
+    "Boston",
+    "Gary",
+    "Eugene"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     6,
+     33,
+     9,
+     37,
+     15
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#72B7B2",
+     "#E45756",
+     "#4C78A8",
+     "#54A24B",
+     "#9D755D",
+     "#F58518",
+     "#B279A2"
+    ],
+    "fontsize": 9,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 300
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "id": "gt-0082",
+ "seed": "7:82",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "logistics",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Read the value of Denver for the Air series from the chart, in thousand.",
+ "answer": 16,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 2,
+ "space": {
+  "lo": 0,
+  "hi": 120
+ },
+ "derivation": "Air[Denver] = 16",
+ "params": {
+  "s": "Air",
+  "c": "Denver",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Boston",
+   "Denver",
+   "Fresno",
+   "Gary",
+   "Eugene",
+   "Chicago"
+  ],
+  "series": [
+   "Air",
+   "Freight"
+  ],
+  "values": {
+   "Air": [
+    21,
+    16,
+    42,
+    71,
+    68,
+    64
+   ],
+   "Freight": [
+    51,
+    45,
+    25,
+    35,
+    38,
+    18
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#9D755D",
+    "#B279A2",
+    "#54A24B",
+    "#F58518",
+    "#E45756",
+    "#4C78A8",
+    "#72B7B2"
+   ],
+   "fontsize": 11,
+   "ymax": 120,
+   "ystep": 20,
+   "startangle": 255
+  }
+ },
+ "spec_sha": "9aca544547579dcba1504f5c5af15c71d4bc3f3d655d3c9078d0c69f4305495e",
+ "evidence": [
+  "bar:Air:Denver"
+ ],
+ "highlight": [
+  "bar:Air:Denver"
+ ],
+ "highlight_boxes": [
+  [
+   217.1,
+   385.9,
+   280.3,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 35,
+  "derivation": "Air[Denver] = 35",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Boston",
+    "Denver",
+    "Fresno",
+    "Gary",
+    "Eugene",
+    "Chicago"
+   ],
+   "series": [
+    "Air",
+    "Freight"
+   ],
+   "values": {
+    "Air": [
+     21,
+     35,
+     42,
+     71,
+     68,
+     64
+    ],
+    "Freight": [
+     51,
+     45,
+     25,
+     35,
+     38,
+     18
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#9D755D",
+     "#B279A2",
+     "#54A24B",
+     "#F58518",
+     "#E45756",
+     "#4C78A8",
+     "#72B7B2"
+    ],
+    "fontsize": 11,
+    "ymax": 120,
+    "ystep": 20,
+    "startangle": 255
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

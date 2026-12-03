@@ -1,0 +1,200 @@
+{
+ "id": "gt-0041",
+ "seed": "7:41",
+ "family": "chart",
+ "kind": "line",
+ "theme": "logistics",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "By how many thousand does Q3 '25 exceed Q1 '25 for the Ground series?",
+ "answer": 24,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 8,
+ "space": {
+  "lo": 0,
+  "hi": 200
+ },
+ "derivation": "Q3 '25=144 minus Q1 '25=120 = 24",
+ "params": {
+  "s": "Ground",
+  "c1": "Q3 '25",
+  "c2": "Q1 '25",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "logistics",
+  "period_kind": "period",
+  "title": "Parcels shipped by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25"
+  ],
+  "series": [
+   "Ground",
+   "Air"
+  ],
+  "values": {
+   "Ground": [
+    53,
+    83,
+    98,
+    112,
+    120,
+    133,
+    144
+   ],
+   "Air": [
+    102,
+    35,
+    42,
+    170,
+    144,
+    69,
+    124
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#F58518",
+    "#B279A2",
+    "#9D755D",
+    "#72B7B2",
+    "#54A24B",
+    "#4C78A8"
+   ],
+   "fontsize": 11,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 210
+  }
+ },
+ "spec_sha": "8d9def6070b58f5b78253fd14020ec57c8f1d0f575a4ea2436f3d0f7074a69fe",
+ "evidence": [
+  "pt:Ground:Q3 '25",
+  "pt:Ground:Q1 '25"
+ ],
+ "highlight": [
+  "pt:Ground:Q3 '25",
+  "pt:Ground:Q1 '25"
+ ],
+ "highlight_boxes": [
+  [
+   614.4,
+   86.4,
+   693.1,
+   432.0
+  ],
+  [
+   640.3,
+   157.2,
+   667.3,
+   171.1
+  ],
+  [
+   439.6,
+   86.4,
+   518.3,
+   432.0
+  ],
+  [
+   465.4,
+   198.7,
+   492.4,
+   212.5
+  ]
+ ],
+ "twin": {
+  "answer": 41,
+  "derivation": "Q3 '25=144 minus Q1 '25=103 = 41",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "logistics",
+   "period_kind": "period",
+   "title": "Parcels shipped by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25",
+    "Q3 '25"
+   ],
+   "series": [
+    "Ground",
+    "Air"
+   ],
+   "values": {
+    "Ground": [
+     53,
+     83,
+     98,
+     112,
+     103,
+     133,
+     144
+    ],
+    "Air": [
+     102,
+     35,
+     42,
+     170,
+     144,
+     69,
+     124
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#F58518",
+     "#B279A2",
+     "#9D755D",
+     "#72B7B2",
+     "#54A24B",
+     "#4C78A8"
+    ],
+    "fontsize": 11,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 210
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

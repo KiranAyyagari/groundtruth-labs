@@ -1,0 +1,172 @@
+{
+ "id": "gt-0047",
+ "seed": "7:47",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "retail",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "By how many $K does East exceed South?",
+ "answer": 56,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 6,
+ "space": {
+  "lo": 0,
+  "hi": 160
+ },
+ "derivation": "East=134 minus South=78 = 56",
+ "params": {
+  "s": "Total",
+  "c1": "East",
+  "c2": "South",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "East",
+   "North",
+   "South",
+   "Coastal",
+   "Central"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    134,
+    114,
+    78,
+    71,
+    57
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#E45756",
+    "#4C78A8",
+    "#B279A2",
+    "#72B7B2",
+    "#54A24B",
+    "#9D755D"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 225
+  }
+ },
+ "spec_sha": "4bad3263042ae69d90c676fde21a1523d01263aa75c29de096e70220e7373022",
+ "evidence": [
+  "bar:Total:East",
+  "bar:Total:South"
+ ],
+ "highlight": [
+  "bar:Total:East",
+  "bar:Total:South"
+ ],
+ "highlight_boxes": [
+  [
+   130.4,
+   142.6,
+   226.4,
+   432.0
+  ],
+  [
+   163.4,
+   123.1,
+   193.4,
+   138.4
+  ],
+  [
+   440.0,
+   263.5,
+   536.0,
+   432.0
+  ],
+  [
+   478.0,
+   244.1,
+   498.0,
+   259.4
+  ]
+ ],
+ "twin": {
+  "answer": 19,
+  "derivation": "East=38 minus South=19 = 19",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "East",
+    "North",
+    "South",
+    "Coastal",
+    "Central"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     38,
+     114,
+     19,
+     71,
+     57
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#E45756",
+     "#4C78A8",
+     "#B279A2",
+     "#72B7B2",
+     "#54A24B",
+     "#9D755D"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 225
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

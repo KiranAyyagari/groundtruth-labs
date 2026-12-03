@@ -1,0 +1,187 @@
+{
+ "id": "gt-0077",
+ "seed": "7:77",
+ "family": "chart",
+ "kind": "line",
+ "theme": "hospital",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Comparing Mar with Jun for the Inpatient series, which has the greater admissions?",
+ "answer": "Jun",
+ "answer_type": "category",
+ "options": [
+  "Mar",
+  "Jun"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Mar",
+   "Jun"
+  ]
+ },
+ "derivation": "Mar=57, Jun=113 -> Jun",
+ "params": {
+  "s": "Inpatient",
+  "c1": "Mar",
+  "c2": "Jun",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "hospital",
+  "period_kind": "period",
+  "title": "Admissions by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "series": [
+   "Inpatient",
+   "Transfers"
+  ],
+  "values": {
+   "Inpatient": [
+    30,
+    40,
+    57,
+    70,
+    91,
+    113
+   ],
+   "Transfers": [
+    115,
+    89,
+    86,
+    57,
+    46,
+    74
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": false,
+   "palette": [
+    "#4C78A8",
+    "#54A24B",
+    "#72B7B2",
+    "#F58518",
+    "#B279A2",
+    "#9D755D",
+    "#E45756"
+   ],
+   "fontsize": 11,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 90
+  }
+ },
+ "spec_sha": "67202864c2646db6c75f259a0ac4687213556d46bd57ea92b428b0a019fdf8c2",
+ "evidence": [
+  "pt:Inpatient:Mar",
+  "pt:Inpatient:Jun"
+ ],
+ "highlight": [
+  "pt:Inpatient:Mar",
+  "pt:Inpatient:Jun"
+ ],
+ "highlight_boxes": [
+  [
+   294.6,
+   86.4,
+   386.4,
+   432.0
+  ],
+  [
+   600.6,
+   86.4,
+   692.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Mar",
+  "derivation": "Mar=121, Jun=25 -> Mar",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "hospital",
+   "period_kind": "period",
+   "title": "Admissions by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    "Inpatient",
+    "Transfers"
+   ],
+   "values": {
+    "Inpatient": [
+     30,
+     40,
+     121,
+     70,
+     91,
+     25
+    ],
+    "Transfers": [
+     115,
+     89,
+     86,
+     57,
+     46,
+     74
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": false,
+    "palette": [
+     "#4C78A8",
+     "#54A24B",
+     "#72B7B2",
+     "#F58518",
+     "#B279A2",
+     "#9D755D",
+     "#E45756"
+    ],
+    "fontsize": 11,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 90
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

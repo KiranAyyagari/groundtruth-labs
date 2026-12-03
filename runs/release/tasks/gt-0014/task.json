@@ -1,0 +1,310 @@
+{
+ "id": "gt-0014",
+ "seed": "7:13",
+ "family": "chart",
+ "kind": "line",
+ "theme": "logistics",
+ "template": "cross_max_gap",
+ "reasoning": "multi-step",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "In which period is the gap between Ground and Air the largest?",
+ "answer": "Apr",
+ "answer_type": "category",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ]
+ },
+ "derivation": "gaps [38, 25, 77, 146, 101] -> Apr",
+ "params": {
+  "s1": "Ground",
+  "s2": "Air",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "logistics",
+  "period_kind": "period",
+  "title": "Parcels shipped by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Air",
+   "Ground"
+  ],
+  "values": {
+   "Air": [
+    108,
+    94,
+    56,
+    30,
+    167
+   ],
+   "Ground": [
+    146,
+    119,
+    133,
+    176,
+    66
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#B279A2",
+    "#E45756",
+    "#4C78A8",
+    "#72B7B2",
+    "#54A24B",
+    "#9D755D"
+   ],
+   "fontsize": 9,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 300
+  }
+ },
+ "spec_sha": "6f452d1d11b1249dec09efa6c6ded867baf869db31f96298efeabbc528fa9a83",
+ "evidence": [
+  "pt:Ground:Jan",
+  "pt:Ground:Feb",
+  "pt:Ground:Mar",
+  "pt:Ground:Apr",
+  "pt:Ground:May",
+  "pt:Air:Jan",
+  "pt:Air:Feb",
+  "pt:Air:Mar",
+  "pt:Air:Apr",
+  "pt:Air:May"
+ ],
+ "highlight": [
+  "pt:Ground:Jan",
+  "pt:Ground:Feb",
+  "pt:Ground:Mar",
+  "pt:Ground:Apr",
+  "pt:Ground:May",
+  "pt:Air:Jan",
+  "pt:Air:Feb",
+  "pt:Air:Mar",
+  "pt:Air:Apr",
+  "pt:Air:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   136.2,
+   156.5,
+   157.2,
+   167.6
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   258.6,
+   203.2,
+   279.6,
+   214.3
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   381.0,
+   179.0,
+   402.0,
+   190.1
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   503.4,
+   104.7,
+   524.4,
+   115.8
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   629.3,
+   294.7,
+   643.3,
+   305.9
+  ],
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   136.2,
+   222.2,
+   157.2,
+   233.3
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   262.1,
+   246.4,
+   276.1,
+   257.5
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   384.5,
+   312.0,
+   398.5,
+   323.1
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   506.9,
+   357.0,
+   520.9,
+   368.1
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   625.8,
+   120.2,
+   646.8,
+   131.3
+  ]
+ ],
+ "twin": {
+  "answer": "May",
+  "derivation": "gaps [38, 85, 77, 70, 101] -> May",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "logistics",
+   "period_kind": "period",
+   "title": "Parcels shipped by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Air",
+    "Ground"
+   ],
+   "values": {
+    "Air": [
+     108,
+     34,
+     56,
+     30,
+     167
+    ],
+    "Ground": [
+     146,
+     119,
+     133,
+     100,
+     66
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#B279A2",
+     "#E45756",
+     "#4C78A8",
+     "#72B7B2",
+     "#54A24B",
+     "#9D755D"
+    ],
+    "fontsize": 9,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 300
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "id": "gt-0068",
+ "seed": "7:68",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "fulfilment",
+ "template": "path_count",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "Count the distinct paths that start at 'Order received' and end at 'Refunded'.",
+ "answer": 1,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 6
+ },
+ "derivation": "N1->N3->N4->N7",
+ "params": {
+  "a": "N1",
+  "b": "N7",
+  "v": 1
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "fulfilment",
+  "title": "Order fulfilment process",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 4,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Order received",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Pick items",
+    "type": "process",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N3",
+    "label": "Notify",
+    "type": "process",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N4",
+    "label": "Restock",
+    "type": "process",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N5",
+    "label": "Pack",
+    "type": "process",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N6",
+    "label": "Priority?",
+    "type": "decision",
+    "layer": 2,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N7",
+    "label": "Refunded",
+    "type": "end",
+    "layer": 3,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N8",
+    "label": "Cancelled",
+    "type": "end",
+    "layer": 3,
+    "row": 1,
+    "rows_in_layer": 2
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N2",
+    "N5"
+   ],
+   [
+    "N3",
+    "N4"
+   ],
+   [
+    "N3",
+    "N5"
+   ],
+   [
+    "N3",
+    "N6"
+   ],
+   [
+    "N4",
+    "N7"
+   ],
+   [
+    "N4",
+    "N8"
+   ],
+   [
+    "N5",
+    "N8"
+   ],
+   [
+    "N6",
+    "N8"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "ffa35d66baeff1bb3722ced77ccc7c05f17a5c11a2bd765ce59f9bdffe3bae2a",
+ "evidence": [
+  "edge:N1>N2",
+  "edge:N1>N3",
+  "edge:N2>N5",
+  "edge:N3>N4",
+  "edge:N3>N5",
+  "edge:N3>N6",
+  "edge:N4>N7",
+  "edge:N4>N8",
+  "edge:N5>N8",
+  "edge:N6>N8",
+  "node:N1",
+  "node:N7"
+ ],
+ "highlight": [
+  "node:N4",
+  "node:N1",
+  "node:N7",
+  "node:N3",
+  "edge:N1>N3",
+  "edge:N3>N4",
+  "edge:N4>N7"
+ ],
+ "highlight_boxes": [
+  [
+   518.0,
+   153.3,
+   622.0,
+   203.3
+  ],
+  [
+   38.0,
+   270.0,
+   142.0,
+   320.0
+  ],
+  [
+   758.0,
+   182.5,
+   862.0,
+   232.5
+  ],
+  [
+   278.0,
+   357.5,
+   382.0,
+   407.5
+  ],
+  [
+   144.0,
+   289.0,
+   276.0,
+   388.5
+  ],
+  [
+   384.0,
+   172.3,
+   516.0,
+   388.5
+  ],
+  [
+   624.0,
+   172.3,
+   756.0,
+   213.5
+  ]
+ ],
+ "twin": {
+  "answer": 2,
+  "derivation": "N1->N2->N5->N7; N1->N3->N4->N7",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "fulfilment",
+   "title": "Order fulfilment process",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 4,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Order received",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Pick items",
+     "type": "process",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N3",
+     "label": "Notify",
+     "type": "process",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N4",
+     "label": "Restock",
+     "type": "process",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N5",
+     "label": "Pack",
+     "type": "process",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N6",
+     "label": "Priority?",
+     "type": "decision",
+     "layer": 2,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N7",
+     "label": "Refunded",
+     "type": "end",
+     "layer": 3,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N8",
+     "label": "Cancelled",
+     "type": "end",
+     "layer": 3,
+     "row": 1,
+     "rows_in_layer": 2
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N2",
+     "N5"
+    ],
+    [
+     "N3",
+     "N4"
+    ],
+    [
+     "N3",
+     "N6"
+    ],
+    [
+     "N4",
+     "N7"
+    ],
+    [
+     "N4",
+     "N8"
+    ],
+    [
+     "N5",
+     "N7"
+    ],
+    [
+     "N5",
+     "N8"
+    ],
+    [
+     "N6",
+     "N8"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

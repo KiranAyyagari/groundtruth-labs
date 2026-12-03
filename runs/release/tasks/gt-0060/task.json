@@ -1,0 +1,147 @@
+{
+ "id": "gt-0060",
+ "seed": "7:60",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "saas",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 2,
+ "labeled": false,
+ "question": "Read the share of Reports from the chart, in percent.",
+ "answer": 17,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 2,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Share[Reports] = 17",
+ "params": {
+  "s": "Share",
+  "c": "Reports",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Share of tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Share",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Search",
+   "Reports",
+   "Login",
+   "Mobile"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    14,
+    17,
+    44,
+    25
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": false,
+   "palette": [
+    "#B279A2",
+    "#72B7B2",
+    "#F58518",
+    "#E45756",
+    "#9D755D",
+    "#54A24B",
+    "#4C78A8"
+   ],
+   "fontsize": 10,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 90
+  }
+ },
+ "spec_sha": "a49a8a96e1762db25a39313bc00010d9643eb526b2a8dcb73e6f955995d9d038",
+ "evidence": [
+  "slice:Reports"
+ ],
+ "highlight": [
+  "slice:Reports"
+ ],
+ "highlight_boxes": [
+  [
+   297.0,
+   170.7,
+   469.8,
+   344.4
+  ]
+ ],
+ "twin": {
+  "answer": 32,
+  "derivation": "Share[Reports] = 32",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Share of tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Share",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Search",
+    "Reports",
+    "Login",
+    "Mobile"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     14,
+     32,
+     29,
+     25
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": false,
+    "palette": [
+     "#B279A2",
+     "#72B7B2",
+     "#F58518",
+     "#E45756",
+     "#9D755D",
+     "#54A24B",
+     "#4C78A8"
+    ],
+    "fontsize": 10,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 90
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

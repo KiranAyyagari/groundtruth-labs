@@ -1,0 +1,210 @@
+{
+ "id": "gt-0081",
+ "seed": "7:81",
+ "family": "chart",
+ "kind": "line",
+ "theme": "hospital",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "Which period has the third-highest admissions for the Outpatient series?",
+ "answer": "Mar",
+ "answer_type": "category",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ]
+ },
+ "derivation": "order: May=110 > Apr=87 > Mar=77 > Feb=68 > Jan=39",
+ "params": {
+  "s": "Outpatient",
+  "k": 3,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "hospital",
+  "period_kind": "period",
+  "title": "Admissions by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Outpatient",
+   "Transfers"
+  ],
+  "values": {
+   "Outpatient": [
+    39,
+    68,
+    77,
+    87,
+    110
+   ],
+   "Transfers": [
+    116,
+    133,
+    22,
+    30,
+    94
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#9D755D",
+    "#F58518",
+    "#B279A2",
+    "#54A24B",
+    "#E45756",
+    "#4C78A8"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 210
+  }
+ },
+ "spec_sha": "4b2f4ee2ed4bdc43c99f657e86a9d82a9172d5b3dc225bb5a87b30cf98505765",
+ "evidence": [
+  "pt:Outpatient:Jan",
+  "pt:Outpatient:Feb",
+  "pt:Outpatient:Mar",
+  "pt:Outpatient:Apr",
+  "pt:Outpatient:May"
+ ],
+ "highlight": [
+  "pt:Outpatient:Jan",
+  "pt:Outpatient:Feb",
+  "pt:Outpatient:Mar",
+  "pt:Outpatient:Apr",
+  "pt:Outpatient:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Feb",
+  "derivation": "order: May=110 > Apr=87 > Feb=68 > Mar=44 > Jan=39",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "hospital",
+   "period_kind": "period",
+   "title": "Admissions by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Outpatient",
+    "Transfers"
+   ],
+   "values": {
+    "Outpatient": [
+     39,
+     68,
+     44,
+     87,
+     110
+    ],
+    "Transfers": [
+     116,
+     133,
+     22,
+     30,
+     94
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#9D755D",
+     "#F58518",
+     "#B279A2",
+     "#54A24B",
+     "#E45756",
+     "#4C78A8"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 210
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

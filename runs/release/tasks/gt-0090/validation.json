@@ -1,0 +1,72 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "name": "spec_solver",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "answer": 32
+   }
+  },
+  {
+   "name": "readability",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "tick_overlap": false,
+    "label_overlap": false,
+    "evidence_found": true,
+    "min_evidence_area_px": 6088.4
+   }
+  },
+  {
+   "name": "pixel_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoded_answer": 32,
+    "reference": 32,
+    "decode_error": {
+     "max_abs_err": 0.556,
+     "mean_abs_err": 0.287,
+     "missing": 0
+    }
+   }
+  },
+  {
+   "name": "twin_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "twin_reference": 43,
+    "twin_decoded": 44,
+    "answers_differ": true
+   }
+  },
+  {
+   "name": "ablation",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoder_on_ablated": null,
+    "still_correct": false,
+    "chance_level_ok": false
+   }
+  },
+  {
+   "name": "text_leak",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "question": "What percentage of the Oncology total comes from Outpatient?"
+   }
+  },
+  {
+   "name": "unique",
+   "passed": true,
+   "hard": true,
+   "detail": null
+  }
+ ]
+}

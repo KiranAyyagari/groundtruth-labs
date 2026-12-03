@@ -1,0 +1,168 @@
+{
+ "id": "gt-0039",
+ "seed": "7:38",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "saas",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "What is the combined tickets of Reports and Login, in tickets?",
+ "answer": 126,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Reports=87 + Login=39 = 126",
+ "params": {
+  "s": "Total",
+  "c1": "Reports",
+  "c2": "Login",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Login",
+   "Search",
+   "Mobile",
+   "Reports"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    39,
+    64,
+    52,
+    87
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#9D755D",
+    "#54A24B",
+    "#E45756",
+    "#4C78A8",
+    "#F58518",
+    "#B279A2",
+    "#72B7B2"
+   ],
+   "fontsize": 11,
+   "ymax": 100,
+   "ystep": 20,
+   "startangle": 135
+  }
+ },
+ "spec_sha": "2b0d31e2538195a42ea6e3418201ea72b980894521b45e068bd347d4525a4424",
+ "evidence": [
+  "bar:Total:Reports",
+  "bar:Total:Login"
+ ],
+ "highlight": [
+  "bar:Total:Reports",
+  "bar:Total:Login"
+ ],
+ "highlight_boxes": [
+  [
+   722.1,
+   131.3,
+   842.1,
+   432.0
+  ],
+  [
+   772.1,
+   111.9,
+   792.1,
+   127.2
+  ],
+  [
+   141.6,
+   297.2,
+   261.6,
+   432.0
+  ],
+  [
+   191.6,
+   277.8,
+   211.6,
+   293.1
+  ]
+ ],
+ "twin": {
+  "answer": 97,
+  "derivation": "Reports=29 + Login=68 = 97",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Login",
+    "Search",
+    "Mobile",
+    "Reports"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     68,
+     64,
+     52,
+     29
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#9D755D",
+     "#54A24B",
+     "#E45756",
+     "#4C78A8",
+     "#F58518",
+     "#B279A2",
+     "#72B7B2"
+    ],
+    "fontsize": 11,
+    "ymax": 100,
+    "ystep": 20,
+    "startangle": 135
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "name": "spec_solver",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "answer": 3
+   }
+  },
+  {
+   "name": "readability",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "tick_overlap": false,
+    "label_overlap": false,
+    "evidence_found": true,
+    "min_evidence_area_px": 1683.4
+   }
+  },
+  {
+   "name": "pixel_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoded_answer": 3,
+    "reference": 3,
+    "decode_error": {
+     "max_abs_err": 0.576,
+     "mean_abs_err": 0.262,
+     "missing": 0
+    }
+   }
+  },
+  {
+   "name": "twin_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "twin_reference": 2,
+    "twin_decoded": 2,
+    "answers_differ": true
+   }
+  },
+  {
+   "name": "ablation",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoder_on_ablated": null,
+    "still_correct": false,
+    "chance_level_ok": false
+   }
+  },
+  {
+   "name": "text_leak",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "question": "In how many regions is Footwear higher than Accessories?"
+   }
+  },
+  {
+   "name": "unique",
+   "passed": true,
+   "hard": true,
+   "detail": null
+  }
+ ]
+}

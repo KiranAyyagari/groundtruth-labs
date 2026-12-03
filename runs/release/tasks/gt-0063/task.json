@@ -1,0 +1,171 @@
+{
+ "id": "gt-0063",
+ "seed": "7:63",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "saas",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Count the slices with a share above 35%.",
+ "answer": 1,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 4
+ },
+ "derivation": "values [24, 42, 19, 15], threshold 35 -> 1 above",
+ "params": {
+  "s": "Share",
+  "t": 35,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Share of tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Share",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Billing",
+   "Sync",
+   "Reports",
+   "Alerts"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    24,
+    42,
+    19,
+    15
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#54A24B",
+    "#B279A2",
+    "#F58518",
+    "#4C78A8",
+    "#72B7B2",
+    "#9D755D"
+   ],
+   "fontsize": 11,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 45
+  }
+ },
+ "spec_sha": "77ddc7f28552b16cb0d844844b204f10c8aa67d0e088982f0803429493e3810c",
+ "evidence": [
+  "slice:Billing",
+  "slice:Sync",
+  "slice:Reports",
+  "slice:Alerts"
+ ],
+ "highlight": [
+  "slice:Billing",
+  "slice:Sync",
+  "slice:Reports",
+  "slice:Alerts"
+ ],
+ "highlight_boxes": [
+  [
+   297.0,
+   158.6,
+   469.8,
+   395.1
+  ],
+  [
+   124.2,
+   243.1,
+   426.6,
+   453.6
+  ],
+  [
+   128.4,
+   110.1,
+   297.0,
+   280.8
+  ],
+  [
+   270.0,
+   108.0,
+   419.2,
+   280.8
+  ]
+ ],
+ "twin": {
+  "answer": 0,
+  "derivation": "values [24, 27, 19, 30], threshold 35 -> 0 above",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Share of tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Share",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Billing",
+    "Sync",
+    "Reports",
+    "Alerts"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     24,
+     27,
+     19,
+     30
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#54A24B",
+     "#B279A2",
+     "#F58518",
+     "#4C78A8",
+     "#72B7B2",
+     "#9D755D"
+    ],
+    "fontsize": 11,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 45
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

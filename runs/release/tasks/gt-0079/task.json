@@ -1,0 +1,576 @@
+{
+ "id": "gt-0079",
+ "seed": "7:79",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "fulfilment",
+ "template": "most_out",
+ "reasoning": "comparison",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Which box is the busiest hub (most arrows leaving it)?",
+ "answer": "Fraud risk?",
+ "answer_type": "category",
+ "options": [
+  "Order received",
+  "Paid?",
+  "Fraud risk?",
+  "Pick items",
+  "Notify",
+  "Ship",
+  "Validate",
+  "Label",
+  "Invoice",
+  "Delivered"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Order received",
+   "Paid?",
+   "Fraud risk?",
+   "Pick items",
+   "Notify",
+   "Ship",
+   "Validate",
+   "Label",
+   "Invoice",
+   "Delivered"
+  ]
+ },
+ "derivation": "out-degrees {N1:2, N2:2, N3:3, N4:1, N5:2, N6:2, N7:1, N8:1, N9:1, N10:0}",
+ "params": {
+  "v": 1
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "fulfilment",
+  "title": "Order fulfilment process",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 5,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Order received",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Paid?",
+    "type": "decision",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N3",
+    "label": "Fraud risk?",
+    "type": "decision",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N4",
+    "label": "Pick items",
+    "type": "process",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N5",
+    "label": "Notify",
+    "type": "process",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N6",
+    "label": "Ship",
+    "type": "process",
+    "layer": 2,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N7",
+    "label": "Validate",
+    "type": "process",
+    "layer": 3,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N8",
+    "label": "Label",
+    "type": "process",
+    "layer": 3,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N9",
+    "label": "Invoice",
+    "type": "process",
+    "layer": 3,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N10",
+    "label": "Delivered",
+    "type": "end",
+    "layer": 4,
+    "row": 0,
+    "rows_in_layer": 1
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N2",
+    "N4"
+   ],
+   [
+    "N2",
+    "N6"
+   ],
+   [
+    "N3",
+    "N4"
+   ],
+   [
+    "N3",
+    "N5"
+   ],
+   [
+    "N3",
+    "N6"
+   ],
+   [
+    "N4",
+    "N7"
+   ],
+   [
+    "N5",
+    "N7"
+   ],
+   [
+    "N5",
+    "N8"
+   ],
+   [
+    "N6",
+    "N8"
+   ],
+   [
+    "N6",
+    "N9"
+   ],
+   [
+    "N7",
+    "N10"
+   ],
+   [
+    "N8",
+    "N10"
+   ],
+   [
+    "N9",
+    "N10"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "8dd052c3184052433cd3244cda75085ced32f398f3353d0c1691b6766cb4c62b",
+ "evidence": [
+  "edge:N1>N2",
+  "edge:N1>N3",
+  "edge:N2>N4",
+  "edge:N2>N6",
+  "edge:N3>N4",
+  "edge:N3>N5",
+  "edge:N3>N6",
+  "edge:N4>N7",
+  "edge:N5>N7",
+  "edge:N5>N8",
+  "edge:N6>N8",
+  "edge:N6>N9",
+  "edge:N7>N10",
+  "edge:N8>N10",
+  "edge:N9>N10",
+  "node:N1",
+  "node:N2",
+  "node:N3",
+  "node:N4",
+  "node:N5",
+  "node:N6",
+  "node:N7",
+  "node:N8",
+  "node:N9",
+  "node:N10"
+ ],
+ "highlight": [
+  "edge:N1>N2",
+  "edge:N1>N3",
+  "edge:N2>N4",
+  "edge:N2>N6",
+  "edge:N3>N4",
+  "edge:N3>N5",
+  "edge:N3>N6",
+  "edge:N4>N7",
+  "edge:N5>N7",
+  "edge:N5>N8",
+  "edge:N6>N8",
+  "edge:N6>N9",
+  "edge:N7>N10",
+  "edge:N8>N10",
+  "edge:N9>N10",
+  "node:N1",
+  "node:N2",
+  "node:N3",
+  "node:N4",
+  "node:N5",
+  "node:N6",
+  "node:N7",
+  "node:N8",
+  "node:N9",
+  "node:N10"
+ ],
+ "highlight_boxes": [
+  [
+   144.0,
+   201.5,
+   216.0,
+   301.0
+  ],
+  [
+   144.0,
+   289.0,
+   216.0,
+   388.5
+  ],
+  [
+   324.0,
+   172.3,
+   396.0,
+   213.5
+  ],
+  [
+   324.0,
+   201.5,
+   396.0,
+   417.7
+  ],
+  [
+   324.0,
+   172.3,
+   396.0,
+   388.5
+  ],
+  [
+   324.0,
+   289.0,
+   396.0,
+   388.5
+  ],
+  [
+   324.0,
+   376.5,
+   396.0,
+   417.7
+  ],
+  [
+   504.0,
+   172.3,
+   576.0,
+   184.3
+  ],
+  [
+   504.0,
+   172.3,
+   576.0,
+   301.0
+  ],
+  [
+   504.0,
+   289.0,
+   576.0,
+   301.0
+  ],
+  [
+   504.0,
+   289.0,
+   576.0,
+   417.7
+  ],
+  [
+   504.0,
+   405.7,
+   576.0,
+   417.7
+  ],
+  [
+   684.0,
+   172.3,
+   756.0,
+   301.0
+  ],
+  [
+   684.0,
+   289.0,
+   756.0,
+   301.0
+  ],
+  [
+   684.0,
+   289.0,
+   756.0,
+   417.7
+  ],
+  [
+   38.0,
+   270.0,
+   142.0,
+   320.0
+  ],
+  [
+   218.0,
+   182.5,
+   322.0,
+   232.5
+  ],
+  [
+   218.0,
+   357.5,
+   322.0,
+   407.5
+  ],
+  [
+   398.0,
+   153.3,
+   502.0,
+   203.3
+  ],
+  [
+   398.0,
+   270.0,
+   502.0,
+   320.0
+  ],
+  [
+   398.0,
+   386.7,
+   502.0,
+   436.7
+  ],
+  [
+   578.0,
+   153.3,
+   682.0,
+   203.3
+  ],
+  [
+   578.0,
+   270.0,
+   682.0,
+   320.0
+  ],
+  [
+   578.0,
+   386.7,
+   682.0,
+   436.7
+  ],
+  [
+   758.0,
+   270.0,
+   862.0,
+   320.0
+  ]
+ ],
+ "twin": {
+  "answer": "Paid?",
+  "derivation": "out-degrees {N1:2, N2:3, N3:2, N4:1, N5:2, N6:2, N7:1, N8:1, N9:1, N10:0}",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "fulfilment",
+   "title": "Order fulfilment process",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 5,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Order received",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Paid?",
+     "type": "decision",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N3",
+     "label": "Fraud risk?",
+     "type": "decision",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N4",
+     "label": "Pick items",
+     "type": "process",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N5",
+     "label": "Notify",
+     "type": "process",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N6",
+     "label": "Ship",
+     "type": "process",
+     "layer": 2,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N7",
+     "label": "Validate",
+     "type": "process",
+     "layer": 3,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N8",
+     "label": "Label",
+     "type": "process",
+     "layer": 3,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N9",
+     "label": "Invoice",
+     "type": "process",
+     "layer": 3,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N10",
+     "label": "Delivered",
+     "type": "end",
+     "layer": 4,
+     "row": 0,
+     "rows_in_layer": 1
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N2",
+     "N4"
+    ],
+    [
+     "N2",
+     "N5"
+    ],
+    [
+     "N2",
+     "N6"
+    ],
+    [
+     "N3",
+     "N4"
+    ],
+    [
+     "N3",
+     "N5"
+    ],
+    [
+     "N4",
+     "N7"
+    ],
+    [
+     "N5",
+     "N7"
+    ],
+    [
+     "N5",
+     "N8"
+    ],
+    [
+     "N6",
+     "N8"
+    ],
+    [
+     "N6",
+     "N9"
+    ],
+    [
+     "N7",
+     "N10"
+    ],
+    [
+     "N8",
+     "N10"
+    ],
+    [
+     "N9",
+     "N10"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

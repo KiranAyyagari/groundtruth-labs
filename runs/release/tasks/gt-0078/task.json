@@ -1,0 +1,210 @@
+{
+ "id": "gt-0078",
+ "seed": "7:78",
+ "family": "chart",
+ "kind": "line",
+ "theme": "logistics",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Which period has the lowest parcels shipped for the Freight series?",
+ "answer": "Jan",
+ "answer_type": "category",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ]
+ },
+ "derivation": "lowest: Jan=52 (next Feb=68)",
+ "params": {
+  "s": "Freight",
+  "mode": "lowest",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "logistics",
+  "period_kind": "period",
+  "title": "Parcels shipped by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Air",
+   "Freight"
+  ],
+  "values": {
+   "Air": [
+    74,
+    85,
+    133,
+    68,
+    54
+   ],
+   "Freight": [
+    52,
+    68,
+    82,
+    99,
+    110
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": false,
+   "palette": [
+    "#E45756",
+    "#54A24B",
+    "#72B7B2",
+    "#9D755D",
+    "#B279A2",
+    "#4C78A8",
+    "#F58518"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 240
+  }
+ },
+ "spec_sha": "c8cfaf8b78f5a1e4f80049630355d03b2cb138e33ffcda110e2e35d137b0b89b",
+ "evidence": [
+  "pt:Freight:Jan",
+  "pt:Freight:Feb",
+  "pt:Freight:Mar",
+  "pt:Freight:Apr",
+  "pt:Freight:May"
+ ],
+ "highlight": [
+  "pt:Freight:Jan",
+  "pt:Freight:Feb",
+  "pt:Freight:Mar",
+  "pt:Freight:Apr",
+  "pt:Freight:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "May",
+  "derivation": "lowest: May=13 (next Jan=41)",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "logistics",
+   "period_kind": "period",
+   "title": "Parcels shipped by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Air",
+    "Freight"
+   ],
+   "values": {
+    "Air": [
+     74,
+     85,
+     133,
+     68,
+     54
+    ],
+    "Freight": [
+     41,
+     68,
+     82,
+     99,
+     13
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": false,
+    "palette": [
+     "#E45756",
+     "#54A24B",
+     "#72B7B2",
+     "#9D755D",
+     "#B279A2",
+     "#4C78A8",
+     "#F58518"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 240
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "id": "gt-0040",
+ "seed": "7:39",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "retail",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Which region has the lowest revenue?",
+ "answer": "North",
+ "answer_type": "category",
+ "options": [
+  "South",
+  "Island",
+  "North",
+  "West",
+  "Coastal"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "South",
+   "Island",
+   "North",
+   "West",
+   "Coastal"
+  ]
+ },
+ "derivation": "lowest: North=25 (next Island=31)",
+ "params": {
+  "s": "Total",
+  "mode": "lowest",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "South",
+   "Island",
+   "North",
+   "West",
+   "Coastal"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    59,
+    31,
+    25,
+    36,
+    45
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#4C78A8",
+    "#72B7B2",
+    "#54A24B",
+    "#F58518",
+    "#B279A2",
+    "#9D755D",
+    "#E45756"
+   ],
+   "fontsize": 10,
+   "ymax": 70,
+   "ystep": 10,
+   "startangle": 120
+  }
+ },
+ "spec_sha": "6c28e4f7ab024f44a65a836382ff17602c299a21b20ec1565f1561cf519b9485",
+ "evidence": [
+  "bar:Total:South",
+  "bar:Total:Island",
+  "bar:Total:North",
+  "bar:Total:West",
+  "bar:Total:Coastal"
+ ],
+ "highlight": [
+  "bar:Total:South",
+  "bar:Total:Island",
+  "bar:Total:North",
+  "bar:Total:West",
+  "bar:Total:Coastal"
+ ],
+ "highlight_boxes": [
+  [
+   130.4,
+   140.7,
+   226.4,
+   432.0
+  ],
+  [
+   169.4,
+   122.7,
+   187.4,
+   136.6
+  ],
+  [
+   285.2,
+   278.9,
+   381.2,
+   432.0
+  ],
+  [
+   324.2,
+   260.9,
+   342.2,
+   274.8
+  ],
+  [
+   440.0,
+   308.6,
+   536.0,
+   432.0
+  ],
+  [
+   479.0,
+   290.5,
+   497.0,
+   304.4
+  ],
+  [
+   594.8,
+   254.3,
+   690.8,
+   432.0
+  ],
+  [
+   633.8,
+   236.2,
+   651.8,
+   250.1
+  ],
+  [
+   749.6,
+   209.8,
+   845.6,
+   432.0
+  ],
+  [
+   788.6,
+   191.8,
+   806.6,
+   205.7
+  ]
+ ],
+ "twin": {
+  "answer": "West",
+  "derivation": "lowest: West=11 (next North=25)",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "South",
+    "Island",
+    "North",
+    "West",
+    "Coastal"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     59,
+     31,
+     25,
+     11,
+     45
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#4C78A8",
+     "#72B7B2",
+     "#54A24B",
+     "#F58518",
+     "#B279A2",
+     "#9D755D",
+     "#E45756"
+    ],
+    "fontsize": 10,
+    "ymax": 70,
+    "ystep": 10,
+    "startangle": 120
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

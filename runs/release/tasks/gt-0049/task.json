@@ -1,0 +1,173 @@
+{
+ "id": "gt-0049",
+ "seed": "7:49",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "hospital",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 1,
+ "labeled": true,
+ "question": "Which takes the larger share: Surgery or Emergency?",
+ "answer": "Surgery",
+ "answer_type": "category",
+ "options": [
+  "Surgery",
+  "Emergency"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Surgery",
+   "Emergency"
+  ]
+ },
+ "derivation": "Surgery=18, Emergency=14 -> Surgery",
+ "params": {
+  "s": "Share",
+  "c1": "Surgery",
+  "c2": "Emergency",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Share of admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Share",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Emergency",
+   "Surgery",
+   "Oncology",
+   "Orthopedics"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    14,
+    18,
+    45,
+    23
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#B279A2",
+    "#E45756",
+    "#4C78A8",
+    "#9D755D",
+    "#F58518",
+    "#72B7B2"
+   ],
+   "fontsize": 10,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 75
+  }
+ },
+ "spec_sha": "7e50dfda493ebba269e115c349872b547e766c6d223ae5f4af2efe347507f79f",
+ "evidence": [
+  "slice:Surgery",
+  "slice:Emergency"
+ ],
+ "highlight": [
+  "slice:Surgery",
+  "slice:Emergency"
+ ],
+ "highlight_boxes": [
+  [
+   297.0,
+   208.9,
+   469.8,
+   392.3
+  ],
+  [
+   406.7,
+   291.2,
+   440.7,
+   305.1
+  ],
+  [
+   297.0,
+   113.9,
+   454.1,
+   280.8
+  ],
+  [
+   362.5,
+   176.2,
+   396.5,
+   190.1
+  ]
+ ],
+ "twin": {
+  "answer": "Emergency",
+  "derivation": "Surgery=6, Emergency=14 -> Emergency",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Share of admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Share",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Emergency",
+    "Surgery",
+    "Oncology",
+    "Orthopedics"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     14,
+     6,
+     57,
+     23
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#B279A2",
+     "#E45756",
+     "#4C78A8",
+     "#9D755D",
+     "#F58518",
+     "#72B7B2"
+    ],
+    "fontsize": 10,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 75
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

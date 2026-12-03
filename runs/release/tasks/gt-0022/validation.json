@@ -1,0 +1,72 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "name": "spec_solver",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "answer": 40
+   }
+  },
+  {
+   "name": "readability",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "tick_overlap": false,
+    "label_overlap": false,
+    "evidence_found": true,
+    "min_evidence_area_px": 2810.0
+   }
+  },
+  {
+   "name": "pixel_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoded_answer": 40.0,
+    "reference": 40,
+    "decode_error": {
+     "max_abs_err": 0.697,
+     "mean_abs_err": 0.324,
+     "missing": 0
+    }
+   }
+  },
+  {
+   "name": "twin_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "twin_reference": 18,
+    "twin_decoded": 17.778,
+    "answers_differ": true
+   }
+  },
+  {
+   "name": "ablation",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoder_on_ablated": null,
+    "still_correct": false,
+    "chance_level_ok": false
+   }
+  },
+  {
+   "name": "text_leak",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "question": "What is the difference between Gary and Chicago for the Freight series, in thousand? (Gary minus Chicago)"
+   }
+  },
+  {
+   "name": "unique",
+   "passed": true,
+   "hard": true,
+   "detail": null
+  }
+ ]
+}

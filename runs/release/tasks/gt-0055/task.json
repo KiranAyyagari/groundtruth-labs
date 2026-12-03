@@ -1,0 +1,167 @@
+{
+ "id": "gt-0055",
+ "seed": "7:55",
+ "family": "chart",
+ "kind": "line",
+ "theme": "retail",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 2,
+ "labeled": false,
+ "question": "Read the value of Q1 '24 for the Apparel series from the chart, in $K.",
+ "answer": 44,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 175
+ },
+ "derivation": "Apparel[Q1 '24] = 44",
+ "params": {
+  "s": "Apparel",
+  "c": "Q1 '24",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "retail",
+  "period_kind": "period",
+  "title": "Revenue by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25"
+  ],
+  "series": [
+   "Apparel",
+   "Footwear"
+  ],
+  "values": {
+   "Apparel": [
+    44,
+    61,
+    77,
+    107,
+    136
+   ],
+   "Footwear": [
+    92,
+    43,
+    105,
+    144,
+    48
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#54A24B",
+    "#4C78A8",
+    "#72B7B2",
+    "#B279A2",
+    "#E45756",
+    "#9D755D"
+   ],
+   "fontsize": 11,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 0
+  }
+ },
+ "spec_sha": "dd9a003ed8364a1b2f4931b49261ddc7e847507c3b9b4463a857d9c7ae4e93b9",
+ "evidence": [
+  "pt:Apparel:Q1 '24"
+ ],
+ "highlight": [
+  "pt:Apparel:Q1 '24"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 66,
+  "derivation": "Apparel[Q1 '24] = 66",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "retail",
+   "period_kind": "period",
+   "title": "Revenue by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+   ],
+   "series": [
+    "Apparel",
+    "Footwear"
+   ],
+   "values": {
+    "Apparel": [
+     66,
+     61,
+     77,
+     107,
+     136
+    ],
+    "Footwear": [
+     92,
+     43,
+     105,
+     144,
+     48
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#54A24B",
+     "#4C78A8",
+     "#72B7B2",
+     "#B279A2",
+     "#E45756",
+     "#9D755D"
+    ],
+    "fontsize": 11,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 0
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

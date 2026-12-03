@@ -1,0 +1,240 @@
+{
+ "id": "gt-0001",
+ "seed": "7:0",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "retail",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Ranking by value for the Footwear series, which region comes third?",
+ "answer": "South",
+ "answer_type": "category",
+ "options": [
+  "East",
+  "Central",
+  "Island",
+  "Coastal",
+  "South"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "East",
+   "Central",
+   "Island",
+   "Coastal",
+   "South"
+  ]
+ },
+ "derivation": "order: Coastal=63 > East=60 > South=36 > Central=24 > Island=21",
+ "params": {
+  "s": "Footwear",
+  "k": 3,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "East",
+   "Central",
+   "Island",
+   "Coastal",
+   "South"
+  ],
+  "series": [
+   "Apparel",
+   "Footwear"
+  ],
+  "values": {
+   "Apparel": [
+    21,
+    17,
+    53,
+    31,
+    35
+   ],
+   "Footwear": [
+    60,
+    24,
+    21,
+    63,
+    36
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#B279A2",
+    "#4C78A8",
+    "#F58518",
+    "#9D755D",
+    "#72B7B2",
+    "#E45756"
+   ],
+   "fontsize": 9,
+   "ymax": 120,
+   "ystep": 20,
+   "startangle": 150
+  }
+ },
+ "spec_sha": "82f317f01cdb09634963c546423a8c2150953a000e404654d0aaa8d45b7e5b23",
+ "evidence": [
+  "bar:Footwear:East",
+  "bar:Footwear:Central",
+  "bar:Footwear:Island",
+  "bar:Footwear:Coastal",
+  "bar:Footwear:South"
+ ],
+ "highlight": [
+  "bar:Footwear:East",
+  "bar:Footwear:Central",
+  "bar:Footwear:Island",
+  "bar:Footwear:Coastal",
+  "bar:Footwear:South"
+ ],
+ "highlight_boxes": [
+  [
+   121.0,
+   198.7,
+   196.9,
+   371.5
+  ],
+  [
+   150.9,
+   279.6,
+   166.9,
+   290.7
+  ],
+  [
+   243.4,
+   313.9,
+   319.3,
+   383.0
+  ],
+  [
+   273.3,
+   342.9,
+   289.3,
+   354.0
+  ],
+  [
+   365.8,
+   218.9,
+   441.7,
+   279.4
+  ],
+  [
+   395.7,
+   243.6,
+   411.7,
+   254.7
+  ],
+  [
+   488.2,
+   161.3,
+   564.1,
+   342.7
+  ],
+  [
+   518.1,
+   246.4,
+   534.1,
+   257.6
+  ],
+  [
+   610.6,
+   227.5,
+   686.5,
+   331.2
+  ],
+  [
+   640.5,
+   273.8,
+   656.5,
+   284.9
+  ]
+ ],
+ "twin": {
+  "answer": "Island",
+  "derivation": "order: Coastal=63 > South=36 > Island=31 > Central=24 > East=17",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "East",
+    "Central",
+    "Island",
+    "Coastal",
+    "South"
+   ],
+   "series": [
+    "Apparel",
+    "Footwear"
+   ],
+   "values": {
+    "Apparel": [
+     21,
+     17,
+     53,
+     31,
+     35
+    ],
+    "Footwear": [
+     17,
+     24,
+     31,
+     63,
+     36
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#B279A2",
+     "#4C78A8",
+     "#F58518",
+     "#9D755D",
+     "#72B7B2",
+     "#E45756"
+    ],
+    "fontsize": 9,
+    "ymax": 120,
+    "ystep": 20,
+    "startangle": 150
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

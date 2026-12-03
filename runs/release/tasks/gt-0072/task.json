@@ -1,0 +1,160 @@
+{
+ "id": "gt-0072",
+ "seed": "7:72",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "hospital",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "By how many percentage points does Emergency exceed Pediatrics?",
+ "answer": 13,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Emergency=23 minus Pediatrics=10 = 13",
+ "params": {
+  "s": "Share",
+  "c1": "Emergency",
+  "c2": "Pediatrics",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Share of admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Share",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Surgery",
+   "Emergency",
+   "Oncology",
+   "Neurology",
+   "Pediatrics"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    13,
+    23,
+    20,
+    34,
+    10
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#54A24B",
+    "#9D755D",
+    "#72B7B2",
+    "#B279A2",
+    "#4C78A8",
+    "#E45756"
+   ],
+   "fontsize": 9,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 270
+  }
+ },
+ "spec_sha": "dddbe369697eeac1e0e52efddea1a56c5f218e1e0b44610dcc3f4a3665e44823",
+ "evidence": [
+  "slice:Emergency",
+  "slice:Pediatrics"
+ ],
+ "highlight": [
+  "slice:Emergency",
+  "slice:Pediatrics"
+ ],
+ "highlight_boxes": [
+  [
+   124.2,
+   170.7,
+   297.0,
+   399.1
+  ],
+  [
+   297.0,
+   280.8,
+   398.6,
+   453.6
+  ]
+ ],
+ "twin": {
+  "answer": 30,
+  "derivation": "Emergency=40 minus Pediatrics=10 = 30",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Share of admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Share",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Surgery",
+    "Emergency",
+    "Oncology",
+    "Neurology",
+    "Pediatrics"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     13,
+     40,
+     20,
+     17,
+     10
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#54A24B",
+     "#9D755D",
+     "#72B7B2",
+     "#B279A2",
+     "#4C78A8",
+     "#E45756"
+    ],
+    "fontsize": 9,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 270
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

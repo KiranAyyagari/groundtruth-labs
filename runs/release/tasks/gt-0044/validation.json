@@ -1,0 +1,72 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "name": "spec_solver",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "answer": 92
+   }
+  },
+  {
+   "name": "readability",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "tick_overlap": false,
+    "label_overlap": false,
+    "evidence_found": true,
+    "min_evidence_area_px": 3559.4
+   }
+  },
+  {
+   "name": "pixel_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoded_answer": 90.909,
+    "reference": 92,
+    "decode_error": {
+     "max_abs_err": 0.889,
+     "mean_abs_err": 0.367,
+     "missing": 0
+    }
+   }
+  },
+  {
+   "name": "twin_decode",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "twin_reference": 46,
+    "twin_decoded": 44.949,
+    "answers_differ": true
+   }
+  },
+  {
+   "name": "ablation",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "decoder_on_ablated": null,
+    "still_correct": false,
+    "chance_level_ok": false
+   }
+  },
+  {
+   "name": "text_leak",
+   "passed": true,
+   "hard": true,
+   "detail": {
+    "question": "Add the values of Denver and Chicago for the Ground series. What do you get?"
+   }
+  },
+  {
+   "name": "unique",
+   "passed": true,
+   "hard": true,
+   "detail": null
+  }
+ ]
+}

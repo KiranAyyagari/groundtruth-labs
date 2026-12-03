@@ -1,0 +1,188 @@
+{
+ "id": "gt-0005",
+ "seed": "7:4",
+ "family": "chart",
+ "kind": "line",
+ "theme": "hospital",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Add the values of Q1 '25 and Q2 '24 for the Transfers series. What do you get?",
+ "answer": 219,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 6,
+ "space": {
+  "lo": 0,
+  "hi": 160
+ },
+ "derivation": "Q1 '25=91 + Q2 '24=128 = 219",
+ "params": {
+  "s": "Transfers",
+  "c1": "Q1 '25",
+  "c2": "Q2 '24",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "hospital",
+  "period_kind": "period",
+  "title": "Admissions by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25"
+  ],
+  "series": [
+   "Transfers",
+   "Outpatient"
+  ],
+  "values": {
+   "Transfers": [
+    40,
+    128,
+    99,
+    50,
+    91
+   ],
+   "Outpatient": [
+    84,
+    55,
+    31,
+    96,
+    39
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#F58518",
+    "#54A24B",
+    "#9D755D",
+    "#72B7B2",
+    "#B279A2",
+    "#4C78A8"
+   ],
+   "fontsize": 10,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 105
+  }
+ },
+ "spec_sha": "5638fe42550a303f0e9790d1471c82067df261671265c59803c358c6bb576512",
+ "evidence": [
+  "pt:Transfers:Q1 '25",
+  "pt:Transfers:Q2 '24"
+ ],
+ "highlight": [
+  "pt:Transfers:Q1 '25",
+  "pt:Transfers:Q2 '24"
+ ],
+ "highlight_boxes": [
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   628.3,
+   210.8,
+   644.3,
+   223.3
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   257.1,
+   130.9,
+   281.1,
+   143.4
+  ]
+ ],
+ "twin": {
+  "answer": 75,
+  "derivation": "Q1 '25=63 + Q2 '24=12 = 75",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "hospital",
+   "period_kind": "period",
+   "title": "Admissions by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+   ],
+   "series": [
+    "Transfers",
+    "Outpatient"
+   ],
+   "values": {
+    "Transfers": [
+     40,
+     12,
+     99,
+     50,
+     63
+    ],
+    "Outpatient": [
+     84,
+     55,
+     31,
+     96,
+     39
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#F58518",
+     "#54A24B",
+     "#9D755D",
+     "#72B7B2",
+     "#B279A2",
+     "#4C78A8"
+    ],
+    "fontsize": 10,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 105
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

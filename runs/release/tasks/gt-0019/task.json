@@ -1,0 +1,315 @@
+{
+ "id": "gt-0019",
+ "seed": "7:18",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "support",
+ "template": "successor",
+ "reasoning": "perception",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Which box does the single arrow from 'Known bug?' point to?",
+ "answer": "Deploy",
+ "answer_type": "category",
+ "options": [
+  "Ticket opened",
+  "Diagnose",
+  "Needs info?",
+  "Reply",
+  "Deploy",
+  "Escalated",
+  "Closed"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Ticket opened",
+   "Diagnose",
+   "Needs info?",
+   "Reply",
+   "Deploy",
+   "Escalated",
+   "Closed"
+  ]
+ },
+ "derivation": "N3 -> N6",
+ "params": {
+  "n": "N3",
+  "v": 0
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "support",
+  "title": "Support ticket routing",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 4,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Ticket opened",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Diagnose",
+    "type": "process",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N3",
+    "label": "Known bug?",
+    "type": "decision",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N4",
+    "label": "Needs info?",
+    "type": "decision",
+    "layer": 1,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N5",
+    "label": "Reply",
+    "type": "process",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N6",
+    "label": "Deploy",
+    "type": "process",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N7",
+    "label": "Escalated",
+    "type": "end",
+    "layer": 3,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N8",
+    "label": "Closed",
+    "type": "end",
+    "layer": 3,
+    "row": 1,
+    "rows_in_layer": 2
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N1",
+    "N4"
+   ],
+   [
+    "N2",
+    "N6"
+   ],
+   [
+    "N3",
+    "N6"
+   ],
+   [
+    "N4",
+    "N5"
+   ],
+   [
+    "N5",
+    "N7"
+   ],
+   [
+    "N5",
+    "N8"
+   ],
+   [
+    "N6",
+    "N8"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "517def1a8bcb86439b04e61f15abd31ba247f945a11d817163d1312c7180b1b5",
+ "evidence": [
+  "node:N3",
+  "edge:N3>N6",
+  "node:N6"
+ ],
+ "highlight": [
+  "node:N3",
+  "edge:N3>N6",
+  "node:N6"
+ ],
+ "highlight_boxes": [
+  [
+   278.0,
+   270.0,
+   382.0,
+   320.0
+  ],
+  [
+   384.0,
+   289.0,
+   516.0,
+   388.5
+  ],
+  [
+   518.0,
+   357.5,
+   622.0,
+   407.5
+  ]
+ ],
+ "twin": {
+  "answer": "Reply",
+  "derivation": "N3 -> N5",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "support",
+   "title": "Support ticket routing",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 4,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Ticket opened",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Diagnose",
+     "type": "process",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N3",
+     "label": "Known bug?",
+     "type": "decision",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N4",
+     "label": "Needs info?",
+     "type": "decision",
+     "layer": 1,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N5",
+     "label": "Reply",
+     "type": "process",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N6",
+     "label": "Deploy",
+     "type": "process",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N7",
+     "label": "Escalated",
+     "type": "end",
+     "layer": 3,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N8",
+     "label": "Closed",
+     "type": "end",
+     "layer": 3,
+     "row": 1,
+     "rows_in_layer": 2
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N1",
+     "N4"
+    ],
+    [
+     "N2",
+     "N6"
+    ],
+    [
+     "N3",
+     "N5"
+    ],
+    [
+     "N4",
+     "N5"
+    ],
+    [
+     "N5",
+     "N7"
+    ],
+    [
+     "N5",
+     "N8"
+    ],
+    [
+     "N6",
+     "N8"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "gt-0085",
+ "seed": "7:85",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "hospital",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "Rank the slices by share: which one is second?",
+ "answer": "Pediatrics",
+ "answer_type": "category",
+ "options": [
+  "Neurology",
+  "Cardiology",
+  "Oncology",
+  "Pediatrics"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Neurology",
+   "Cardiology",
+   "Oncology",
+   "Pediatrics"
+  ]
+ },
+ "derivation": "order: Cardiology=43 > Pediatrics=30 > Oncology=16 > Neurology=11",
+ "params": {
+  "s": "Share",
+  "k": 2,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Share of admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Share",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Neurology",
+   "Cardiology",
+   "Oncology",
+   "Pediatrics"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    11,
+    43,
+    16,
+    30
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#4C78A8",
+    "#9D755D",
+    "#72B7B2",
+    "#B279A2",
+    "#54A24B",
+    "#E45756",
+    "#F58518"
+   ],
+   "fontsize": 9,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 225
+  }
+ },
+ "spec_sha": "ad5e34732717c08540ea32c348aef123b850a6ee585463355cfebf1a1c4b5e48",
+ "evidence": [
+  "slice:Neurology",
+  "slice:Cardiology",
+  "slice:Oncology",
+  "slice:Pediatrics"
+ ],
+ "highlight": [
+  "slice:Neurology",
+  "slice:Cardiology",
+  "slice:Oncology",
+  "slice:Pediatrics"
+ ],
+ "highlight_boxes": [
+  [
+   125.0,
+   280.8,
+   297.0,
+   403.0
+  ],
+  [
+   124.2,
+   108.0,
+   445.7,
+   297.1
+  ],
+  [
+   297.0,
+   192.8,
+   469.8,
+   359.2
+  ],
+  [
+   174.8,
+   280.8,
+   451.0,
+   453.6
+  ]
+ ],
+ "twin": {
+  "answer": "Oncology",
+  "derivation": "order: Cardiology=43 > Oncology=27 > Pediatrics=19 > Neurology=11",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Share of admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Share",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Neurology",
+    "Cardiology",
+    "Oncology",
+    "Pediatrics"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     11,
+     43,
+     27,
+     19
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#4C78A8",
+     "#9D755D",
+     "#72B7B2",
+     "#B279A2",
+     "#54A24B",
+     "#E45756",
+     "#F58518"
+    ],
+    "fontsize": 9,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 225
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

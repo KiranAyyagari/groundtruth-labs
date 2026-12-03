@@ -1,0 +1,188 @@
+{
+ "id": "gt-0021",
+ "seed": "7:20",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "logistics",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "What is the difference between Eugene and Austin for the Freight series, in thousand? (Eugene minus Austin)",
+ "answer": 83,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 8,
+ "space": {
+  "lo": 0,
+  "hi": 200
+ },
+ "derivation": "Eugene=163 minus Austin=80 = 83",
+ "params": {
+  "s": "Freight",
+  "c1": "Eugene",
+  "c2": "Austin",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Eugene",
+   "Boston",
+   "Austin",
+   "Chicago",
+   "Fresno"
+  ],
+  "series": [
+   "Ground",
+   "Freight"
+  ],
+  "values": {
+   "Ground": [
+    172,
+    129,
+    45,
+    111,
+    99
+   ],
+   "Freight": [
+    163,
+    91,
+    80,
+    69,
+    99
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#B279A2",
+    "#54A24B",
+    "#E45756",
+    "#9D755D",
+    "#72B7B2",
+    "#F58518",
+    "#4C78A8"
+   ],
+   "fontsize": 10,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 255
+  }
+ },
+ "spec_sha": "7c96bcb101926121d4aaecdd7633cf829a91281a5eef3e930ab65199a18ea637",
+ "evidence": [
+  "bar:Freight:Eugene",
+  "bar:Freight:Austin"
+ ],
+ "highlight": [
+  "bar:Freight:Eugene",
+  "bar:Freight:Austin"
+ ],
+ "highlight_boxes": [
+  [
+   158.9,
+   150.3,
+   206.7,
+   432.0
+  ],
+  [
+   170.8,
+   133.7,
+   194.8,
+   146.2
+  ],
+  [
+   403.7,
+   293.8,
+   451.5,
+   432.0
+  ],
+  [
+   419.6,
+   277.1,
+   435.6,
+   289.6
+  ]
+ ],
+ "twin": {
+  "answer": 54,
+  "derivation": "Eugene=156 minus Austin=102 = 54",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Eugene",
+    "Boston",
+    "Austin",
+    "Chicago",
+    "Fresno"
+   ],
+   "series": [
+    "Ground",
+    "Freight"
+   ],
+   "values": {
+    "Ground": [
+     172,
+     129,
+     45,
+     111,
+     99
+    ],
+    "Freight": [
+     156,
+     91,
+     102,
+     69,
+     99
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#B279A2",
+     "#54A24B",
+     "#E45756",
+     "#9D755D",
+     "#72B7B2",
+     "#F58518",
+     "#4C78A8"
+    ],
+    "fontsize": 10,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 255
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

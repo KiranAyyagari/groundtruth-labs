@@ -1,0 +1,62 @@
+{
+ "manifest": {
+  "seed": 7,
+  "requested": 96,
+  "certified": 96,
+  "attempts": 97,
+  "rejected": 1,
+  "reject_reasons": {
+   "failed:readability": 1
+  }
+ },
+ "models": {
+  "decoder": {
+   "n": 96,
+   "orig": 96,
+   "twin": 96,
+   "grounded": 96,
+   "leak": 1,
+   "unparsed": 0,
+   "n_abl": 96,
+   "err": 0,
+   "orig_acc": 1.0,
+   "grounded_acc": 1.0
+  },
+  "harness": {
+   "n": 96,
+   "orig": 96,
+   "twin": 96,
+   "grounded": 96,
+   "leak": 96,
+   "unparsed": 0,
+   "n_abl": 96,
+   "err": 0,
+   "orig_acc": 1.0,
+   "grounded_acc": 1.0
+  },
+  "prior": {
+   "n": 96,
+   "orig": 17,
+   "twin": 22,
+   "grounded": 0,
+   "leak": 17,
+   "unparsed": 0,
+   "n_abl": 96,
+   "err": 0,
+   "orig_acc": 0.17708333333333334,
+   "grounded_acc": 0.0
+  },
+  "random": {
+   "n": 96,
+   "orig": 14,
+   "twin": 15,
+   "grounded": 4,
+   "leak": 18,
+   "unparsed": 0,
+   "n_abl": 96,
+   "err": 0,
+   "orig_acc": 0.14583333333333334,
+   "grounded_acc": 0.041666666666666664
+  }
+ }
+}

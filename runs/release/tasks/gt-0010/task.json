@@ -1,0 +1,367 @@
+{
+ "id": "gt-0010",
+ "seed": "7:9",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "retail",
+ "template": "cross_count",
+ "reasoning": "counting",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "In how many regions is Footwear higher than Accessories?",
+ "answer": 3,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 7
+ },
+ "derivation": "Footwear=[138, 68, 51, 25, 127, 150, 31] vs Accessories=[33, 77, 130, 60, 118, 138, 143] -> 3",
+ "params": {
+  "s1": "Footwear",
+  "s2": "Accessories",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "West",
+   "Island",
+   "North",
+   "Central",
+   "East",
+   "Coastal",
+   "South"
+  ],
+  "series": [
+   "Accessories",
+   "Footwear"
+  ],
+  "values": {
+   "Accessories": [
+    33,
+    77,
+    130,
+    60,
+    118,
+    138,
+    143
+   ],
+   "Footwear": [
+    138,
+    68,
+    51,
+    25,
+    127,
+    150,
+    31
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#B279A2",
+    "#9D755D",
+    "#E45756",
+    "#54A24B",
+    "#F58518",
+    "#4C78A8",
+    "#72B7B2"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 300
+  }
+ },
+ "spec_sha": "170dc68795fc059d80cbb7c4ac5e5a2df705b6906c7b2579d62ef4a6e53c44ed",
+ "evidence": [
+  "bar:Footwear:West",
+  "bar:Footwear:Island",
+  "bar:Footwear:North",
+  "bar:Footwear:Central",
+  "bar:Footwear:East",
+  "bar:Footwear:Coastal",
+  "bar:Footwear:South",
+  "bar:Accessories:West",
+  "bar:Accessories:Island",
+  "bar:Accessories:North",
+  "bar:Accessories:Central",
+  "bar:Accessories:East",
+  "bar:Accessories:Coastal",
+  "bar:Accessories:South"
+ ],
+ "highlight": [
+  "bar:Footwear:West",
+  "bar:Footwear:Island",
+  "bar:Footwear:North",
+  "bar:Footwear:Central",
+  "bar:Footwear:East",
+  "bar:Footwear:Coastal",
+  "bar:Footwear:South",
+  "bar:Accessories:West",
+  "bar:Accessories:Island",
+  "bar:Accessories:North",
+  "bar:Accessories:Central",
+  "bar:Accessories:East",
+  "bar:Accessories:Coastal",
+  "bar:Accessories:South"
+ ],
+ "highlight_boxes": [
+  [
+   138.0,
+   159.5,
+   172.1,
+   432.0
+  ],
+  [
+   143.0,
+   142.8,
+   167.0,
+   155.3
+  ],
+  [
+   225.4,
+   297.7,
+   259.5,
+   432.0
+  ],
+  [
+   234.4,
+   281.1,
+   250.4,
+   293.6
+  ],
+  [
+   312.8,
+   331.3,
+   346.9,
+   432.0
+  ],
+  [
+   321.9,
+   314.6,
+   337.9,
+   327.1
+  ],
+  [
+   400.2,
+   382.6,
+   434.3,
+   432.0
+  ],
+  [
+   409.3,
+   366.0,
+   425.3,
+   378.5
+  ],
+  [
+   487.7,
+   181.2,
+   521.8,
+   432.0
+  ],
+  [
+   492.7,
+   164.5,
+   516.7,
+   177.0
+  ],
+  [
+   575.1,
+   135.8,
+   609.2,
+   432.0
+  ],
+  [
+   580.1,
+   119.1,
+   604.1,
+   131.6
+  ],
+  [
+   662.5,
+   370.8,
+   696.6,
+   432.0
+  ],
+  [
+   671.6,
+   354.1,
+   687.6,
+   366.6
+  ],
+  [
+   103.9,
+   366.8,
+   138.0,
+   432.0
+  ],
+  [
+   112.9,
+   350.2,
+   128.9,
+   362.7
+  ],
+  [
+   191.3,
+   279.9,
+   225.4,
+   432.0
+  ],
+  [
+   200.3,
+   263.3,
+   216.3,
+   275.8
+  ],
+  [
+   278.7,
+   175.3,
+   312.8,
+   432.0
+  ],
+  [
+   283.8,
+   158.6,
+   307.8,
+   171.1
+  ],
+  [
+   366.1,
+   313.5,
+   400.2,
+   432.0
+  ],
+  [
+   375.2,
+   296.9,
+   391.2,
+   309.4
+  ],
+  [
+   453.6,
+   199.0,
+   487.7,
+   432.0
+  ],
+  [
+   458.6,
+   182.3,
+   482.6,
+   194.8
+  ],
+  [
+   541.0,
+   159.5,
+   575.1,
+   432.0
+  ],
+  [
+   546.1,
+   142.8,
+   570.1,
+   155.3
+  ],
+  [
+   628.4,
+   149.6,
+   662.5,
+   432.0
+  ],
+  [
+   633.5,
+   132.9,
+   657.5,
+   145.4
+  ]
+ ],
+ "twin": {
+  "answer": 2,
+  "derivation": "Footwear=[138, 68, 51, 25, 99, 150, 31] vs Accessories=[33, 77, 130, 60, 118, 138, 143] -> 2",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "West",
+    "Island",
+    "North",
+    "Central",
+    "East",
+    "Coastal",
+    "South"
+   ],
+   "series": [
+    "Accessories",
+    "Footwear"
+   ],
+   "values": {
+    "Accessories": [
+     33,
+     77,
+     130,
+     60,
+     118,
+     138,
+     143
+    ],
+    "Footwear": [
+     138,
+     68,
+     51,
+     25,
+     99,
+     150,
+     31
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#B279A2",
+     "#9D755D",
+     "#E45756",
+     "#54A24B",
+     "#F58518",
+     "#4C78A8",
+     "#72B7B2"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 300
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

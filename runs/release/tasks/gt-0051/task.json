@@ -1,0 +1,205 @@
+{
+ "id": "gt-0051",
+ "seed": "7:51",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "logistics",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Comparing Eugene with Boston for the Freight series, which has the greater parcels shipped?",
+ "answer": "Eugene",
+ "answer_type": "category",
+ "options": [
+  "Eugene",
+  "Boston"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Eugene",
+   "Boston"
+  ]
+ },
+ "derivation": "Eugene=129, Boston=85 -> Eugene",
+ "params": {
+  "s": "Freight",
+  "c1": "Eugene",
+  "c2": "Boston",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Austin",
+   "Denver",
+   "Gary",
+   "Boston",
+   "Fresno",
+   "Eugene",
+   "Chicago"
+  ],
+  "series": [
+   "Freight",
+   "Air"
+  ],
+  "values": {
+   "Freight": [
+    63,
+    153,
+    132,
+    85,
+    78,
+    129,
+    60
+   ],
+   "Air": [
+    48,
+    147,
+    166,
+    176,
+    69,
+    84,
+    102
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#4C78A8",
+    "#72B7B2",
+    "#B279A2",
+    "#F58518",
+    "#E45756",
+    "#9D755D"
+   ],
+   "fontsize": 11,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 225
+  }
+ },
+ "spec_sha": "66096e4b66c7c7cf1008e4e134b809f958e24c9755218679bb2ae31395286616",
+ "evidence": [
+  "bar:Freight:Eugene",
+  "bar:Freight:Boston"
+ ],
+ "highlight": [
+  "bar:Freight:Eugene",
+  "bar:Freight:Boston"
+ ],
+ "highlight_boxes": [
+  [
+   541.0,
+   209.1,
+   575.1,
+   432.0
+  ],
+  [
+   544.6,
+   191.1,
+   571.6,
+   204.9
+  ],
+  [
+   366.1,
+   285.1,
+   400.2,
+   432.0
+  ],
+  [
+   374.2,
+   267.1,
+   392.2,
+   281.0
+  ]
+ ],
+ "twin": {
+  "answer": "Boston",
+  "derivation": "Eugene=129, Boston=157 -> Boston",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Austin",
+    "Denver",
+    "Gary",
+    "Boston",
+    "Fresno",
+    "Eugene",
+    "Chicago"
+   ],
+   "series": [
+    "Freight",
+    "Air"
+   ],
+   "values": {
+    "Freight": [
+     63,
+     153,
+     132,
+     157,
+     78,
+     129,
+     60
+    ],
+    "Air": [
+     48,
+     147,
+     166,
+     176,
+     69,
+     84,
+     102
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#4C78A8",
+     "#72B7B2",
+     "#B279A2",
+     "#F58518",
+     "#E45756",
+     "#9D755D"
+    ],
+    "fontsize": 11,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 225
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

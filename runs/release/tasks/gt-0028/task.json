@@ -1,0 +1,195 @@
+{
+ "id": "gt-0028",
+ "seed": "7:27",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "hospital",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Count the wards whose value is greater than 80.",
+ "answer": 3,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 4
+ },
+ "derivation": "values [96, 69, 129, 99], threshold 80 -> 3 above",
+ "params": {
+  "s": "Total",
+  "t": 80,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Pediatrics",
+   "Emergency",
+   "Surgery",
+   "Oncology"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    96,
+    69,
+    129,
+    99
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#9D755D",
+    "#E45756",
+    "#B279A2",
+    "#F58518",
+    "#4C78A8",
+    "#54A24B",
+    "#72B7B2"
+   ],
+   "fontsize": 9,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 15
+  }
+ },
+ "spec_sha": "8310412db04f2fe18b5569b5e989c2ba9657aab41c0177846e69263417bf2af5",
+ "evidence": [
+  "bar:Total:Pediatrics",
+  "bar:Total:Emergency",
+  "bar:Total:Surgery",
+  "bar:Total:Oncology"
+ ],
+ "highlight": [
+  "bar:Total:Pediatrics",
+  "bar:Total:Emergency",
+  "bar:Total:Surgery",
+  "bar:Total:Oncology"
+ ],
+ "highlight_boxes": [
+  [
+   141.6,
+   224.6,
+   261.6,
+   432.0
+  ],
+  [
+   193.6,
+   208.0,
+   209.6,
+   220.5
+  ],
+  [
+   335.1,
+   283.0,
+   455.1,
+   432.0
+  ],
+  [
+   387.1,
+   266.3,
+   403.1,
+   278.8
+  ],
+  [
+   528.6,
+   153.4,
+   648.6,
+   432.0
+  ],
+  [
+   576.6,
+   136.7,
+   600.6,
+   149.2
+  ],
+  [
+   722.1,
+   218.2,
+   842.1,
+   432.0
+  ],
+  [
+   774.1,
+   201.5,
+   790.1,
+   214.0
+  ]
+ ],
+ "twin": {
+  "answer": 2,
+  "derivation": "values [96, 69, 105, 55], threshold 80 -> 2 above",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Pediatrics",
+    "Emergency",
+    "Surgery",
+    "Oncology"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     96,
+     69,
+     105,
+     55
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#9D755D",
+     "#E45756",
+     "#B279A2",
+     "#F58518",
+     "#4C78A8",
+     "#54A24B",
+     "#72B7B2"
+    ],
+    "fontsize": 9,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 15
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

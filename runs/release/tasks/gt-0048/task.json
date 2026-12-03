@@ -1,0 +1,264 @@
+{
+ "id": "gt-0048",
+ "seed": "7:48",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "saas",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "Which product has the third-highest tickets?",
+ "answer": "Reports",
+ "answer_type": "category",
+ "options": [
+  "Alerts",
+  "Login",
+  "Reports",
+  "Sync",
+  "Billing",
+  "Mobile",
+  "Search"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Alerts",
+   "Login",
+   "Reports",
+   "Sync",
+   "Billing",
+   "Mobile",
+   "Search"
+  ]
+ },
+ "derivation": "order: Login=156 > Alerts=142 > Reports=121 > Billing=108 > Sync=95 > Mobile=62 > Search=36",
+ "params": {
+  "s": "Total",
+  "k": 3,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Alerts",
+   "Login",
+   "Reports",
+   "Sync",
+   "Billing",
+   "Mobile",
+   "Search"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    142,
+    156,
+    121,
+    95,
+    108,
+    62,
+    36
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#E45756",
+    "#F58518",
+    "#9D755D",
+    "#B279A2",
+    "#4C78A8",
+    "#72B7B2"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 210
+  }
+ },
+ "spec_sha": "dfa97e659200781bddd0ecd6f91a2d73f6864a6d545d9e18d83e23fc3dc43715",
+ "evidence": [
+  "bar:Total:Alerts",
+  "bar:Total:Login",
+  "bar:Total:Reports",
+  "bar:Total:Sync",
+  "bar:Total:Billing",
+  "bar:Total:Mobile",
+  "bar:Total:Search"
+ ],
+ "highlight": [
+  "bar:Total:Alerts",
+  "bar:Total:Login",
+  "bar:Total:Reports",
+  "bar:Total:Sync",
+  "bar:Total:Billing",
+  "bar:Total:Mobile",
+  "bar:Total:Search"
+ ],
+ "highlight_boxes": [
+  [
+   117.6,
+   151.6,
+   186.1,
+   432.0
+  ],
+  [
+   138.3,
+   133.5,
+   165.3,
+   147.4
+  ],
+  [
+   228.1,
+   123.9,
+   296.7,
+   432.0
+  ],
+  [
+   248.9,
+   105.9,
+   275.9,
+   119.8
+  ],
+  [
+   338.7,
+   193.0,
+   407.3,
+   432.0
+  ],
+  [
+   359.5,
+   175.0,
+   386.5,
+   188.9
+  ],
+  [
+   449.3,
+   244.4,
+   517.8,
+   432.0
+  ],
+  [
+   474.6,
+   226.4,
+   492.6,
+   240.2
+  ],
+  [
+   559.9,
+   218.7,
+   628.4,
+   432.0
+  ],
+  [
+   580.6,
+   200.7,
+   607.6,
+   214.6
+  ],
+  [
+   670.4,
+   309.6,
+   739.0,
+   432.0
+  ],
+  [
+   695.7,
+   291.5,
+   713.7,
+   305.4
+  ],
+  [
+   781.0,
+   360.9,
+   849.5,
+   432.0
+  ],
+  [
+   806.3,
+   342.9,
+   824.3,
+   356.8
+  ]
+ ],
+ "twin": {
+  "answer": "Search",
+  "derivation": "order: Login=156 > Alerts=142 > Search=130 > Reports=121 > Sync=95 > Mobile=62 > Billing=23",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Alerts",
+    "Login",
+    "Reports",
+    "Sync",
+    "Billing",
+    "Mobile",
+    "Search"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     142,
+     156,
+     121,
+     95,
+     23,
+     62,
+     130
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#E45756",
+     "#F58518",
+     "#9D755D",
+     "#B279A2",
+     "#4C78A8",
+     "#72B7B2"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 210
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

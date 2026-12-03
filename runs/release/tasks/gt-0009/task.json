@@ -1,0 +1,222 @@
+{
+ "id": "gt-0009",
+ "seed": "7:8",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "fulfilment",
+ "template": "reachable",
+ "reasoning": "multi-step",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Is there a route of arrows from 'In stock?' to 'Refunded'? Answer yes or no.",
+ "answer": true,
+ "answer_type": "boolean",
+ "options": null,
+ "tolerance": 0,
+ "space": {},
+ "derivation": "N3 -> N5",
+ "params": {
+  "a": "N3",
+  "b": "N5",
+  "v": 1
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "fulfilment",
+  "title": "Order fulfilment process",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 3,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Order received",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Notify",
+    "type": "process",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N3",
+    "label": "In stock?",
+    "type": "decision",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N4",
+    "label": "Delivered",
+    "type": "end",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N5",
+    "label": "Refunded",
+    "type": "end",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 2
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N2",
+    "N4"
+   ],
+   [
+    "N2",
+    "N5"
+   ],
+   [
+    "N3",
+    "N5"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "419354e1452ac4b8db2f26deb9acd67c42b3fb50704393d55b635a511f570685",
+ "evidence": [
+  "edge:N1>N2",
+  "edge:N1>N3",
+  "edge:N2>N4",
+  "edge:N2>N5",
+  "edge:N3>N5",
+  "node:N3",
+  "node:N5"
+ ],
+ "highlight": [
+  "node:N3",
+  "node:N5",
+  "edge:N3>N5"
+ ],
+ "highlight_boxes": [
+  [
+   398.0,
+   357.5,
+   502.0,
+   407.5
+  ],
+  [
+   758.0,
+   357.5,
+   862.0,
+   407.5
+  ],
+  [
+   504.0,
+   376.5,
+   756.0,
+   388.5
+  ]
+ ],
+ "twin": {
+  "answer": false,
+  "derivation": "no path N3 to N5",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "fulfilment",
+   "title": "Order fulfilment process",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 3,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Order received",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Notify",
+     "type": "process",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N3",
+     "label": "In stock?",
+     "type": "decision",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N4",
+     "label": "Delivered",
+     "type": "end",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N5",
+     "label": "Refunded",
+     "type": "end",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 2
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N2",
+     "N4"
+    ],
+    [
+     "N2",
+     "N5"
+    ],
+    [
+     "N3",
+     "N4"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

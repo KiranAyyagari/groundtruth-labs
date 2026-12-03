@@ -1,0 +1,226 @@
+{
+ "id": "gt-0056",
+ "seed": "7:56",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "saas",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 5,
+ "labeled": false,
+ "question": "Which product has the second-highest tickets for the Open series?",
+ "answer": "Billing",
+ "answer_type": "category",
+ "options": [
+  "Reports",
+  "Mobile",
+  "Login",
+  "Sync",
+  "Billing",
+  "Alerts"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Reports",
+   "Mobile",
+   "Login",
+   "Sync",
+   "Billing",
+   "Alerts"
+  ]
+ },
+ "derivation": "order: Alerts=144 > Billing=132 > Sync=98 > Login=72 > Mobile=64 > Reports=55",
+ "params": {
+  "s": "Open",
+  "k": 2,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Reports",
+   "Mobile",
+   "Login",
+   "Sync",
+   "Billing",
+   "Alerts"
+  ],
+  "series": [
+   "Open",
+   "Resolved"
+  ],
+  "values": {
+   "Open": [
+    55,
+    64,
+    72,
+    98,
+    132,
+    144
+   ],
+   "Resolved": [
+    58,
+    45,
+    26,
+    95,
+    53,
+    32
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#4C78A8",
+    "#B279A2",
+    "#9D755D",
+    "#F58518",
+    "#72B7B2",
+    "#54A24B"
+   ],
+   "fontsize": 11,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 240
+  }
+ },
+ "spec_sha": "64bce8077c63d54d56e6ee4a606a4934460cad558f78f80d05e05b56038aad36",
+ "evidence": [
+  "bar:Open:Reports",
+  "bar:Open:Mobile",
+  "bar:Open:Login",
+  "bar:Open:Sync",
+  "bar:Open:Billing",
+  "bar:Open:Alerts"
+ ],
+ "highlight": [
+  "bar:Open:Reports",
+  "bar:Open:Mobile",
+  "bar:Open:Login",
+  "bar:Open:Sync",
+  "bar:Open:Billing",
+  "bar:Open:Alerts"
+ ],
+ "highlight_boxes": [
+  [
+   106.9,
+   323.4,
+   146.7,
+   432.0
+  ],
+  [
+   208.9,
+   305.6,
+   248.7,
+   432.0
+  ],
+  [
+   310.9,
+   289.8,
+   350.7,
+   432.0
+  ],
+  [
+   412.9,
+   238.5,
+   452.7,
+   432.0
+  ],
+  [
+   514.9,
+   171.3,
+   554.7,
+   432.0
+  ],
+  [
+   616.9,
+   147.6,
+   656.7,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Login",
+  "derivation": "order: Billing=132 > Login=72 > Mobile=64 > Reports=55 > Alerts=37 > Sync=23",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Reports",
+    "Mobile",
+    "Login",
+    "Sync",
+    "Billing",
+    "Alerts"
+   ],
+   "series": [
+    "Open",
+    "Resolved"
+   ],
+   "values": {
+    "Open": [
+     55,
+     64,
+     72,
+     23,
+     132,
+     37
+    ],
+    "Resolved": [
+     58,
+     45,
+     26,
+     95,
+     53,
+     32
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#4C78A8",
+     "#B279A2",
+     "#9D755D",
+     "#F58518",
+     "#72B7B2",
+     "#54A24B"
+    ],
+    "fontsize": 11,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 240
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

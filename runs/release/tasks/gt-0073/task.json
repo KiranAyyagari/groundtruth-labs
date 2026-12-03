@@ -1,0 +1,176 @@
+{
+ "id": "gt-0073",
+ "seed": "7:73",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "retail",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "What is the difference between South and Central for the Footwear series, in $K? (South minus Central)",
+ "answer": 34,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 8,
+ "space": {
+  "lo": 0,
+  "hi": 175
+ },
+ "derivation": "South=145 minus Central=111 = 34",
+ "params": {
+  "s": "Footwear",
+  "c1": "South",
+  "c2": "Central",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "South",
+   "Coastal",
+   "Central",
+   "East",
+   "North"
+  ],
+  "series": [
+   "Apparel",
+   "Footwear"
+  ],
+  "values": {
+   "Apparel": [
+    137,
+    125,
+    86,
+    69,
+    117
+   ],
+   "Footwear": [
+    145,
+    82,
+    111,
+    54,
+    117
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#B279A2",
+    "#E45756",
+    "#4C78A8",
+    "#F58518",
+    "#9D755D",
+    "#54A24B"
+   ],
+   "fontsize": 9,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 150
+  }
+ },
+ "spec_sha": "0c0826e7c34869daeb67ba342427dbd4c3d71cd20894f7a9db7433d1353ad483",
+ "evidence": [
+  "bar:Footwear:South",
+  "bar:Footwear:Central"
+ ],
+ "highlight": [
+  "bar:Footwear:South",
+  "bar:Footwear:Central"
+ ],
+ "highlight_boxes": [
+  [
+   158.9,
+   145.6,
+   206.7,
+   432.0
+  ],
+  [
+   403.7,
+   212.8,
+   451.5,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 87,
+  "derivation": "South=133 minus Central=46 = 87",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "South",
+    "Coastal",
+    "Central",
+    "East",
+    "North"
+   ],
+   "series": [
+    "Apparel",
+    "Footwear"
+   ],
+   "values": {
+    "Apparel": [
+     137,
+     125,
+     86,
+     69,
+     117
+    ],
+    "Footwear": [
+     133,
+     82,
+     46,
+     54,
+     117
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#B279A2",
+     "#E45756",
+     "#4C78A8",
+     "#F58518",
+     "#9D755D",
+     "#54A24B"
+    ],
+    "fontsize": 9,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 150
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "id": "gt-0033",
+ "seed": "7:32",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "energy",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Which slice has the third-largest share?",
+ "answer": "Birch",
+ "answer_type": "category",
+ "options": [
+  "Birch",
+  "Alder",
+  "Grove",
+  "Fjord",
+  "Dune"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Birch",
+   "Alder",
+   "Grove",
+   "Fjord",
+   "Dune"
+  ]
+ },
+ "derivation": "order: Dune=29 > Fjord=24 > Birch=20 > Grove=16 > Alder=11",
+ "params": {
+  "s": "Share",
+  "k": 3,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "energy",
+  "period_kind": "entity",
+  "title": "Share of output by plant",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Output (GWh)",
+  "legend_title": "Share",
+  "unit": "GWh",
+  "metric": "output",
+  "entity_singular": "plant",
+  "entity_plural": "plants",
+  "categories": [
+   "Birch",
+   "Alder",
+   "Grove",
+   "Fjord",
+   "Dune"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    20,
+    11,
+    16,
+    24,
+    29
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#54A24B",
+    "#B279A2",
+    "#4C78A8",
+    "#72B7B2",
+    "#9D755D",
+    "#E45756"
+   ],
+   "fontsize": 9,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 15
+  }
+ },
+ "spec_sha": "8045ef9429836a6324735af987c5e0801ab532a10dc15eb45c0496084e011d25",
+ "evidence": [
+  "slice:Birch",
+  "slice:Alder",
+  "slice:Grove",
+  "slice:Fjord",
+  "slice:Dune"
+ ],
+ "highlight": [
+  "slice:Birch",
+  "slice:Alder",
+  "slice:Grove",
+  "slice:Fjord",
+  "slice:Dune"
+ ],
+ "highlight_boxes": [
+  [
+   297.0,
+   236.1,
+   469.8,
+   425.7
+  ],
+  [
+   400.9,
+   320.4,
+   431.9,
+   332.9
+  ],
+  [
+   277.1,
+   280.8,
+   391.1,
+   453.6
+  ],
+  [
+   310.7,
+   399.0,
+   341.7,
+   411.5
+  ],
+  [
+   141.4,
+   280.8,
+   297.0,
+   452.5
+  ],
+  [
+   207.4,
+   378.8,
+   238.4,
+   391.3
+  ],
+  [
+   124.2,
+   130.3,
+   297.0,
+   356.0
+  ],
+  [
+   159.5,
+   236.3,
+   190.5,
+   248.8
+  ],
+  [
+   212.2,
+   108.0,
+   463.9,
+   280.8
+  ],
+  [
+   331.1,
+   156.7,
+   362.1,
+   169.2
+  ]
+ ],
+ "twin": {
+  "answer": "Grove",
+  "derivation": "order: Dune=47 > Birch=20 > Grove=16 > Alder=11 > Fjord=6",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "energy",
+   "period_kind": "entity",
+   "title": "Share of output by plant",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Output (GWh)",
+   "legend_title": "Share",
+   "unit": "GWh",
+   "metric": "output",
+   "entity_singular": "plant",
+   "entity_plural": "plants",
+   "categories": [
+    "Birch",
+    "Alder",
+    "Grove",
+    "Fjord",
+    "Dune"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     20,
+     11,
+     16,
+     6,
+     47
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#54A24B",
+     "#B279A2",
+     "#4C78A8",
+     "#72B7B2",
+     "#9D755D",
+     "#E45756"
+    ],
+    "fontsize": 9,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 15
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

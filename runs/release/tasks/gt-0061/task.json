@@ -1,0 +1,414 @@
+{
+ "id": "gt-0061",
+ "seed": "7:61",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "loans",
+ "template": "reachable",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "Is there a route of arrows from 'Price' to 'Income proof'? Answer yes or no.",
+ "answer": false,
+ "answer_type": "boolean",
+ "options": null,
+ "tolerance": 0,
+ "space": {},
+ "derivation": "no path N2 to N10",
+ "params": {
+  "a": "N2",
+  "b": "N10",
+  "v": 1
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "loans",
+  "title": "Loan approval workflow",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 5,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Application",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Price",
+    "type": "process",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N3",
+    "label": "Credit pull",
+    "type": "process",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N4",
+    "label": "Appraise",
+    "type": "process",
+    "layer": 1,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N5",
+    "label": "Offer",
+    "type": "process",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N6",
+    "label": "Within limit?",
+    "type": "decision",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N7",
+    "label": "Docs full?",
+    "type": "decision",
+    "layer": 2,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N8",
+    "label": "Underwrite",
+    "type": "process",
+    "layer": 3,
+    "row": 0,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N9",
+    "label": "Archive",
+    "type": "process",
+    "layer": 3,
+    "row": 1,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N10",
+    "label": "Income proof",
+    "type": "process",
+    "layer": 3,
+    "row": 2,
+    "rows_in_layer": 3
+   },
+   {
+    "id": "N11",
+    "label": "Funded",
+    "type": "end",
+    "layer": 4,
+    "row": 0,
+    "rows_in_layer": 1
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N1",
+    "N4"
+   ],
+   [
+    "N10",
+    "N11"
+   ],
+   [
+    "N2",
+    "N7"
+   ],
+   [
+    "N3",
+    "N5"
+   ],
+   [
+    "N3",
+    "N7"
+   ],
+   [
+    "N4",
+    "N5"
+   ],
+   [
+    "N4",
+    "N6"
+   ],
+   [
+    "N5",
+    "N10"
+   ],
+   [
+    "N5",
+    "N8"
+   ],
+   [
+    "N6",
+    "N8"
+   ],
+   [
+    "N6",
+    "N9"
+   ],
+   [
+    "N7",
+    "N8"
+   ],
+   [
+    "N8",
+    "N11"
+   ],
+   [
+    "N9",
+    "N11"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "564a73fc74b8cae11ec9ca257cd8c4dd4d25a3121ee3fdbb66b5020ae0e41fb9",
+ "evidence": [
+  "edge:N1>N2",
+  "edge:N1>N3",
+  "edge:N1>N4",
+  "edge:N10>N11",
+  "edge:N2>N7",
+  "edge:N3>N5",
+  "edge:N3>N7",
+  "edge:N4>N5",
+  "edge:N4>N6",
+  "edge:N5>N10",
+  "edge:N5>N8",
+  "edge:N6>N8",
+  "edge:N6>N9",
+  "edge:N7>N8",
+  "edge:N8>N11",
+  "edge:N9>N11",
+  "node:N2",
+  "node:N10"
+ ],
+ "highlight": [
+  "node:N2",
+  "node:N10"
+ ],
+ "highlight_boxes": [
+  [
+   218.0,
+   153.3,
+   322.0,
+   203.3
+  ],
+  [
+   578.0,
+   386.7,
+   682.0,
+   436.7
+  ]
+ ],
+ "twin": {
+  "answer": true,
+  "derivation": "N2 -> N5 -> N10",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "loans",
+   "title": "Loan approval workflow",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 5,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Application",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Price",
+     "type": "process",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N3",
+     "label": "Credit pull",
+     "type": "process",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N4",
+     "label": "Appraise",
+     "type": "process",
+     "layer": 1,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N5",
+     "label": "Offer",
+     "type": "process",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N6",
+     "label": "Within limit?",
+     "type": "decision",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N7",
+     "label": "Docs full?",
+     "type": "decision",
+     "layer": 2,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N8",
+     "label": "Underwrite",
+     "type": "process",
+     "layer": 3,
+     "row": 0,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N9",
+     "label": "Archive",
+     "type": "process",
+     "layer": 3,
+     "row": 1,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N10",
+     "label": "Income proof",
+     "type": "process",
+     "layer": 3,
+     "row": 2,
+     "rows_in_layer": 3
+    },
+    {
+     "id": "N11",
+     "label": "Funded",
+     "type": "end",
+     "layer": 4,
+     "row": 0,
+     "rows_in_layer": 1
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N1",
+     "N4"
+    ],
+    [
+     "N10",
+     "N11"
+    ],
+    [
+     "N2",
+     "N5"
+    ],
+    [
+     "N2",
+     "N7"
+    ],
+    [
+     "N3",
+     "N5"
+    ],
+    [
+     "N3",
+     "N7"
+    ],
+    [
+     "N4",
+     "N5"
+    ],
+    [
+     "N4",
+     "N6"
+    ],
+    [
+     "N5",
+     "N10"
+    ],
+    [
+     "N5",
+     "N8"
+    ],
+    [
+     "N6",
+     "N8"
+    ],
+    [
+     "N6",
+     "N9"
+    ],
+    [
+     "N7",
+     "N8"
+    ],
+    [
+     "N8",
+     "N11"
+    ],
+    [
+     "N9",
+     "N11"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

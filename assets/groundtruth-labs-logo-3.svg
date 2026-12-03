@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-label="GroundTruth Labs logo, version 3">
+  <rect width="760" height="240" rx="18" fill="#FAFAF7"/>
+
+  <!-- Monogram: a "G" ring whose inner bar becomes a "T"; the stem lands on a ground point -->
+  <g transform="translate(20,20)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- G ring (open at the upper right) -->
+    <path d="M168 62 A72 72 0 1 0 172 112 L172 100 L112 100" stroke="#1F2937" stroke-width="16"/>
+    <!-- T crossbar and stem -->
+    <line x1="82" y1="70" x2="142" y2="70" stroke="#F97316" stroke-width="16"/>
+    <line x1="112" y1="70" x2="112" y2="138" stroke="#F97316" stroke-width="16"/>
+  </g>
+  <!-- Ground point + baseline the T stem lands on -->
+  <circle cx="132" cy="170" r="9" fill="#FAFAF7" stroke="#1F2937" stroke-width="5"/>
+  <line x1="52" y1="196" x2="212" y2="196" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+
+  <!-- Wordmark -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="252" y="112" font-size="58" font-weight="300" fill="#1F2937" letter-spacing="-0.5">Ground<tspan font-weight="800" fill="#F97316">Truth</tspan></text>
+    <line x1="254" y1="136" x2="704" y2="136" stroke="#1F2937" stroke-width="2"/>
+    <text x="254" y="176" font-size="26" font-weight="600" fill="#1F2937" letter-spacing="16">LABS</text>
+    <text x="254" y="206" font-size="16" fill="#6B7280" letter-spacing="1.2">Trusted benchmarks for visual AI.</text>
+  </g>
+</svg>

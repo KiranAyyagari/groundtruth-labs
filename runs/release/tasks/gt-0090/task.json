@@ -1,0 +1,191 @@
+{
+ "id": "gt-0090",
+ "seed": "7:90",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "hospital",
+ "template": "share",
+ "reasoning": "arithmetic",
+ "difficulty": 5,
+ "labeled": false,
+ "question": "What percentage of the Oncology total comes from Outpatient?",
+ "answer": 32,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 140
+ },
+ "derivation": "Outpatient=36 of total 114 = 32%",
+ "params": {
+  "c": "Oncology",
+  "s": "Outpatient",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Emergency",
+   "Orthopedics",
+   "Oncology",
+   "Surgery"
+  ],
+  "series": [
+   "Transfers",
+   "Outpatient",
+   "Inpatient"
+  ],
+  "values": {
+   "Transfers": [
+    49,
+    45,
+    26,
+    29
+   ],
+   "Outpatient": [
+    31,
+    17,
+    36,
+    47
+   ],
+   "Inpatient": [
+    18,
+    49,
+    52,
+    36
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#E45756",
+    "#4C78A8",
+    "#9D755D",
+    "#72B7B2",
+    "#54A24B",
+    "#B279A2"
+   ],
+   "fontsize": 11,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 225
+  }
+ },
+ "spec_sha": "7851d771446d2248e89f06499d0e079e2fc53179c2d4240d7487ea2d1bf9d773",
+ "evidence": [
+  "bar:Transfers:Oncology",
+  "bar:Outpatient:Oncology",
+  "bar:Inpatient:Oncology"
+ ],
+ "highlight": [
+  "bar:Transfers:Oncology",
+  "bar:Outpatient:Oncology",
+  "bar:Inpatient:Oncology"
+ ],
+ "highlight_boxes": [
+  [
+   435.9,
+   367.8,
+   530.7,
+   432.0
+  ],
+  [
+   435.9,
+   278.9,
+   530.7,
+   367.8
+  ],
+  [
+   435.9,
+   150.6,
+   530.7,
+   278.9
+  ]
+ ],
+ "twin": {
+  "answer": 43,
+  "derivation": "Outpatient=36 of total 83 = 43%",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Emergency",
+    "Orthopedics",
+    "Oncology",
+    "Surgery"
+   ],
+   "series": [
+    "Transfers",
+    "Outpatient",
+    "Inpatient"
+   ],
+   "values": {
+    "Transfers": [
+     49,
+     45,
+     22,
+     29
+    ],
+    "Outpatient": [
+     31,
+     17,
+     36,
+     47
+    ],
+    "Inpatient": [
+     18,
+     49,
+     25,
+     36
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#E45756",
+     "#4C78A8",
+     "#9D755D",
+     "#72B7B2",
+     "#54A24B",
+     "#B279A2"
+    ],
+    "fontsize": 11,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 225
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

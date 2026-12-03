@@ -1,0 +1,288 @@
+{"task_id": "gt-0001", "condition": "orig", "raw": "FINAL: Coastal", "parsed": "Coastal", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0001", "condition": "twin", "raw": "FINAL: Coastal", "parsed": "Coastal", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0001", "condition": "ablated", "raw": "FINAL: Coastal", "parsed": "Coastal", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0002", "condition": "orig", "raw": "FINAL: 120", "parsed": 120.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0002", "condition": "twin", "raw": "FINAL: 175", "parsed": 175.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0002", "condition": "ablated", "raw": "FINAL: 41", "parsed": 41.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0003", "condition": "orig", "raw": "FINAL: 53", "parsed": 53.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0003", "condition": "twin", "raw": "FINAL: 190", "parsed": 190.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0003", "condition": "ablated", "raw": "FINAL: 19", "parsed": 19.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0004", "condition": "orig", "raw": "FINAL: Fresno", "parsed": "Fresno", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0004", "condition": "twin", "raw": "FINAL: Denver", "parsed": "Denver", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0004", "condition": "ablated", "raw": "FINAL: Fresno", "parsed": "Fresno", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0005", "condition": "orig", "raw": "FINAL: 160", "parsed": 160.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0005", "condition": "twin", "raw": "FINAL: 133", "parsed": 133.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0005", "condition": "ablated", "raw": "FINAL: 90", "parsed": 90.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0006", "condition": "orig", "raw": "FINAL: South", "parsed": "South", "correct": true, "error": null}
+{"task_id": "gt-0006", "condition": "twin", "raw": "FINAL: Central", "parsed": "Central", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0006", "condition": "ablated", "raw": "FINAL: Coastal", "parsed": "Coastal", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0007", "condition": "orig", "raw": "FINAL: 89", "parsed": 89.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0007", "condition": "twin", "raw": "FINAL: 118", "parsed": 118.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0007", "condition": "ablated", "raw": "FINAL: 93", "parsed": 93.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0008", "condition": "orig", "raw": "FINAL: 33", "parsed": 33.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0008", "condition": "twin", "raw": "FINAL: 20", "parsed": 20.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0008", "condition": "ablated", "raw": "FINAL: 14", "parsed": 14.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0009", "condition": "orig", "raw": "FINAL: yes", "parsed": true, "correct": true, "error": null}
+{"task_id": "gt-0009", "condition": "twin", "raw": "FINAL: no", "parsed": false, "correct": true, "error": null}
+{"task_id": "gt-0009", "condition": "ablated", "raw": "FINAL: no", "parsed": false, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0010", "condition": "orig", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0010", "condition": "twin", "raw": "FINAL: 7", "parsed": 7.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0010", "condition": "ablated", "raw": "FINAL: 6", "parsed": 6.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0011", "condition": "orig", "raw": "FINAL: 0", "parsed": 0.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0011", "condition": "twin", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0011", "condition": "ablated", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0012", "condition": "orig", "raw": "FINAL: Oncology", "parsed": "Oncology", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0012", "condition": "twin", "raw": "FINAL: Pediatrics", "parsed": "Pediatrics", "correct": true, "error": null}
+{"task_id": "gt-0012", "condition": "ablated", "raw": "FINAL: Orthopedics", "parsed": "Orthopedics", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0013", "condition": "orig", "raw": "FINAL: 47", "parsed": 47.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0013", "condition": "twin", "raw": "FINAL: 88", "parsed": 88.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0013", "condition": "ablated", "raw": "FINAL: 100", "parsed": 100.0, "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0014", "condition": "orig", "raw": "FINAL: Mar", "parsed": "Mar", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0014", "condition": "twin", "raw": "FINAL: Feb", "parsed": "Feb", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0014", "condition": "ablated", "raw": "FINAL: Feb", "parsed": "Feb", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0015", "condition": "orig", "raw": "FINAL: 81", "parsed": 81.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0015", "condition": "twin", "raw": "FINAL: 69", "parsed": 69.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0015", "condition": "ablated", "raw": "FINAL: 34", "parsed": 34.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0016", "condition": "orig", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0016", "condition": "twin", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0016", "condition": "ablated", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0017", "condition": "orig", "raw": "FINAL: 0", "parsed": 0.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0017", "condition": "twin", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0017", "condition": "ablated", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0018", "condition": "orig", "raw": "FINAL: Alder", "parsed": "Alder", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0018", "condition": "twin", "raw": "FINAL: Alder", "parsed": "Alder", "correct": true, "error": null}
+{"task_id": "gt-0018", "condition": "ablated", "raw": "FINAL: Grove", "parsed": "Grove", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0019", "condition": "orig", "raw": "FINAL: Reply", "parsed": "Reply", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0019", "condition": "twin", "raw": "FINAL: Deploy", "parsed": "Deploy", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0019", "condition": "ablated", "raw": "FINAL: Escalated", "parsed": "Escalated", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0020", "condition": "orig", "raw": "FINAL: 42", "parsed": 42.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0020", "condition": "twin", "raw": "FINAL: 80", "parsed": 80.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0020", "condition": "ablated", "raw": "FINAL: 43", "parsed": 43.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0021", "condition": "orig", "raw": "FINAL: 78", "parsed": 78.0, "correct": true, "error": null}
+{"task_id": "gt-0021", "condition": "twin", "raw": "FINAL: 53", "parsed": 53.0, "correct": true, "error": null}
+{"task_id": "gt-0021", "condition": "ablated", "raw": "FINAL: 164", "parsed": 164.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0022", "condition": "orig", "raw": "FINAL: 11", "parsed": 11.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0022", "condition": "twin", "raw": "FINAL: 138", "parsed": 138.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0022", "condition": "ablated", "raw": "FINAL: 74", "parsed": 74.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0023", "condition": "orig", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0023", "condition": "twin", "raw": "FINAL: 138", "parsed": 138.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0023", "condition": "ablated", "raw": "FINAL: 30", "parsed": 30.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0024", "condition": "orig", "raw": "FINAL: North", "parsed": "North", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0024", "condition": "twin", "raw": "FINAL: Island", "parsed": "Island", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0024", "condition": "ablated", "raw": "FINAL: Island", "parsed": "Island", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0025", "condition": "orig", "raw": "FINAL: Q1 '24", "parsed": "Q1 '24", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0025", "condition": "twin", "raw": "FINAL: Q1 '24", "parsed": "Q1 '24", "correct": true, "error": null}
+{"task_id": "gt-0025", "condition": "ablated", "raw": "FINAL: Q1 '24", "parsed": "Q1 '24", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0026", "condition": "orig", "raw": "FINAL: May", "parsed": "May", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0026", "condition": "twin", "raw": "FINAL: Mar", "parsed": "Mar", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0026", "condition": "ablated", "raw": "FINAL: Jun", "parsed": "Jun", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0027", "condition": "orig", "raw": "FINAL: Needs info?", "parsed": "Needs info?", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0027", "condition": "twin", "raw": "FINAL: Closed", "parsed": "Closed", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0027", "condition": "ablated", "raw": "FINAL: Needs info?", "parsed": "Needs info?", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0028", "condition": "orig", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0028", "condition": "twin", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0028", "condition": "ablated", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0029", "condition": "orig", "raw": "FINAL: Jul", "parsed": "Jul", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0029", "condition": "twin", "raw": "FINAL: Jun", "parsed": "Jun", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0029", "condition": "ablated", "raw": "FINAL: May", "parsed": "May", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0030", "condition": "orig", "raw": "FINAL: 33", "parsed": 33.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0030", "condition": "twin", "raw": "FINAL: 123", "parsed": 123.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0030", "condition": "ablated", "raw": "FINAL: 120", "parsed": 120.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0031", "condition": "orig", "raw": "FINAL: Mar to Apr", "parsed": "Mar to Apr", "correct": true, "error": null}
+{"task_id": "gt-0031", "condition": "twin", "raw": "FINAL: Feb to Mar", "parsed": "Feb to Mar", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0031", "condition": "ablated", "raw": "FINAL: Apr to May", "parsed": "Apr to May", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0032", "condition": "orig", "raw": "FINAL: West", "parsed": "West", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0032", "condition": "twin", "raw": "FINAL: Coastal", "parsed": "Coastal", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0032", "condition": "ablated", "raw": "FINAL: South", "parsed": "South", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0033", "condition": "orig", "raw": "FINAL: Grove", "parsed": "Grove", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0033", "condition": "twin", "raw": "FINAL: Fjord", "parsed": "Fjord", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0033", "condition": "ablated", "raw": "FINAL: Fjord", "parsed": "Fjord", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0034", "condition": "orig", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0034", "condition": "twin", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0034", "condition": "ablated", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0035", "condition": "orig", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0035", "condition": "twin", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0035", "condition": "ablated", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0036", "condition": "orig", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0036", "condition": "twin", "raw": "FINAL: 6", "parsed": 6.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0036", "condition": "ablated", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0037", "condition": "orig", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0037", "condition": "twin", "raw": "FINAL: 91", "parsed": 91.0, "correct": true, "error": null}
+{"task_id": "gt-0037", "condition": "ablated", "raw": "FINAL: 87", "parsed": 87.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0038", "condition": "orig", "raw": "FINAL: 105", "parsed": 105.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0038", "condition": "twin", "raw": "FINAL: 63", "parsed": 63.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0038", "condition": "ablated", "raw": "FINAL: 167", "parsed": 167.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0039", "condition": "orig", "raw": "FINAL: 42", "parsed": 42.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0039", "condition": "twin", "raw": "FINAL: 80", "parsed": 80.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0039", "condition": "ablated", "raw": "FINAL: 22", "parsed": 22.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0040", "condition": "orig", "raw": "FINAL: Island", "parsed": "Island", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0040", "condition": "twin", "raw": "FINAL: Coastal", "parsed": "Coastal", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0040", "condition": "ablated", "raw": "FINAL: West", "parsed": "West", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0041", "condition": "orig", "raw": "FINAL: 109", "parsed": 109.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0041", "condition": "twin", "raw": "FINAL: 56", "parsed": 56.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0041", "condition": "ablated", "raw": "FINAL: 129", "parsed": 129.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0042", "condition": "orig", "raw": "FINAL: 6", "parsed": 6.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0042", "condition": "twin", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0042", "condition": "ablated", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0043", "condition": "orig", "raw": "FINAL: no", "parsed": false, "correct": false, "error": null, "error_type": "flipped_yes_no"}
+{"task_id": "gt-0043", "condition": "twin", "raw": "FINAL: no", "parsed": false, "correct": true, "error": null}
+{"task_id": "gt-0043", "condition": "ablated", "raw": "FINAL: yes", "parsed": true, "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0044", "condition": "orig", "raw": "FINAL: 64", "parsed": 64.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0044", "condition": "twin", "raw": "FINAL: 140", "parsed": 140.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0044", "condition": "ablated", "raw": "FINAL: 93", "parsed": 93.0, "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0045", "condition": "orig", "raw": "FINAL: 38", "parsed": 38.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0045", "condition": "twin", "raw": "FINAL: 59", "parsed": 59.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0045", "condition": "ablated", "raw": "FINAL: 38", "parsed": 38.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0046", "condition": "orig", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0046", "condition": "twin", "raw": "FINAL: 117", "parsed": 117.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0046", "condition": "ablated", "raw": "FINAL: 109", "parsed": 109.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0047", "condition": "orig", "raw": "FINAL: 49", "parsed": 49.0, "correct": false, "error": null, "error_type": "near_miss"}
+{"task_id": "gt-0047", "condition": "twin", "raw": "FINAL: 126", "parsed": 126.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0047", "condition": "ablated", "raw": "FINAL: 100", "parsed": 100.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0048", "condition": "orig", "raw": "FINAL: Reports", "parsed": "Reports", "correct": true, "error": null}
+{"task_id": "gt-0048", "condition": "twin", "raw": "FINAL: Search", "parsed": "Search", "correct": true, "error": null}
+{"task_id": "gt-0048", "condition": "ablated", "raw": "FINAL: Search", "parsed": "Search", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0049", "condition": "orig", "raw": "FINAL: Emergency", "parsed": "Emergency", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0049", "condition": "twin", "raw": "FINAL: Emergency", "parsed": "Emergency", "correct": true, "error": null}
+{"task_id": "gt-0049", "condition": "ablated", "raw": "FINAL: Surgery", "parsed": "Surgery", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0050", "condition": "orig", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0050", "condition": "twin", "raw": "FINAL: 6", "parsed": 6.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0050", "condition": "ablated", "raw": "FINAL: 0", "parsed": 0.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0051", "condition": "orig", "raw": "FINAL: Boston", "parsed": "Boston", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0051", "condition": "twin", "raw": "FINAL: Boston", "parsed": "Boston", "correct": true, "error": null}
+{"task_id": "gt-0051", "condition": "ablated", "raw": "FINAL: Eugene", "parsed": "Eugene", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0052", "condition": "orig", "raw": "FINAL: Denver", "parsed": "Denver", "correct": true, "error": null}
+{"task_id": "gt-0052", "condition": "twin", "raw": "FINAL: Fresno", "parsed": "Fresno", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0052", "condition": "ablated", "raw": "FINAL: Fresno", "parsed": "Fresno", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0053", "condition": "orig", "raw": "FINAL: Search", "parsed": "Search", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0053", "condition": "twin", "raw": "FINAL: Search", "parsed": "Search", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0053", "condition": "ablated", "raw": "FINAL: Sync", "parsed": "Sync", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0054", "condition": "orig", "raw": "FINAL: 163", "parsed": 163.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0054", "condition": "twin", "raw": "FINAL: 140", "parsed": 140.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0054", "condition": "ablated", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0055", "condition": "orig", "raw": "FINAL: 175", "parsed": 175.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0055", "condition": "twin", "raw": "FINAL: 101", "parsed": 101.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0055", "condition": "ablated", "raw": "FINAL: 63", "parsed": 63.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0056", "condition": "orig", "raw": "FINAL: Billing", "parsed": "Billing", "correct": true, "error": null}
+{"task_id": "gt-0056", "condition": "twin", "raw": "FINAL: Alerts", "parsed": "Alerts", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0056", "condition": "ablated", "raw": "FINAL: Billing", "parsed": "Billing", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0057", "condition": "orig", "raw": "FINAL: 127", "parsed": 127.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0057", "condition": "twin", "raw": "FINAL: 84", "parsed": 84.0, "correct": true, "error": null}
+{"task_id": "gt-0057", "condition": "ablated", "raw": "FINAL: 54", "parsed": 54.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0058", "condition": "orig", "raw": "FINAL: Surgery", "parsed": "Surgery", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0058", "condition": "twin", "raw": "FINAL: Emergency", "parsed": "Emergency", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0058", "condition": "ablated", "raw": "FINAL: Neurology", "parsed": "Neurology", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0059", "condition": "orig", "raw": "FINAL: 179", "parsed": 179.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0059", "condition": "twin", "raw": "FINAL: 95", "parsed": 95.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0059", "condition": "ablated", "raw": "FINAL: 153", "parsed": 153.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0060", "condition": "orig", "raw": "FINAL: 62", "parsed": 62.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0060", "condition": "twin", "raw": "FINAL: 86", "parsed": 86.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0060", "condition": "ablated", "raw": "FINAL: 32", "parsed": 32.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0061", "condition": "orig", "raw": "FINAL: no", "parsed": false, "correct": true, "error": null}
+{"task_id": "gt-0061", "condition": "twin", "raw": "FINAL: no", "parsed": false, "correct": false, "error": null, "error_type": "flipped_yes_no"}
+{"task_id": "gt-0061", "condition": "ablated", "raw": "FINAL: yes", "parsed": true, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0062", "condition": "orig", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0062", "condition": "twin", "raw": "FINAL: 6", "parsed": 6.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0062", "condition": "ablated", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0063", "condition": "orig", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0063", "condition": "twin", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0063", "condition": "ablated", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0064", "condition": "orig", "raw": "FINAL: Central", "parsed": "Central", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0064", "condition": "twin", "raw": "FINAL: South", "parsed": "South", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0064", "condition": "ablated", "raw": "FINAL: South", "parsed": "South", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0065", "condition": "orig", "raw": "FINAL: 15", "parsed": 15.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0065", "condition": "twin", "raw": "FINAL: 157", "parsed": 157.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0065", "condition": "ablated", "raw": "FINAL: 82", "parsed": 82.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0066", "condition": "orig", "raw": "FINAL: Q2 '25", "parsed": "Q2 '25", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0066", "condition": "twin", "raw": "FINAL: Q4 '24", "parsed": "Q4 '24", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0066", "condition": "ablated", "raw": "FINAL: Q2 '25", "parsed": "Q2 '25", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0067", "condition": "orig", "raw": "FINAL: 57", "parsed": 57.0, "correct": false, "error": null, "error_type": "near_miss"}
+{"task_id": "gt-0067", "condition": "twin", "raw": "FINAL: 27", "parsed": 27.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0067", "condition": "ablated", "raw": "FINAL: 85", "parsed": 85.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0068", "condition": "orig", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0068", "condition": "twin", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0068", "condition": "ablated", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0069", "condition": "orig", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0069", "condition": "twin", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0069", "condition": "ablated", "raw": "FINAL: 1", "parsed": 1.0, "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0070", "condition": "orig", "raw": "FINAL: Pediatrics", "parsed": "Pediatrics", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0070", "condition": "twin", "raw": "FINAL: Pediatrics", "parsed": "Pediatrics", "correct": true, "error": null}
+{"task_id": "gt-0070", "condition": "ablated", "raw": "FINAL: Orthopedics", "parsed": "Orthopedics", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0071", "condition": "orig", "raw": "FINAL: Ship", "parsed": "Ship", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0071", "condition": "twin", "raw": "FINAL: Order received", "parsed": "Order received", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0071", "condition": "ablated", "raw": "FINAL: Cancelled", "parsed": "Cancelled", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0072", "condition": "orig", "raw": "FINAL: 62", "parsed": 62.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0072", "condition": "twin", "raw": "FINAL: 69", "parsed": 69.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0072", "condition": "ablated", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0073", "condition": "orig", "raw": "FINAL: 136", "parsed": 136.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0073", "condition": "twin", "raw": "FINAL: 115", "parsed": 115.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0073", "condition": "ablated", "raw": "FINAL: 161", "parsed": 161.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0074", "condition": "orig", "raw": "FINAL: 10", "parsed": 10.0, "correct": true, "error": null}
+{"task_id": "gt-0074", "condition": "twin", "raw": "FINAL: 250", "parsed": 250.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0074", "condition": "ablated", "raw": "FINAL: 82", "parsed": 82.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0075", "condition": "orig", "raw": "FINAL: 93", "parsed": 93.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0075", "condition": "twin", "raw": "FINAL: 127", "parsed": 127.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0075", "condition": "ablated", "raw": "FINAL: 42", "parsed": 42.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0076", "condition": "orig", "raw": "FINAL: Search", "parsed": "Search", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0076", "condition": "twin", "raw": "FINAL: Alerts", "parsed": "Alerts", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0076", "condition": "ablated", "raw": "FINAL: Alerts", "parsed": "Alerts", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0077", "condition": "orig", "raw": "FINAL: Jun", "parsed": "Jun", "correct": true, "error": null}
+{"task_id": "gt-0077", "condition": "twin", "raw": "FINAL: Jun", "parsed": "Jun", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0077", "condition": "ablated", "raw": "FINAL: Jun", "parsed": "Jun", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0078", "condition": "orig", "raw": "FINAL: Mar", "parsed": "Mar", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0078", "condition": "twin", "raw": "FINAL: Feb", "parsed": "Feb", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0078", "condition": "ablated", "raw": "FINAL: Feb", "parsed": "Feb", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0079", "condition": "orig", "raw": "FINAL: Notify", "parsed": "Notify", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0079", "condition": "twin", "raw": "FINAL: Label", "parsed": "Label", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0079", "condition": "ablated", "raw": "FINAL: Delivered", "parsed": "Delivered", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0080", "condition": "orig", "raw": "FINAL: 6", "parsed": 6.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0080", "condition": "twin", "raw": "FINAL: 3", "parsed": 3.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0080", "condition": "ablated", "raw": "FINAL: 0", "parsed": 0.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0081", "condition": "orig", "raw": "FINAL: Mar", "parsed": "Mar", "correct": true, "error": null}
+{"task_id": "gt-0081", "condition": "twin", "raw": "FINAL: May", "parsed": "May", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0081", "condition": "ablated", "raw": "FINAL: Apr", "parsed": "Apr", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0082", "condition": "orig", "raw": "FINAL: 119", "parsed": 119.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0082", "condition": "twin", "raw": "FINAL: 88", "parsed": 88.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0082", "condition": "ablated", "raw": "FINAL: 91", "parsed": 91.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0083", "condition": "orig", "raw": "FINAL: Feb to Mar", "parsed": "Feb to Mar", "correct": true, "error": null}
+{"task_id": "gt-0083", "condition": "twin", "raw": "FINAL: Apr to May", "parsed": "Apr to May", "correct": true, "error": null}
+{"task_id": "gt-0083", "condition": "ablated", "raw": "FINAL: Feb to Mar", "parsed": "Feb to Mar", "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0084", "condition": "orig", "raw": "FINAL: Login", "parsed": "Login", "correct": true, "error": null}
+{"task_id": "gt-0084", "condition": "twin", "raw": "FINAL: Reports", "parsed": "Reports", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0084", "condition": "ablated", "raw": "FINAL: Billing", "parsed": "Billing", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0085", "condition": "orig", "raw": "FINAL: Oncology", "parsed": "Oncology", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0085", "condition": "twin", "raw": "FINAL: Pediatrics", "parsed": "Pediatrics", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0085", "condition": "ablated", "raw": "FINAL: Neurology", "parsed": "Neurology", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0086", "condition": "orig", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0086", "condition": "twin", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0086", "condition": "ablated", "raw": "FINAL: 3", "parsed": 3.0, "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0087", "condition": "orig", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0087", "condition": "twin", "raw": "FINAL: 6", "parsed": 6.0, "correct": true, "error": null}
+{"task_id": "gt-0087", "condition": "ablated", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0088", "condition": "orig", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0088", "condition": "twin", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0088", "condition": "ablated", "raw": "FINAL: 4", "parsed": 4.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0089", "condition": "orig", "raw": "FINAL: 36", "parsed": 36.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0089", "condition": "twin", "raw": "FINAL: 37", "parsed": 37.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0089", "condition": "ablated", "raw": "FINAL: 83", "parsed": 83.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0090", "condition": "orig", "raw": "FINAL: 49", "parsed": 49.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0090", "condition": "twin", "raw": "FINAL: 135", "parsed": 135.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0090", "condition": "ablated", "raw": "FINAL: 76", "parsed": 76.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0091", "condition": "orig", "raw": "FINAL: 92", "parsed": 92.0, "correct": false, "error": null, "error_type": "near_miss"}
+{"task_id": "gt-0091", "condition": "twin", "raw": "FINAL: 85", "parsed": 85.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0091", "condition": "ablated", "raw": "FINAL: 1", "parsed": 1.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0092", "condition": "orig", "raw": "FINAL: Fresno", "parsed": "Fresno", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0092", "condition": "twin", "raw": "FINAL: Chicago", "parsed": "Chicago", "correct": false, "error": null, "error_type": "wrong_choice"}
+{"task_id": "gt-0092", "condition": "ablated", "raw": "FINAL: Eugene", "parsed": "Eugene", "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0093", "condition": "orig", "raw": "FINAL: 151", "parsed": 151.0, "correct": false, "error": null, "error_type": "magnitude_error"}
+{"task_id": "gt-0093", "condition": "twin", "raw": "FINAL: 129", "parsed": 129.0, "correct": false, "error": null, "error_type": "misattribution"}
+{"task_id": "gt-0093", "condition": "ablated", "raw": "FINAL: 34", "parsed": 34.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0094", "condition": "orig", "raw": "FINAL: 5", "parsed": 5.0, "correct": false, "error": null, "error_type": "near_miss"}
+{"task_id": "gt-0094", "condition": "twin", "raw": "FINAL: 56", "parsed": 56.0, "correct": true, "error": null}
+{"task_id": "gt-0094", "condition": "ablated", "raw": "FINAL: 109", "parsed": 109.0, "correct": false, "error": null, "leak": false}
+{"task_id": "gt-0095", "condition": "orig", "raw": "FINAL: 2", "parsed": 2.0, "correct": false, "error": null, "error_type": "off_by_one"}
+{"task_id": "gt-0095", "condition": "twin", "raw": "FINAL: 0", "parsed": 0.0, "correct": false, "error": null, "error_type": "count_error"}
+{"task_id": "gt-0095", "condition": "ablated", "raw": "FINAL: 1", "parsed": 1.0, "correct": true, "error": null, "leak": true}
+{"task_id": "gt-0096", "condition": "orig", "raw": "FINAL: no", "parsed": false, "correct": true, "error": null}
+{"task_id": "gt-0096", "condition": "twin", "raw": "FINAL: no", "parsed": false, "correct": false, "error": null, "error_type": "flipped_yes_no"}
+{"task_id": "gt-0096", "condition": "ablated", "raw": "FINAL: yes", "parsed": true, "correct": false, "error": null, "leak": false}

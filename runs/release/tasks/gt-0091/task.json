@@ -1,0 +1,164 @@
+{
+ "id": "gt-0091",
+ "seed": "7:91",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "hospital",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "Add the values of Orthopedics and Surgery. What do you get?",
+ "answer": 81,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 6,
+ "space": {
+  "lo": 0,
+  "hi": 160
+ },
+ "derivation": "Orthopedics=53 + Surgery=28 = 81",
+ "params": {
+  "s": "Total",
+  "c1": "Orthopedics",
+  "c2": "Surgery",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Oncology",
+   "Emergency",
+   "Orthopedics",
+   "Cardiology",
+   "Surgery",
+   "Pediatrics"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    135,
+    114,
+    53,
+    77,
+    28,
+    82
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#B279A2",
+    "#54A24B",
+    "#9D755D",
+    "#F58518",
+    "#E45756",
+    "#4C78A8"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 210
+  }
+ },
+ "spec_sha": "b26aeab70494e476a1d60dd590a8acf079bd73e7c2527d23f24a40bb325f0cef",
+ "evidence": [
+  "bar:Total:Orthopedics",
+  "bar:Total:Surgery"
+ ],
+ "highlight": [
+  "bar:Total:Orthopedics",
+  "bar:Total:Surgery"
+ ],
+ "highlight_boxes": [
+  [
+   380.9,
+   317.5,
+   460.9,
+   432.0
+  ],
+  [
+   638.9,
+   371.5,
+   718.9,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 179,
+  "derivation": "Orthopedics=53 + Surgery=126 = 179",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Oncology",
+    "Emergency",
+    "Orthopedics",
+    "Cardiology",
+    "Surgery",
+    "Pediatrics"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     135,
+     114,
+     53,
+     77,
+     126,
+     82
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#B279A2",
+     "#54A24B",
+     "#9D755D",
+     "#F58518",
+     "#E45756",
+     "#4C78A8"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 210
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

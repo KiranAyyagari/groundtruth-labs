@@ -1,0 +1,165 @@
+{
+ "id": "gt-0076",
+ "seed": "7:76",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "saas",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": false,
+ "question": "Comparing Search with Alerts, which has the greater tickets?",
+ "answer": "Alerts",
+ "answer_type": "category",
+ "options": [
+  "Search",
+  "Alerts"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Search",
+   "Alerts"
+  ]
+ },
+ "derivation": "Search=38, Alerts=84 -> Alerts",
+ "params": {
+  "s": "Total",
+  "c1": "Search",
+  "c2": "Alerts",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Search",
+   "Alerts",
+   "Reports",
+   "Mobile",
+   "Billing"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    38,
+    84,
+    56,
+    87,
+    101
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#9D755D",
+    "#F58518",
+    "#E45756",
+    "#4C78A8",
+    "#B279A2",
+    "#72B7B2",
+    "#54A24B"
+   ],
+   "fontsize": 11,
+   "ymax": 120,
+   "ystep": 20,
+   "startangle": 270
+  }
+ },
+ "spec_sha": "64bc2f0473f6ff22606c474505a0cab4b0d631658f9d39325d510c5f5f07b16e",
+ "evidence": [
+  "bar:Total:Search",
+  "bar:Total:Alerts"
+ ],
+ "highlight": [
+  "bar:Total:Search",
+  "bar:Total:Alerts"
+ ],
+ "highlight_boxes": [
+  [
+   130.4,
+   322.6,
+   226.4,
+   432.0
+  ],
+  [
+   285.2,
+   190.1,
+   381.2,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Search",
+  "derivation": "Search=98, Alerts=42 -> Search",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Search",
+    "Alerts",
+    "Reports",
+    "Mobile",
+    "Billing"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     98,
+     42,
+     56,
+     87,
+     101
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#9D755D",
+     "#F58518",
+     "#E45756",
+     "#4C78A8",
+     "#B279A2",
+     "#72B7B2",
+     "#54A24B"
+    ],
+    "fontsize": 11,
+    "ymax": 120,
+    "ystep": 20,
+    "startangle": 270
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

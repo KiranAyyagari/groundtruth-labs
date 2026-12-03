@@ -1,0 +1,272 @@
+{
+ "id": "gt-0042",
+ "seed": "7:42",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "loans",
+ "template": "out_degree",
+ "reasoning": "counting",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "How many arrows leave the box labelled 'Within limit?'?",
+ "answer": 2,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 6
+ },
+ "derivation": "N5 -> ['N6', 'N7']",
+ "params": {
+  "n": "N5",
+  "v": 0
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "loans",
+  "title": "Loan approval workflow",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 4,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Application",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Income proof",
+    "type": "process",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N3",
+    "label": "Docs full?",
+    "type": "decision",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N4",
+    "label": "Underwrite",
+    "type": "process",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N5",
+    "label": "Within limit?",
+    "type": "decision",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N6",
+    "label": "Withdrawn",
+    "type": "end",
+    "layer": 3,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N7",
+    "label": "Funded",
+    "type": "end",
+    "layer": 3,
+    "row": 1,
+    "rows_in_layer": 2
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N2",
+    "N4"
+   ],
+   [
+    "N2",
+    "N5"
+   ],
+   [
+    "N3",
+    "N5"
+   ],
+   [
+    "N4",
+    "N7"
+   ],
+   [
+    "N5",
+    "N6"
+   ],
+   [
+    "N5",
+    "N7"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "b5616b6568d0b0f9ca53a4cf21e524633c2c510e72b35d5be0cf1a63bc21f6f1",
+ "evidence": [
+  "node:N5",
+  "edge:N5>N6",
+  "edge:N5>N7"
+ ],
+ "highlight": [
+  "node:N5",
+  "edge:N5>N6",
+  "edge:N5>N7"
+ ],
+ "highlight_boxes": [
+  [
+   518.0,
+   357.5,
+   622.0,
+   407.5
+  ],
+  [
+   624.0,
+   201.5,
+   756.0,
+   388.5
+  ],
+  [
+   624.0,
+   376.5,
+   756.0,
+   388.5
+  ]
+ ],
+ "twin": {
+  "answer": 1,
+  "derivation": "N5 -> ['N6']",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "loans",
+   "title": "Loan approval workflow",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 4,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Application",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Income proof",
+     "type": "process",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N3",
+     "label": "Docs full?",
+     "type": "decision",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N4",
+     "label": "Underwrite",
+     "type": "process",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N5",
+     "label": "Within limit?",
+     "type": "decision",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N6",
+     "label": "Withdrawn",
+     "type": "end",
+     "layer": 3,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N7",
+     "label": "Funded",
+     "type": "end",
+     "layer": 3,
+     "row": 1,
+     "rows_in_layer": 2
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N2",
+     "N4"
+    ],
+    [
+     "N2",
+     "N5"
+    ],
+    [
+     "N3",
+     "N5"
+    ],
+    [
+     "N4",
+     "N7"
+    ],
+    [
+     "N5",
+     "N6"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

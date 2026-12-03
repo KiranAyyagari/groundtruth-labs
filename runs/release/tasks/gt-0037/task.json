@@ -1,0 +1,180 @@
+{
+ "id": "gt-0037",
+ "seed": "7:36",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "hospital",
+ "template": "stack_total",
+ "reasoning": "aggregation",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "What is the total admissions for Neurology (all series combined), in patients?",
+ "answer": 71,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 120
+ },
+ "derivation": "58 + 13 = 71",
+ "params": {
+  "c": "Neurology",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Oncology",
+   "Pediatrics",
+   "Emergency",
+   "Neurology"
+  ],
+  "series": [
+   "Outpatient",
+   "Transfers"
+  ],
+  "values": {
+   "Outpatient": [
+    55,
+    45,
+    39,
+    58
+   ],
+   "Transfers": [
+    52,
+    44,
+    48,
+    13
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#54A24B",
+    "#9D755D",
+    "#4C78A8",
+    "#B279A2",
+    "#E45756",
+    "#F58518"
+   ],
+   "fontsize": 11,
+   "ymax": 120,
+   "ystep": 20,
+   "startangle": 90
+  }
+ },
+ "spec_sha": "bb7c2fc7139245ce8e8ff821275c4c0c58d47bd014937a9cd7f4e9f7ef357a7f",
+ "evidence": [
+  "bar:Outpatient:Neurology",
+  "bar:Transfers:Neurology"
+ ],
+ "highlight": [
+  "bar:Outpatient:Neurology",
+  "bar:Transfers:Neurology"
+ ],
+ "highlight_boxes": [
+  [
+   588.9,
+   265.0,
+   683.7,
+   432.0
+  ],
+  [
+   626.3,
+   341.5,
+   646.3,
+   355.4
+  ],
+  [
+   588.9,
+   227.5,
+   683.7,
+   265.0
+  ],
+  [
+   626.3,
+   239.3,
+   646.3,
+   253.2
+  ]
+ ],
+ "twin": {
+  "answer": 93,
+  "derivation": "58 + 35 = 93",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Oncology",
+    "Pediatrics",
+    "Emergency",
+    "Neurology"
+   ],
+   "series": [
+    "Outpatient",
+    "Transfers"
+   ],
+   "values": {
+    "Outpatient": [
+     55,
+     45,
+     39,
+     58
+    ],
+    "Transfers": [
+     52,
+     44,
+     48,
+     35
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#54A24B",
+     "#9D755D",
+     "#4C78A8",
+     "#B279A2",
+     "#E45756",
+     "#F58518"
+    ],
+    "fontsize": 11,
+    "ymax": 120,
+    "ystep": 20,
+    "startangle": 90
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

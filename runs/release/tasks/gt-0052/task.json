@@ -1,0 +1,218 @@
+{
+ "id": "gt-0052",
+ "seed": "7:52",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "logistics",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Which depot has the highest parcels shipped for the Freight series?",
+ "answer": "Denver",
+ "answer_type": "category",
+ "options": [
+  "Fresno",
+  "Austin",
+  "Chicago",
+  "Denver"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Fresno",
+   "Austin",
+   "Chicago",
+   "Denver"
+  ]
+ },
+ "derivation": "highest: Denver=60 (next Austin=44)",
+ "params": {
+  "s": "Freight",
+  "mode": "highest",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Fresno",
+   "Austin",
+   "Chicago",
+   "Denver"
+  ],
+  "series": [
+   "Freight",
+   "Ground"
+  ],
+  "values": {
+   "Freight": [
+    29,
+    44,
+    38,
+    60
+   ],
+   "Ground": [
+    38,
+    54,
+    68,
+    46
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#4C78A8",
+    "#9D755D",
+    "#F58518",
+    "#72B7B2",
+    "#E45756",
+    "#B279A2",
+    "#54A24B"
+   ],
+   "fontsize": 9,
+   "ymax": 120,
+   "ystep": 20,
+   "startangle": 255
+  }
+ },
+ "spec_sha": "853c8a015a19c6967639e417a3a0be47d13fb8c7fab323d41e6d25584253e57a",
+ "evidence": [
+  "bar:Freight:Fresno",
+  "bar:Freight:Austin",
+  "bar:Freight:Chicago",
+  "bar:Freight:Denver"
+ ],
+ "highlight": [
+  "bar:Freight:Fresno",
+  "bar:Freight:Austin",
+  "bar:Freight:Chicago",
+  "bar:Freight:Denver"
+ ],
+ "highlight_boxes": [
+  [
+   129.9,
+   348.5,
+   224.7,
+   432.0
+  ],
+  [
+   169.3,
+   384.7,
+   185.3,
+   395.8
+  ],
+  [
+   282.9,
+   305.3,
+   377.7,
+   432.0
+  ],
+  [
+   322.3,
+   363.1,
+   338.3,
+   374.2
+  ],
+  [
+   435.9,
+   322.6,
+   530.7,
+   432.0
+  ],
+  [
+   475.3,
+   371.7,
+   491.3,
+   382.8
+  ],
+  [
+   588.9,
+   259.2,
+   683.7,
+   432.0
+  ],
+  [
+   628.3,
+   340.0,
+   644.3,
+   351.2
+  ]
+ ],
+ "twin": {
+  "answer": "Chicago",
+  "derivation": "highest: Chicago=38 (next Fresno=29)",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Fresno",
+    "Austin",
+    "Chicago",
+    "Denver"
+   ],
+   "series": [
+    "Freight",
+    "Ground"
+   ],
+   "values": {
+    "Freight": [
+     29,
+     12,
+     38,
+     18
+    ],
+    "Ground": [
+     38,
+     54,
+     68,
+     46
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#4C78A8",
+     "#9D755D",
+     "#F58518",
+     "#72B7B2",
+     "#E45756",
+     "#B279A2",
+     "#54A24B"
+    ],
+    "fontsize": 9,
+    "ymax": 120,
+    "ystep": 20,
+    "startangle": 255
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

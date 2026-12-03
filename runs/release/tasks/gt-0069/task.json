@@ -1,0 +1,199 @@
+{
+ "id": "gt-0069",
+ "seed": "7:69",
+ "family": "chart",
+ "kind": "line",
+ "theme": "logistics",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Count the periods for the Ground series whose value is greater than 140.",
+ "answer": 1,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 5
+ },
+ "derivation": "values [121, 155, 58, 46, 75], threshold 140 -> 1 above",
+ "params": {
+  "s": "Ground",
+  "t": 140,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "logistics",
+  "period_kind": "period",
+  "title": "Parcels shipped by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Ground",
+   "Freight"
+  ],
+  "values": {
+   "Ground": [
+    121,
+    155,
+    58,
+    46,
+    75
+   ],
+   "Freight": [
+    100,
+    68,
+    141,
+    137,
+    133
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": false,
+   "palette": [
+    "#9D755D",
+    "#4C78A8",
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#F58518",
+    "#E45756"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 315
+  }
+ },
+ "spec_sha": "5149c64410398e52dc102eb880f476eb057df025b31d12e7f87803539f9c09bf",
+ "evidence": [
+  "pt:Ground:Jan",
+  "pt:Ground:Feb",
+  "pt:Ground:Mar",
+  "pt:Ground:Apr",
+  "pt:Ground:May"
+ ],
+ "highlight": [
+  "pt:Ground:Jan",
+  "pt:Ground:Feb",
+  "pt:Ground:Mar",
+  "pt:Ground:Apr",
+  "pt:Ground:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 0,
+  "derivation": "values [121, 112, 58, 46, 75], threshold 140 -> 0 above",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "logistics",
+   "period_kind": "period",
+   "title": "Parcels shipped by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Ground",
+    "Freight"
+   ],
+   "values": {
+    "Ground": [
+     121,
+     112,
+     58,
+     46,
+     75
+    ],
+    "Freight": [
+     100,
+     68,
+     141,
+     137,
+     133
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": false,
+    "palette": [
+     "#9D755D",
+     "#4C78A8",
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#F58518",
+     "#E45756"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 315
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

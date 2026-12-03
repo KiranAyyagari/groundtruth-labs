@@ -1,0 +1,224 @@
+{
+ "id": "gt-0032",
+ "seed": "7:31",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "retail",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Which slice has the lowest share?",
+ "answer": "Coastal",
+ "answer_type": "category",
+ "options": [
+  "South",
+  "West",
+  "Island",
+  "Central",
+  "Coastal"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "South",
+   "West",
+   "Island",
+   "Central",
+   "Coastal"
+  ]
+ },
+ "derivation": "lowest: Coastal=8 (next Island=18)",
+ "params": {
+  "s": "Share",
+  "mode": "lowest",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Share of revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Share",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "South",
+   "West",
+   "Island",
+   "Central",
+   "Coastal"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    21,
+    24,
+    18,
+    29,
+    8
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#4C78A8",
+    "#B279A2",
+    "#72B7B2",
+    "#54A24B",
+    "#E45756",
+    "#9D755D"
+   ],
+   "fontsize": 10,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 150
+  }
+ },
+ "spec_sha": "08c6f6b941cb80ca86300ca61d66b18d66141d05f02eb1e8d8e77003aec463a0",
+ "evidence": [
+  "slice:South",
+  "slice:West",
+  "slice:Island",
+  "slice:Central",
+  "slice:Coastal"
+ ],
+ "highlight": [
+  "slice:South",
+  "slice:West",
+  "slice:Island",
+  "slice:Central",
+  "slice:Coastal"
+ ],
+ "highlight_boxes": [
+  [
+   147.4,
+   108.0,
+   343.5,
+   280.8
+  ],
+  [
+   231.7,
+   155.5,
+   265.7,
+   169.4
+  ],
+  [
+   297.0,
+   114.4,
+   469.8,
+   316.7
+  ],
+  [
+   389.4,
+   207.6,
+   423.4,
+   221.5
+  ],
+  [
+   297.0,
+   280.8,
+   466.0,
+   449.0
+  ],
+  [
+   371.4,
+   363.3,
+   405.4,
+   377.2
+  ],
+  [
+   124.2,
+   277.2,
+   336.5,
+   453.6
+  ],
+  [
+   199.5,
+   373.2,
+   233.5,
+   387.1
+  ],
+  [
+   124.2,
+   194.4,
+   297.0,
+   280.8
+  ],
+  [
+   161.8,
+   239.5,
+   185.8,
+   253.4
+  ]
+ ],
+ "twin": {
+  "answer": "West",
+  "derivation": "lowest: West=6 (next Island=18)",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Share of revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Share",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "South",
+    "West",
+    "Island",
+    "Central",
+    "Coastal"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     21,
+     6,
+     18,
+     29,
+     26
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#4C78A8",
+     "#B279A2",
+     "#72B7B2",
+     "#54A24B",
+     "#E45756",
+     "#9D755D"
+    ],
+    "fontsize": 10,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 150
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

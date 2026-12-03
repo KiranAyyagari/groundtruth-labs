@@ -1,0 +1,409 @@
+{
+ "id": "gt-0016",
+ "seed": "7:15",
+ "family": "flow",
+ "kind": "flow",
+ "theme": "support",
+ "template": "path_count",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "Count the distinct paths that start at 'Review' and end at 'Merged'.",
+ "answer": 4,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 6
+ },
+ "derivation": "N2->N4->N6->N8; N2->N4->N7->N8; N2->N5->N6->N8; N2->N5->N7->N8",
+ "params": {
+  "a": "N2",
+  "b": "N8",
+  "v": 1
+ },
+ "spec": {
+  "family": "flow",
+  "kind": "flow",
+  "theme": "support",
+  "title": "Support ticket routing",
+  "subtitle": "Synthetic process diagram - GroundTruth Labs",
+  "n_layers": 5,
+  "nodes": [
+   {
+    "id": "N1",
+    "label": "Ticket opened",
+    "type": "start",
+    "layer": 0,
+    "row": 0,
+    "rows_in_layer": 1
+   },
+   {
+    "id": "N2",
+    "label": "Review",
+    "type": "process",
+    "layer": 1,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N3",
+    "label": "Urgent?",
+    "type": "decision",
+    "layer": 1,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N4",
+    "label": "Assign",
+    "type": "process",
+    "layer": 2,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N5",
+    "label": "Deploy",
+    "type": "process",
+    "layer": 2,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N6",
+    "label": "Log",
+    "type": "process",
+    "layer": 3,
+    "row": 0,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N7",
+    "label": "Reply",
+    "type": "process",
+    "layer": 3,
+    "row": 1,
+    "rows_in_layer": 2
+   },
+   {
+    "id": "N8",
+    "label": "Merged",
+    "type": "end",
+    "layer": 4,
+    "row": 0,
+    "rows_in_layer": 1
+   }
+  ],
+  "edges": [
+   [
+    "N1",
+    "N2"
+   ],
+   [
+    "N1",
+    "N3"
+   ],
+   [
+    "N2",
+    "N4"
+   ],
+   [
+    "N2",
+    "N5"
+   ],
+   [
+    "N3",
+    "N4"
+   ],
+   [
+    "N3",
+    "N5"
+   ],
+   [
+    "N4",
+    "N6"
+   ],
+   [
+    "N4",
+    "N7"
+   ],
+   [
+    "N5",
+    "N6"
+   ],
+   [
+    "N5",
+    "N7"
+   ],
+   [
+    "N6",
+    "N8"
+   ],
+   [
+    "N7",
+    "N8"
+   ]
+  ],
+  "style": {
+   "fontsize": 9,
+   "ymax": 6,
+   "labeled": true
+  }
+ },
+ "spec_sha": "b4e0faf194f78a97656dcab664f77593322d97b741e4b1cb89f229a55146eb5c",
+ "evidence": [
+  "edge:N1>N2",
+  "edge:N1>N3",
+  "edge:N2>N4",
+  "edge:N2>N5",
+  "edge:N3>N4",
+  "edge:N3>N5",
+  "edge:N4>N6",
+  "edge:N4>N7",
+  "edge:N5>N6",
+  "edge:N5>N7",
+  "edge:N6>N8",
+  "edge:N7>N8",
+  "node:N2",
+  "node:N8"
+ ],
+ "highlight": [
+  "node:N5",
+  "node:N7",
+  "node:N8",
+  "node:N2",
+  "node:N6",
+  "node:N4",
+  "edge:N2>N4",
+  "edge:N2>N5",
+  "edge:N4>N6",
+  "edge:N4>N7",
+  "edge:N5>N6",
+  "edge:N5>N7",
+  "edge:N6>N8",
+  "edge:N7>N8"
+ ],
+ "highlight_boxes": [
+  [
+   398.0,
+   357.5,
+   502.0,
+   407.5
+  ],
+  [
+   578.0,
+   357.5,
+   682.0,
+   407.5
+  ],
+  [
+   758.0,
+   270.0,
+   862.0,
+   320.0
+  ],
+  [
+   218.0,
+   182.5,
+   322.0,
+   232.5
+  ],
+  [
+   578.0,
+   182.5,
+   682.0,
+   232.5
+  ],
+  [
+   398.0,
+   182.5,
+   502.0,
+   232.5
+  ],
+  [
+   324.0,
+   201.5,
+   396.0,
+   213.5
+  ],
+  [
+   324.0,
+   201.5,
+   396.0,
+   388.5
+  ],
+  [
+   504.0,
+   201.5,
+   576.0,
+   213.5
+  ],
+  [
+   504.0,
+   201.5,
+   576.0,
+   388.5
+  ],
+  [
+   504.0,
+   201.5,
+   576.0,
+   388.5
+  ],
+  [
+   504.0,
+   376.5,
+   576.0,
+   388.5
+  ],
+  [
+   684.0,
+   201.5,
+   756.0,
+   301.0
+  ],
+  [
+   684.0,
+   289.0,
+   756.0,
+   388.5
+  ]
+ ],
+ "twin": {
+  "answer": 2,
+  "derivation": "N2->N5->N6->N8; N2->N5->N7->N8",
+  "spec": {
+   "family": "flow",
+   "kind": "flow",
+   "theme": "support",
+   "title": "Support ticket routing",
+   "subtitle": "Synthetic process diagram - GroundTruth Labs",
+   "n_layers": 5,
+   "nodes": [
+    {
+     "id": "N1",
+     "label": "Ticket opened",
+     "type": "start",
+     "layer": 0,
+     "row": 0,
+     "rows_in_layer": 1
+    },
+    {
+     "id": "N2",
+     "label": "Review",
+     "type": "process",
+     "layer": 1,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N3",
+     "label": "Urgent?",
+     "type": "decision",
+     "layer": 1,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N4",
+     "label": "Assign",
+     "type": "process",
+     "layer": 2,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N5",
+     "label": "Deploy",
+     "type": "process",
+     "layer": 2,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N6",
+     "label": "Log",
+     "type": "process",
+     "layer": 3,
+     "row": 0,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N7",
+     "label": "Reply",
+     "type": "process",
+     "layer": 3,
+     "row": 1,
+     "rows_in_layer": 2
+    },
+    {
+     "id": "N8",
+     "label": "Merged",
+     "type": "end",
+     "layer": 4,
+     "row": 0,
+     "rows_in_layer": 1
+    }
+   ],
+   "edges": [
+    [
+     "N1",
+     "N2"
+    ],
+    [
+     "N1",
+     "N3"
+    ],
+    [
+     "N2",
+     "N5"
+    ],
+    [
+     "N3",
+     "N4"
+    ],
+    [
+     "N3",
+     "N5"
+    ],
+    [
+     "N4",
+     "N6"
+    ],
+    [
+     "N4",
+     "N7"
+    ],
+    [
+     "N5",
+     "N6"
+    ],
+    [
+     "N5",
+     "N7"
+    ],
+    [
+     "N6",
+     "N8"
+    ],
+    [
+     "N7",
+     "N8"
+    ]
+   ],
+   "style": {
+    "fontsize": 9,
+    "ymax": 6,
+    "labeled": true
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "id": "gt-0008",
+ "seed": "7:7",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "retail",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 1,
+ "labeled": true,
+ "question": "Read the share of Coastal from the chart, in percent.",
+ "answer": 11,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 2,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Share[Coastal] = 11",
+ "params": {
+  "s": "Share",
+  "c": "Coastal",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Share of revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Share",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "Coastal",
+   "North",
+   "Central",
+   "South",
+   "Island"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    11,
+    22,
+    36,
+    14,
+    17
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#E45756",
+    "#72B7B2",
+    "#9D755D",
+    "#4C78A8",
+    "#F58518",
+    "#B279A2",
+    "#54A24B"
+   ],
+   "fontsize": 11,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 285
+  }
+ },
+ "spec_sha": "1fba728bc82c11d2e53fa7e50ea152e0caf435da577946e5cbed3604a2b42ad7",
+ "evidence": [
+  "slice:Coastal"
+ ],
+ "highlight": [
+  "slice:Coastal"
+ ],
+ "highlight_boxes": [
+  [
+   225.1,
+   280.8,
+   341.7,
+   453.6
+  ],
+  [
+   268.8,
+   400.6,
+   303.8,
+   415.9
+  ]
+ ],
+ "twin": {
+  "answer": 27,
+  "derivation": "Share[Coastal] = 27",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Share of revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Share",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "Coastal",
+    "North",
+    "Central",
+    "South",
+    "Island"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     27,
+     6,
+     36,
+     14,
+     17
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#E45756",
+     "#72B7B2",
+     "#9D755D",
+     "#4C78A8",
+     "#F58518",
+     "#B279A2",
+     "#54A24B"
+    ],
+    "fontsize": 11,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 285
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

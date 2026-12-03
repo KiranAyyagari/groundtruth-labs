@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-label="GroundTruth Labs logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1B3A"/>
+      <stop offset="1" stop-color="#12306B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem: rounded hexagon "factory cell" -->
+  <g transform="translate(20,20)">
+    <path d="M100 0 L186 50 L186 150 L100 200 L14 150 L14 50 Z" fill="url(#bg)" stroke="#5EEAD4" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Chart bars (ground = baseline) -->
+    <line x1="48" y1="146" x2="152" y2="146" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round"/>
+    <rect x="54"  y="112" width="16" height="34" rx="3" fill="#7C93C3"/>
+    <rect x="78"  y="92"  width="16" height="54" rx="3" fill="#7C93C3"/>
+    <rect x="102" y="70"  width="16" height="76" rx="3" fill="url(#accent)"/>
+    <rect x="126" y="100" width="16" height="46" rx="3" fill="#7C93C3"/>
+
+    <!-- Verification lens over the highlighted bar -->
+    <circle cx="110" cy="66" r="30" fill="#0B1B3A" fill-opacity="0.55" stroke="#FFFFFF" stroke-width="5"/>
+    <line x1="132" y1="88" x2="150" y2="108" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <!-- Checkmark = validated ground truth -->
+    <path d="M95 66 L106 77 L127 54" fill="none" stroke="#5EEAD4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="236" y="112" font-size="62" font-weight="700" fill="#0B1B3A" letter-spacing="-1">Ground<tspan fill="#14B8A6">Truth</tspan></text>
+    <text x="238" y="160" font-size="34" font-weight="600" fill="#12306B" letter-spacing="14">LABS</text>
+    <text x="238" y="196" font-size="17" fill="#5B6B8C" letter-spacing="1.5">Verified visual tasks, by construction.</text>
+  </g>
+</svg>

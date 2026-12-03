@@ -1,0 +1,261 @@
+{
+ "id": "gt-0086",
+ "seed": "7:86",
+ "family": "chart",
+ "kind": "line",
+ "theme": "retail",
+ "template": "cross_count",
+ "reasoning": "counting",
+ "difficulty": 5,
+ "labeled": false,
+ "question": "Count the periods where Accessories beats Apparel.",
+ "answer": 3,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 6
+ },
+ "derivation": "Accessories=[102, 80, 96, 41, 49, 46] vs Apparel=[28, 45, 53, 79, 109, 120] -> 3",
+ "params": {
+  "s1": "Accessories",
+  "s2": "Apparel",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "retail",
+  "period_kind": "period",
+  "title": "Revenue by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "series": [
+   "Apparel",
+   "Accessories"
+  ],
+  "values": {
+   "Apparel": [
+    28,
+    45,
+    53,
+    79,
+    109,
+    120
+   ],
+   "Accessories": [
+    102,
+    80,
+    96,
+    41,
+    49,
+    46
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": false,
+   "palette": [
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#F58518",
+    "#4C78A8",
+    "#E45756",
+    "#9D755D"
+   ],
+   "fontsize": 11,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 45
+  }
+ },
+ "spec_sha": "e8474fd28b6d16bd4a9977daca14a805b9d0d7e52cf21c939e8f74bcf9c251b3",
+ "evidence": [
+  "pt:Accessories:Jan",
+  "pt:Accessories:Feb",
+  "pt:Accessories:Mar",
+  "pt:Accessories:Apr",
+  "pt:Accessories:May",
+  "pt:Accessories:Jun",
+  "pt:Apparel:Jan",
+  "pt:Apparel:Feb",
+  "pt:Apparel:Mar",
+  "pt:Apparel:Apr",
+  "pt:Apparel:May",
+  "pt:Apparel:Jun"
+ ],
+ "highlight": [
+  "pt:Accessories:Jan",
+  "pt:Accessories:Feb",
+  "pt:Accessories:Mar",
+  "pt:Accessories:Apr",
+  "pt:Accessories:May",
+  "pt:Accessories:Jun",
+  "pt:Apparel:Jan",
+  "pt:Apparel:Feb",
+  "pt:Apparel:Mar",
+  "pt:Apparel:Apr",
+  "pt:Apparel:May",
+  "pt:Apparel:Jun"
+ ],
+ "highlight_boxes": [
+  [
+   90.6,
+   86.4,
+   182.4,
+   432.0
+  ],
+  [
+   192.6,
+   86.4,
+   284.4,
+   432.0
+  ],
+  [
+   294.6,
+   86.4,
+   386.4,
+   432.0
+  ],
+  [
+   396.6,
+   86.4,
+   488.4,
+   432.0
+  ],
+  [
+   498.6,
+   86.4,
+   590.4,
+   432.0
+  ],
+  [
+   600.6,
+   86.4,
+   692.4,
+   432.0
+  ],
+  [
+   90.6,
+   86.4,
+   182.4,
+   432.0
+  ],
+  [
+   192.6,
+   86.4,
+   284.4,
+   432.0
+  ],
+  [
+   294.6,
+   86.4,
+   386.4,
+   432.0
+  ],
+  [
+   396.6,
+   86.4,
+   488.4,
+   432.0
+  ],
+  [
+   498.6,
+   86.4,
+   590.4,
+   432.0
+  ],
+  [
+   600.6,
+   86.4,
+   692.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 2,
+  "derivation": "Accessories=[102, 80, 26, 41, 49, 20] vs Apparel=[28, 45, 53, 79, 109, 120] -> 2",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "retail",
+   "period_kind": "period",
+   "title": "Revenue by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    "Apparel",
+    "Accessories"
+   ],
+   "values": {
+    "Apparel": [
+     28,
+     45,
+     53,
+     79,
+     109,
+     120
+    ],
+    "Accessories": [
+     102,
+     80,
+     26,
+     41,
+     49,
+     20
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": false,
+    "palette": [
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#F58518",
+     "#4C78A8",
+     "#E45756",
+     "#9D755D"
+    ],
+    "fontsize": 11,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 45
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

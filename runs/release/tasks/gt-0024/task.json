@@ -1,0 +1,177 @@
+{
+ "id": "gt-0024",
+ "seed": "7:23",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "retail",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 1,
+ "labeled": true,
+ "question": "Comparing North with Island, which has the greater revenue?",
+ "answer": "Island",
+ "answer_type": "category",
+ "options": [
+  "North",
+  "Island"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "North",
+   "Island"
+  ]
+ },
+ "derivation": "North=26, Island=116 -> Island",
+ "params": {
+  "s": "Total",
+  "c1": "North",
+  "c2": "Island",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "Central",
+   "North",
+   "Island",
+   "South",
+   "Coastal"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    149,
+    26,
+    116,
+    120,
+    52
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#4C78A8",
+    "#F58518",
+    "#9D755D",
+    "#B279A2",
+    "#E45756",
+    "#72B7B2"
+   ],
+   "fontsize": 9,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 195
+  }
+ },
+ "spec_sha": "4d09877e59e4f667d7d47ac4a7186d2e567fdec1ad540821832591ebe31c37e0",
+ "evidence": [
+  "bar:Total:North",
+  "bar:Total:Island"
+ ],
+ "highlight": [
+  "bar:Total:North",
+  "bar:Total:Island"
+ ],
+ "highlight_boxes": [
+  [
+   285.2,
+   380.7,
+   381.2,
+   432.0
+  ],
+  [
+   325.2,
+   364.0,
+   341.2,
+   376.5
+  ],
+  [
+   440.0,
+   202.9,
+   536.0,
+   432.0
+  ],
+  [
+   476.0,
+   186.3,
+   500.0,
+   198.8
+  ]
+ ],
+ "twin": {
+  "answer": "North",
+  "derivation": "North=74, Island=32 -> North",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "Central",
+    "North",
+    "Island",
+    "South",
+    "Coastal"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     149,
+     74,
+     32,
+     120,
+     52
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#4C78A8",
+     "#F58518",
+     "#9D755D",
+     "#B279A2",
+     "#E45756",
+     "#72B7B2"
+    ],
+    "fontsize": 9,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 195
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

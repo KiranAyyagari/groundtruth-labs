@@ -1,0 +1,147 @@
+{
+ "id": "gt-0059",
+ "seed": "7:59",
+ "family": "chart",
+ "kind": "bar",
+ "theme": "logistics",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 2,
+ "labeled": false,
+ "question": "Read the value of Fresno from the chart, in thousand.",
+ "answer": 69,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 200
+ },
+ "derivation": "Total[Fresno] = 69",
+ "params": {
+  "s": "Total",
+  "c": "Fresno",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Fresno",
+   "Eugene",
+   "Denver",
+   "Gary"
+  ],
+  "series": [
+   "Total"
+  ],
+  "values": {
+   "Total": [
+    69,
+    178,
+    157,
+    88
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#4C78A8",
+    "#9D755D",
+    "#54A24B",
+    "#B279A2",
+    "#72B7B2",
+    "#F58518"
+   ],
+   "fontsize": 10,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 0
+  }
+ },
+ "spec_sha": "28fca974200d0e32d27c12aa638cd0c4932a0679dc3478d89f600479adf17730",
+ "evidence": [
+  "bar:Total:Fresno"
+ ],
+ "highlight": [
+  "bar:Total:Fresno"
+ ],
+ "highlight_boxes": [
+  [
+   141.6,
+   312.8,
+   261.6,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 138,
+  "derivation": "Total[Fresno] = 138",
+  "spec": {
+   "family": "chart",
+   "kind": "bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Fresno",
+    "Eugene",
+    "Denver",
+    "Gary"
+   ],
+   "series": [
+    "Total"
+   ],
+   "values": {
+    "Total": [
+     138,
+     178,
+     157,
+     88
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#4C78A8",
+     "#9D755D",
+     "#54A24B",
+     "#B279A2",
+     "#72B7B2",
+     "#F58518"
+    ],
+    "fontsize": 10,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 0
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

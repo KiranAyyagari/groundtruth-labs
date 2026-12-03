@@ -1,0 +1,194 @@
+{
+ "id": "gt-0053",
+ "seed": "7:53",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "saas",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "Which product has the third-highest tickets for the Escalated series?",
+ "answer": "Login",
+ "answer_type": "category",
+ "options": [
+  "Login",
+  "Billing",
+  "Sync",
+  "Search"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Login",
+   "Billing",
+   "Sync",
+   "Search"
+  ]
+ },
+ "derivation": "order: Billing=67 > Sync=42 > Login=32 > Search=24",
+ "params": {
+  "s": "Escalated",
+  "k": 3,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Login",
+   "Billing",
+   "Sync",
+   "Search"
+  ],
+  "series": [
+   "Resolved",
+   "Escalated"
+  ],
+  "values": {
+   "Resolved": [
+    59,
+    45,
+    21,
+    28
+   ],
+   "Escalated": [
+    32,
+    67,
+    42,
+    24
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#54A24B",
+    "#72B7B2",
+    "#F58518",
+    "#4C78A8",
+    "#9D755D",
+    "#B279A2"
+   ],
+   "fontsize": 10,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 15
+  }
+ },
+ "spec_sha": "1a36687fac7983c7f971305cf9464d72d6c7ef45de744127463133fdd1e1d795",
+ "evidence": [
+  "bar:Escalated:Login",
+  "bar:Escalated:Billing",
+  "bar:Escalated:Sync",
+  "bar:Escalated:Search"
+ ],
+ "highlight": [
+  "bar:Escalated:Login",
+  "bar:Escalated:Billing",
+  "bar:Escalated:Sync",
+  "bar:Escalated:Search"
+ ],
+ "highlight_boxes": [
+  [
+   129.9,
+   207.4,
+   224.7,
+   286.4
+  ],
+  [
+   282.9,
+   155.5,
+   377.7,
+   320.9
+  ],
+  [
+   435.9,
+   276.5,
+   530.7,
+   380.2
+  ],
+  [
+   588.9,
+   303.6,
+   683.7,
+   362.9
+  ]
+ ],
+ "twin": {
+  "answer": "Sync",
+  "derivation": "order: Billing=67 > Login=53 > Sync=42 > Search=34",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Login",
+    "Billing",
+    "Sync",
+    "Search"
+   ],
+   "series": [
+    "Resolved",
+    "Escalated"
+   ],
+   "values": {
+    "Resolved": [
+     59,
+     45,
+     21,
+     28
+    ],
+    "Escalated": [
+     53,
+     67,
+     42,
+     34
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#54A24B",
+     "#72B7B2",
+     "#F58518",
+     "#4C78A8",
+     "#9D755D",
+     "#B279A2"
+    ],
+    "fontsize": 10,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 15
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

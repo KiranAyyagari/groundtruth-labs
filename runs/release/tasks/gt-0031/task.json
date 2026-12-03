@@ -1,0 +1,253 @@
+{
+ "id": "gt-0031",
+ "seed": "7:30",
+ "family": "chart",
+ "kind": "line",
+ "theme": "saas",
+ "template": "trend_rise",
+ "reasoning": "trend",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "Which period-to-period step shows the biggest increase for the Resolved series?",
+ "answer": "Mar to Apr",
+ "answer_type": "category",
+ "options": [
+  "Jan to Feb",
+  "Feb to Mar",
+  "Mar to Apr",
+  "Apr to May"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Jan to Feb",
+   "Feb to Mar",
+   "Mar to Apr",
+   "Apr to May"
+  ]
+ },
+ "derivation": "changes [-63, -56, 103, 21] -> largest rise at Mar to Apr",
+ "params": {
+  "s": "Resolved",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "saas",
+  "period_kind": "period",
+  "title": "Tickets by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Resolved",
+   "Escalated",
+   "Open"
+  ],
+  "values": {
+   "Resolved": [
+    145,
+    82,
+    26,
+    129,
+    150
+   ],
+   "Escalated": [
+    108,
+    37,
+    114,
+    67,
+    45
+   ],
+   "Open": [
+    47,
+    65,
+    76,
+    86,
+    110
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#9D755D",
+    "#72B7B2",
+    "#B279A2",
+    "#4C78A8",
+    "#E45756",
+    "#F58518",
+    "#54A24B"
+   ],
+   "fontsize": 10,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 0
+  }
+ },
+ "spec_sha": "311d95a078868b57fc7a6d93878e87a962b6785ac97128f547b81e2aca2294b7",
+ "evidence": [
+  "pt:Resolved:Jan",
+  "pt:Resolved:Feb",
+  "pt:Resolved:Mar",
+  "pt:Resolved:Apr",
+  "pt:Resolved:May"
+ ],
+ "highlight": [
+  "pt:Resolved:Jan",
+  "pt:Resolved:Feb",
+  "pt:Resolved:Mar",
+  "pt:Resolved:Apr",
+  "pt:Resolved:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   134.7,
+   121.0,
+   158.7,
+   133.5
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   261.1,
+   245.5,
+   277.1,
+   258.0
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   383.5,
+   356.1,
+   399.5,
+   368.6
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   501.9,
+   152.6,
+   525.9,
+   165.1
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   624.3,
+   111.2,
+   648.3,
+   123.7
+  ]
+ ],
+ "twin": {
+  "answer": "Apr to May",
+  "derivation": "changes [-63, -56, -10, 134] -> largest rise at Apr to May",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "saas",
+   "period_kind": "period",
+   "title": "Tickets by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Resolved",
+    "Escalated",
+    "Open"
+   ],
+   "values": {
+    "Resolved": [
+     145,
+     82,
+     26,
+     16,
+     150
+    ],
+    "Escalated": [
+     108,
+     37,
+     114,
+     67,
+     45
+    ],
+    "Open": [
+     47,
+     65,
+     76,
+     86,
+     110
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#9D755D",
+     "#72B7B2",
+     "#B279A2",
+     "#4C78A8",
+     "#E45756",
+     "#F58518",
+     "#54A24B"
+    ],
+    "fontsize": 10,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 0
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

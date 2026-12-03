@@ -1,0 +1,241 @@
+{
+ "id": "gt-0043",
+ "seed": "7:43",
+ "family": "chart",
+ "kind": "line",
+ "theme": "energy",
+ "template": "monotonic",
+ "reasoning": "trend",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Is each period higher than the one before for the Wind series? Answer yes or no.",
+ "answer": true,
+ "answer_type": "boolean",
+ "options": null,
+ "tolerance": 0,
+ "space": {},
+ "derivation": "changes [30, 13, 26, 9] -> always rising",
+ "params": {
+  "s": "Wind",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "energy",
+  "period_kind": "period",
+  "title": "Output by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Output (GWh)",
+  "legend_title": "Series",
+  "unit": "GWh",
+  "metric": "output",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   "Solar",
+   "Hydro",
+   "Wind"
+  ],
+  "values": {
+   "Solar": [
+    86,
+    128,
+    89,
+    114,
+    38
+   ],
+   "Hydro": [
+    115,
+    81,
+    110,
+    23,
+    124
+   ],
+   "Wind": [
+    27,
+    57,
+    70,
+    96,
+    105
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#B279A2",
+    "#9D755D",
+    "#F58518",
+    "#54A24B",
+    "#E45756",
+    "#4C78A8",
+    "#72B7B2"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 30
+  }
+ },
+ "spec_sha": "cee2101e44a896153082876679b1a92650812fea16a486d249f9e58118523bb6",
+ "evidence": [
+  "pt:Wind:Jan",
+  "pt:Wind:Feb",
+  "pt:Wind:Mar",
+  "pt:Wind:Apr",
+  "pt:Wind:May"
+ ],
+ "highlight": [
+  "pt:Wind:Jan",
+  "pt:Wind:Feb",
+  "pt:Wind:Mar",
+  "pt:Wind:Apr",
+  "pt:Wind:May"
+ ],
+ "highlight_boxes": [
+  [
+   91.6,
+   86.4,
+   201.8,
+   432.0
+  ],
+  [
+   137.7,
+   347.7,
+   155.7,
+   361.6
+  ],
+  [
+   214.0,
+   86.4,
+   324.2,
+   432.0
+  ],
+  [
+   260.1,
+   282.9,
+   278.1,
+   296.8
+  ],
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   382.5,
+   254.8,
+   400.5,
+   268.7
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ],
+  [
+   504.9,
+   198.7,
+   522.9,
+   212.5
+  ],
+  [
+   581.2,
+   86.4,
+   691.4,
+   432.0
+  ],
+  [
+   622.8,
+   179.2,
+   649.8,
+   193.1
+  ]
+ ],
+ "twin": {
+  "answer": false,
+  "derivation": "changes [-8, 13, 26, -22] -> not always rising",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "energy",
+   "period_kind": "period",
+   "title": "Output by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Output (GWh)",
+   "legend_title": "Series",
+   "unit": "GWh",
+   "metric": "output",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    "Solar",
+    "Hydro",
+    "Wind"
+   ],
+   "values": {
+    "Solar": [
+     86,
+     128,
+     89,
+     114,
+     38
+    ],
+    "Hydro": [
+     115,
+     81,
+     110,
+     23,
+     124
+    ],
+    "Wind": [
+     65,
+     57,
+     70,
+     96,
+     74
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#B279A2",
+     "#9D755D",
+     "#F58518",
+     "#54A24B",
+     "#E45756",
+     "#4C78A8",
+     "#72B7B2"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 30
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

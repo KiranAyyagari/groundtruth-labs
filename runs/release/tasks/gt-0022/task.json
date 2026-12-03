@@ -1,0 +1,188 @@
+{
+ "id": "gt-0022",
+ "seed": "7:21",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "logistics",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "What is the difference between Gary and Chicago for the Freight series, in thousand? (Gary minus Chicago)",
+ "answer": 40,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 6,
+ "space": {
+  "lo": 0,
+  "hi": 140
+ },
+ "derivation": "Gary=55 minus Chicago=15 = 40",
+ "params": {
+  "s": "Freight",
+  "c1": "Gary",
+  "c2": "Chicago",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Gary",
+   "Chicago",
+   "Boston",
+   "Fresno",
+   "Austin"
+  ],
+  "series": [
+   "Freight",
+   "Air"
+  ],
+  "values": {
+   "Freight": [
+    55,
+    15,
+    51,
+    71,
+    27
+   ],
+   "Air": [
+    49,
+    19,
+    66,
+    36,
+    70
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#54A24B",
+    "#F58518",
+    "#B279A2",
+    "#9D755D",
+    "#4C78A8",
+    "#E45756"
+   ],
+   "fontsize": 10,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 150
+  }
+ },
+ "spec_sha": "825afcec08ad84d7c606b477f5bc3ad3bc3758fdf38dc40d2734c4546cc15118",
+ "evidence": [
+  "bar:Freight:Gary",
+  "bar:Freight:Chicago"
+ ],
+ "highlight": [
+  "bar:Freight:Gary",
+  "bar:Freight:Chicago"
+ ],
+ "highlight_boxes": [
+  [
+   121.0,
+   296.2,
+   196.9,
+   432.0
+  ],
+  [
+   149.9,
+   357.9,
+   167.9,
+   370.4
+  ],
+  [
+   243.4,
+   395.0,
+   319.3,
+   432.0
+  ],
+  [
+   272.3,
+   407.2,
+   290.3,
+   419.7
+  ]
+ ],
+ "twin": {
+  "answer": 18,
+  "derivation": "Gary=33 minus Chicago=15 = 18",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Gary",
+    "Chicago",
+    "Boston",
+    "Fresno",
+    "Austin"
+   ],
+   "series": [
+    "Freight",
+    "Air"
+   ],
+   "values": {
+    "Freight": [
+     33,
+     15,
+     51,
+     71,
+     27
+    ],
+    "Air": [
+     49,
+     19,
+     66,
+     36,
+     70
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#54A24B",
+     "#F58518",
+     "#B279A2",
+     "#9D755D",
+     "#4C78A8",
+     "#E45756"
+    ],
+    "fontsize": 10,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 150
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

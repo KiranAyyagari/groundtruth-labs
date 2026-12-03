@@ -1,0 +1,225 @@
+{
+ "id": "gt-0038",
+ "seed": "7:37",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "saas",
+ "template": "share",
+ "reasoning": "arithmetic",
+ "difficulty": 4,
+ "labeled": true,
+ "question": "What percentage of the Login total comes from Open?",
+ "answer": 60,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 175
+ },
+ "derivation": "Open=64 of total 107 = 60%",
+ "params": {
+  "c": "Login",
+  "s": "Open",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Mobile",
+   "Sync",
+   "Search",
+   "Billing",
+   "Login",
+   "Reports"
+  ],
+  "series": [
+   "Escalated",
+   "Resolved",
+   "Open"
+  ],
+  "values": {
+   "Escalated": [
+    16,
+    19,
+    63,
+    40,
+    29,
+    56
+   ],
+   "Resolved": [
+    56,
+    18,
+    23,
+    48,
+    14,
+    42
+   ],
+   "Open": [
+    47,
+    43,
+    61,
+    58,
+    64,
+    24
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#B279A2",
+    "#54A24B",
+    "#9D755D",
+    "#4C78A8",
+    "#F58518",
+    "#72B7B2"
+   ],
+   "fontsize": 11,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 315
+  }
+ },
+ "spec_sha": "17f68a81a4ec77cbbe3721d924498fb79f4d5f63580fb184e6fe138a7b569b9e",
+ "evidence": [
+  "bar:Escalated:Login",
+  "bar:Resolved:Login",
+  "bar:Open:Login"
+ ],
+ "highlight": [
+  "bar:Escalated:Login",
+  "bar:Resolved:Login",
+  "bar:Open:Login"
+ ],
+ "highlight_boxes": [
+  [
+   523.1,
+   374.7,
+   586.3,
+   432.0
+  ],
+  [
+   544.7,
+   396.4,
+   564.7,
+   410.3
+  ],
+  [
+   523.1,
+   347.1,
+   586.3,
+   374.7
+  ],
+  [
+   544.7,
+   354.0,
+   564.7,
+   367.8
+  ],
+  [
+   523.1,
+   220.7,
+   586.3,
+   347.1
+  ],
+  [
+   544.7,
+   276.9,
+   564.7,
+   290.8
+  ]
+ ],
+ "twin": {
+  "answer": 30,
+  "derivation": "Open=18 of total 61 = 30%",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Mobile",
+    "Sync",
+    "Search",
+    "Billing",
+    "Login",
+    "Reports"
+   ],
+   "series": [
+    "Escalated",
+    "Resolved",
+    "Open"
+   ],
+   "values": {
+    "Escalated": [
+     16,
+     19,
+     63,
+     40,
+     29,
+     56
+    ],
+    "Resolved": [
+     56,
+     18,
+     23,
+     48,
+     14,
+     42
+    ],
+    "Open": [
+     47,
+     43,
+     61,
+     58,
+     18,
+     24
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#B279A2",
+     "#54A24B",
+     "#9D755D",
+     "#4C78A8",
+     "#F58518",
+     "#72B7B2"
+    ],
+    "fontsize": 11,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 315
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

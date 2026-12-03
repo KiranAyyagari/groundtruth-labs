@@ -1,0 +1,176 @@
+{
+ "id": "gt-0057",
+ "seed": "7:57",
+ "family": "chart",
+ "kind": "line",
+ "theme": "hospital",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "What is the combined admissions of Q3 '24 and Q4 '24 for the Outpatient series, in patients?",
+ "answer": 176,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 6,
+ "space": {
+  "lo": 0,
+  "hi": 140
+ },
+ "derivation": "Q3 '24=80 + Q4 '24=96 = 176",
+ "params": {
+  "s": "Outpatient",
+  "c1": "Q3 '24",
+  "c2": "Q4 '24",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "hospital",
+  "period_kind": "period",
+  "title": "Admissions by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25"
+  ],
+  "series": [
+   "Outpatient",
+   "Inpatient"
+  ],
+  "values": {
+   "Outpatient": [
+    36,
+    60,
+    80,
+    96,
+    124
+   ],
+   "Inpatient": [
+    62,
+    37,
+    110,
+    121,
+    53
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#9D755D",
+    "#B279A2",
+    "#F58518",
+    "#54A24B",
+    "#72B7B2",
+    "#4C78A8"
+   ],
+   "fontsize": 9,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 270
+  }
+ },
+ "spec_sha": "f03e37e74d904f7bd8b6169f1f21c1a02f3e0cf3ace311f63f3d7a51a934f67d",
+ "evidence": [
+  "pt:Outpatient:Q3 '24",
+  "pt:Outpatient:Q4 '24"
+ ],
+ "highlight": [
+  "pt:Outpatient:Q3 '24",
+  "pt:Outpatient:Q4 '24"
+ ],
+ "highlight_boxes": [
+  [
+   336.4,
+   86.4,
+   446.6,
+   432.0
+  ],
+  [
+   458.8,
+   86.4,
+   569.0,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 83,
+  "derivation": "Q3 '24=14 + Q4 '24=69 = 83",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "hospital",
+   "period_kind": "period",
+   "title": "Admissions by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+   ],
+   "series": [
+    "Outpatient",
+    "Inpatient"
+   ],
+   "values": {
+    "Outpatient": [
+     36,
+     60,
+     14,
+     69,
+     124
+    ],
+    "Inpatient": [
+     62,
+     37,
+     110,
+     121,
+     53
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#9D755D",
+     "#B279A2",
+     "#F58518",
+     "#54A24B",
+     "#72B7B2",
+     "#4C78A8"
+    ],
+    "fontsize": 9,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 270
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

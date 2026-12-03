@@ -1,0 +1,191 @@
+{
+ "id": "gt-0065",
+ "seed": "7:65",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "saas",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Read the value of Billing for the Open series from the chart, in tickets.",
+ "answer": 72,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 3,
+ "space": {
+  "lo": 0,
+  "hi": 160
+ },
+ "derivation": "Open[Billing] = 72",
+ "params": {
+  "s": "Open",
+  "c": "Billing",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Support tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Sync",
+   "Reports",
+   "Billing",
+   "Search",
+   "Mobile",
+   "Login"
+  ],
+  "series": [
+   "Open",
+   "Resolved",
+   "Escalated"
+  ],
+  "values": {
+   "Open": [
+    126,
+    130,
+    72,
+    59,
+    53,
+    34
+   ],
+   "Resolved": [
+    64,
+    139,
+    136,
+    56,
+    78,
+    132
+   ],
+   "Escalated": [
+    86,
+    60,
+    26,
+    126,
+    122,
+    119
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#4C78A8",
+    "#9D755D",
+    "#B279A2",
+    "#E45756",
+    "#54A24B",
+    "#72B7B2",
+    "#F58518"
+   ],
+   "fontsize": 9,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 195
+  }
+ },
+ "spec_sha": "718a594d649d4bb0d2f7e4eda7970a9491de4b558ea8d0da27b9be491fa60e1f",
+ "evidence": [
+  "bar:Open:Billing"
+ ],
+ "highlight": [
+  "bar:Open:Billing"
+ ],
+ "highlight_boxes": [
+  [
+   310.9,
+   276.5,
+   337.4,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 111,
+  "derivation": "Open[Billing] = 111",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Support tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Sync",
+    "Reports",
+    "Billing",
+    "Search",
+    "Mobile",
+    "Login"
+   ],
+   "series": [
+    "Open",
+    "Resolved",
+    "Escalated"
+   ],
+   "values": {
+    "Open": [
+     126,
+     130,
+     111,
+     59,
+     53,
+     34
+    ],
+    "Resolved": [
+     64,
+     139,
+     136,
+     56,
+     78,
+     132
+    ],
+    "Escalated": [
+     86,
+     60,
+     26,
+     126,
+     122,
+     119
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#4C78A8",
+     "#9D755D",
+     "#B279A2",
+     "#E45756",
+     "#54A24B",
+     "#72B7B2",
+     "#F58518"
+    ],
+    "fontsize": 9,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 195
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

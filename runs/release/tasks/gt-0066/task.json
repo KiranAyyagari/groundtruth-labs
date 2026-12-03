@@ -1,0 +1,298 @@
+{
+ "id": "gt-0066",
+ "seed": "7:66",
+ "family": "chart",
+ "kind": "line",
+ "theme": "retail",
+ "template": "cross_max_gap",
+ "reasoning": "multi-step",
+ "difficulty": 5,
+ "labeled": false,
+ "question": "In which period is the gap between Footwear and Accessories the largest?",
+ "answer": "Q4 '24",
+ "answer_type": "category",
+ "options": [
+  "Q1 '24",
+  "Q2 '24",
+  "Q3 '24",
+  "Q4 '24",
+  "Q1 '25",
+  "Q2 '25",
+  "Q3 '25"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25"
+  ]
+ },
+ "derivation": "gaps [38, 57, 62, 96, 26, 42, 73] -> Q4 '24",
+ "params": {
+  "s1": "Footwear",
+  "s2": "Accessories",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "retail",
+  "period_kind": "period",
+  "title": "Revenue by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25"
+  ],
+  "series": [
+   "Accessories",
+   "Footwear"
+  ],
+  "values": {
+   "Accessories": [
+    64,
+    86,
+    71,
+    131,
+    97,
+    109,
+    121
+   ],
+   "Footwear": [
+    26,
+    29,
+    133,
+    35,
+    71,
+    67,
+    48
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": false,
+   "palette": [
+    "#B279A2",
+    "#4C78A8",
+    "#9D755D",
+    "#54A24B",
+    "#F58518",
+    "#E45756",
+    "#72B7B2"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 345
+  }
+ },
+ "spec_sha": "c060d713a025c0d1e2ca116d1979965dcd6a7007b962ce1bb12afd56688f13aa",
+ "evidence": [
+  "pt:Footwear:Q1 '24",
+  "pt:Footwear:Q2 '24",
+  "pt:Footwear:Q3 '24",
+  "pt:Footwear:Q4 '24",
+  "pt:Footwear:Q1 '25",
+  "pt:Footwear:Q2 '25",
+  "pt:Footwear:Q3 '25",
+  "pt:Accessories:Q1 '24",
+  "pt:Accessories:Q2 '24",
+  "pt:Accessories:Q3 '24",
+  "pt:Accessories:Q4 '24",
+  "pt:Accessories:Q1 '25",
+  "pt:Accessories:Q2 '25",
+  "pt:Accessories:Q3 '25"
+ ],
+ "highlight": [
+  "pt:Footwear:Q1 '24",
+  "pt:Footwear:Q2 '24",
+  "pt:Footwear:Q3 '24",
+  "pt:Footwear:Q4 '24",
+  "pt:Footwear:Q1 '25",
+  "pt:Footwear:Q2 '25",
+  "pt:Footwear:Q3 '25",
+  "pt:Accessories:Q1 '24",
+  "pt:Accessories:Q2 '24",
+  "pt:Accessories:Q3 '24",
+  "pt:Accessories:Q4 '24",
+  "pt:Accessories:Q1 '25",
+  "pt:Accessories:Q2 '25",
+  "pt:Accessories:Q3 '25"
+ ],
+ "highlight_boxes": [
+  [
+   89.9,
+   86.4,
+   168.6,
+   432.0
+  ],
+  [
+   177.3,
+   86.4,
+   256.0,
+   432.0
+  ],
+  [
+   264.7,
+   86.4,
+   343.4,
+   432.0
+  ],
+  [
+   352.2,
+   86.4,
+   430.8,
+   432.0
+  ],
+  [
+   439.6,
+   86.4,
+   518.3,
+   432.0
+  ],
+  [
+   527.0,
+   86.4,
+   605.7,
+   432.0
+  ],
+  [
+   614.4,
+   86.4,
+   693.1,
+   432.0
+  ],
+  [
+   89.9,
+   86.4,
+   168.6,
+   432.0
+  ],
+  [
+   177.3,
+   86.4,
+   256.0,
+   432.0
+  ],
+  [
+   264.7,
+   86.4,
+   343.4,
+   432.0
+  ],
+  [
+   352.2,
+   86.4,
+   430.8,
+   432.0
+  ],
+  [
+   439.6,
+   86.4,
+   518.3,
+   432.0
+  ],
+  [
+   527.0,
+   86.4,
+   605.7,
+   432.0
+  ],
+  [
+   614.4,
+   86.4,
+   693.1,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Q3 '25",
+  "derivation": "gaps [38, 57, 62, 54, 26, 42, 73] -> Q3 '25",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "retail",
+   "period_kind": "period",
+   "title": "Revenue by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25",
+    "Q3 '25"
+   ],
+   "series": [
+    "Accessories",
+    "Footwear"
+   ],
+   "values": {
+    "Accessories": [
+     64,
+     86,
+     71,
+     89,
+     97,
+     109,
+     121
+    ],
+    "Footwear": [
+     26,
+     29,
+     133,
+     35,
+     71,
+     67,
+     48
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": false,
+    "palette": [
+     "#B279A2",
+     "#4C78A8",
+     "#9D755D",
+     "#54A24B",
+     "#F58518",
+     "#E45756",
+     "#72B7B2"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 345
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

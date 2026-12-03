@@ -1,0 +1,227 @@
+{
+ "id": "gt-0087",
+ "seed": "7:87",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "retail",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "How many regions have revenue above 60 $K for the Apparel series?",
+ "answer": 5,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 7
+ },
+ "derivation": "values [90, 48, 75, 84, 72, 51, 116], threshold 60 -> 5 above",
+ "params": {
+  "s": "Apparel",
+  "t": 60,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "North",
+   "West",
+   "Central",
+   "Coastal",
+   "East",
+   "Island",
+   "South"
+  ],
+  "series": [
+   "Footwear",
+   "Apparel"
+  ],
+  "values": {
+   "Footwear": [
+    116,
+    141,
+    113,
+    122,
+    85,
+    99,
+    30
+   ],
+   "Apparel": [
+    90,
+    48,
+    75,
+    84,
+    72,
+    51,
+    116
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#E45756",
+    "#F58518",
+    "#4C78A8",
+    "#54A24B",
+    "#B279A2",
+    "#9D755D",
+    "#72B7B2"
+   ],
+   "fontsize": 10,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 90
+  }
+ },
+ "spec_sha": "9b2f6cde8c60a4dcdb4cfb784dfddf06c7e6513fcf36330b3ad4aebe2dae13b2",
+ "evidence": [
+  "bar:Apparel:North",
+  "bar:Apparel:West",
+  "bar:Apparel:Central",
+  "bar:Apparel:Coastal",
+  "bar:Apparel:East",
+  "bar:Apparel:Island",
+  "bar:Apparel:South"
+ ],
+ "highlight": [
+  "bar:Apparel:North",
+  "bar:Apparel:West",
+  "bar:Apparel:Central",
+  "bar:Apparel:Coastal",
+  "bar:Apparel:East",
+  "bar:Apparel:Island",
+  "bar:Apparel:South"
+ ],
+ "highlight_boxes": [
+  [
+   138.0,
+   237.6,
+   172.1,
+   432.0
+  ],
+  [
+   225.4,
+   328.3,
+   259.5,
+   432.0
+  ],
+  [
+   312.8,
+   270.0,
+   346.9,
+   432.0
+  ],
+  [
+   400.2,
+   250.6,
+   434.3,
+   432.0
+  ],
+  [
+   487.7,
+   276.5,
+   521.8,
+   432.0
+  ],
+  [
+   575.1,
+   321.8,
+   609.2,
+   432.0
+  ],
+  [
+   662.5,
+   181.4,
+   696.6,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 6,
+  "derivation": "values [122, 48, 75, 84, 72, 88, 116], threshold 60 -> 6 above",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "North",
+    "West",
+    "Central",
+    "Coastal",
+    "East",
+    "Island",
+    "South"
+   ],
+   "series": [
+    "Footwear",
+    "Apparel"
+   ],
+   "values": {
+    "Footwear": [
+     116,
+     141,
+     113,
+     122,
+     85,
+     99,
+     30
+    ],
+    "Apparel": [
+     122,
+     48,
+     75,
+     84,
+     72,
+     88,
+     116
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#E45756",
+     "#F58518",
+     "#4C78A8",
+     "#54A24B",
+     "#B279A2",
+     "#9D755D",
+     "#72B7B2"
+    ],
+    "fontsize": 10,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 90
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

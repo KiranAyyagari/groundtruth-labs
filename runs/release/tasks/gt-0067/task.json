@@ -1,0 +1,160 @@
+{
+ "id": "gt-0067",
+ "seed": "7:67",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "hospital",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Add the shares of Pediatrics and Cardiology. What is the combined percentage?",
+ "answer": 51,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Pediatrics=32 + Cardiology=19 = 51",
+ "params": {
+  "s": "Share",
+  "c1": "Pediatrics",
+  "c2": "Cardiology",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Share of admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Share",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Cardiology",
+   "Pediatrics",
+   "Oncology",
+   "Neurology",
+   "Orthopedics"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    19,
+    32,
+    28,
+    13,
+    8
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#72B7B2",
+    "#E45756",
+    "#F58518",
+    "#B279A2",
+    "#9D755D",
+    "#54A24B",
+    "#4C78A8"
+   ],
+   "fontsize": 9,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 180
+  }
+ },
+ "spec_sha": "4bdeb32ac8b9c01109537b58d8732e62b9f4074192a52e5a04d31c6c17eb4326",
+ "evidence": [
+  "slice:Pediatrics",
+  "slice:Cardiology"
+ ],
+ "highlight": [
+  "slice:Pediatrics",
+  "slice:Cardiology"
+ ],
+ "highlight_boxes": [
+  [
+   233.4,
+   108.0,
+   469.8,
+   291.7
+  ],
+  [
+   124.2,
+   120.1,
+   297.0,
+   280.8
+  ]
+ ],
+ "twin": {
+  "answer": 42,
+  "derivation": "Pediatrics=23 + Cardiology=19 = 42",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Share of admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Share",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Cardiology",
+    "Pediatrics",
+    "Oncology",
+    "Neurology",
+    "Orthopedics"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     19,
+     23,
+     37,
+     13,
+     8
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#72B7B2",
+     "#E45756",
+     "#F58518",
+     "#B279A2",
+     "#9D755D",
+     "#54A24B",
+     "#4C78A8"
+    ],
+    "fontsize": 9,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 180
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

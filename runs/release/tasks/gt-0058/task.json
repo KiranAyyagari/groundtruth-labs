@@ -1,0 +1,244 @@
+{
+ "id": "gt-0058",
+ "seed": "7:58",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "hospital",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "Which ward has the highest admissions for the Outpatient series?",
+ "answer": "Oncology",
+ "answer_type": "category",
+ "options": [
+  "Emergency",
+  "Orthopedics",
+  "Surgery",
+  "Cardiology",
+  "Neurology",
+  "Oncology"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Emergency",
+   "Orthopedics",
+   "Surgery",
+   "Cardiology",
+   "Neurology",
+   "Oncology"
+  ]
+ },
+ "derivation": "highest: Oncology=131 (next Neurology=117)",
+ "params": {
+  "s": "Outpatient",
+  "mode": "highest",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "hospital",
+  "period_kind": "entity",
+  "title": "Patient admissions by ward",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Admissions (patients)",
+  "legend_title": "Series",
+  "unit": "patients",
+  "metric": "admissions",
+  "entity_singular": "ward",
+  "entity_plural": "wards",
+  "categories": [
+   "Emergency",
+   "Orthopedics",
+   "Surgery",
+   "Cardiology",
+   "Neurology",
+   "Oncology"
+  ],
+  "series": [
+   "Inpatient",
+   "Outpatient",
+   "Transfers"
+  ],
+  "values": {
+   "Inpatient": [
+    43,
+    122,
+    92,
+    140,
+    82,
+    129
+   ],
+   "Outpatient": [
+    23,
+    106,
+    82,
+    38,
+    117,
+    131
+   ],
+   "Transfers": [
+    78,
+    54,
+    89,
+    51,
+    29,
+    138
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#9D755D",
+    "#54A24B",
+    "#E45756",
+    "#F58518",
+    "#B279A2",
+    "#4C78A8",
+    "#72B7B2"
+   ],
+   "fontsize": 10,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 60
+  }
+ },
+ "spec_sha": "4f9cc0eba49e000a4c28d6a23566290fa807fc22149108ce36f5921566baaa31",
+ "evidence": [
+  "bar:Outpatient:Emergency",
+  "bar:Outpatient:Orthopedics",
+  "bar:Outpatient:Surgery",
+  "bar:Outpatient:Cardiology",
+  "bar:Outpatient:Neurology",
+  "bar:Outpatient:Oncology"
+ ],
+ "highlight": [
+  "bar:Outpatient:Emergency",
+  "bar:Outpatient:Orthopedics",
+  "bar:Outpatient:Surgery",
+  "bar:Outpatient:Cardiology",
+  "bar:Outpatient:Neurology",
+  "bar:Outpatient:Oncology"
+ ],
+ "highlight_boxes": [
+  [
+   133.4,
+   382.3,
+   160.0,
+   432.0
+  ],
+  [
+   235.4,
+   203.0,
+   262.0,
+   432.0
+  ],
+  [
+   337.4,
+   254.9,
+   364.0,
+   432.0
+  ],
+  [
+   439.4,
+   349.9,
+   466.0,
+   432.0
+  ],
+  [
+   541.4,
+   179.3,
+   568.0,
+   432.0
+  ],
+  [
+   643.4,
+   149.0,
+   670.0,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": "Neurology",
+  "derivation": "highest: Neurology=117 (next Orthopedics=106)",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "hospital",
+   "period_kind": "entity",
+   "title": "Patient admissions by ward",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Admissions (patients)",
+   "legend_title": "Series",
+   "unit": "patients",
+   "metric": "admissions",
+   "entity_singular": "ward",
+   "entity_plural": "wards",
+   "categories": [
+    "Emergency",
+    "Orthopedics",
+    "Surgery",
+    "Cardiology",
+    "Neurology",
+    "Oncology"
+   ],
+   "series": [
+    "Inpatient",
+    "Outpatient",
+    "Transfers"
+   ],
+   "values": {
+    "Inpatient": [
+     43,
+     122,
+     92,
+     140,
+     82,
+     129
+    ],
+    "Outpatient": [
+     23,
+     106,
+     82,
+     38,
+     117,
+     103
+    ],
+    "Transfers": [
+     78,
+     54,
+     89,
+     51,
+     29,
+     138
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#9D755D",
+     "#54A24B",
+     "#E45756",
+     "#F58518",
+     "#B279A2",
+     "#4C78A8",
+     "#72B7B2"
+    ],
+    "fontsize": 10,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 60
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "id": "gt-0074",
+ "seed": "7:74",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "logistics",
+ "template": "difference",
+ "reasoning": "arithmetic",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "What is the difference between Fresno and Austin for the Freight series, in thousand? (Fresno minus Austin)",
+ "answer": 18,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 10,
+ "space": {
+  "lo": 0,
+  "hi": 250
+ },
+ "derivation": "Fresno=72 minus Austin=54 = 18",
+ "params": {
+  "s": "Freight",
+  "c1": "Fresno",
+  "c2": "Austin",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Chicago",
+   "Boston",
+   "Fresno",
+   "Eugene",
+   "Austin",
+   "Gary"
+  ],
+  "series": [
+   "Ground",
+   "Air",
+   "Freight"
+  ],
+  "values": {
+   "Ground": [
+    31,
+    17,
+    62,
+    73,
+    70,
+    23
+   ],
+   "Air": [
+    18,
+    50,
+    64,
+    32,
+    27,
+    57
+   ],
+   "Freight": [
+    38,
+    30,
+    72,
+    15,
+    54,
+    22
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#4C78A8",
+    "#9D755D",
+    "#54A24B",
+    "#F58518",
+    "#B279A2",
+    "#72B7B2",
+    "#E45756"
+   ],
+   "fontsize": 9,
+   "ymax": 250,
+   "ystep": 50,
+   "startangle": 30
+  }
+ },
+ "spec_sha": "b9829817ce5196b66a0ce398669d4b16f2fa8f61c76429235f67ba09453e85dd",
+ "evidence": [
+  "bar:Freight:Fresno",
+  "bar:Freight:Austin"
+ ],
+ "highlight": [
+  "bar:Freight:Fresno",
+  "bar:Freight:Austin"
+ ],
+ "highlight_boxes": [
+  [
+   319.1,
+   158.3,
+   382.3,
+   257.8
+  ],
+  [
+   523.1,
+   223.3,
+   586.3,
+   297.9
+  ]
+ ],
+ "twin": {
+  "answer": 64,
+  "derivation": "Fresno=98 minus Austin=34 = 64",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Chicago",
+    "Boston",
+    "Fresno",
+    "Eugene",
+    "Austin",
+    "Gary"
+   ],
+   "series": [
+    "Ground",
+    "Air",
+    "Freight"
+   ],
+   "values": {
+    "Ground": [
+     31,
+     17,
+     62,
+     73,
+     70,
+     23
+    ],
+    "Air": [
+     18,
+     50,
+     64,
+     32,
+     27,
+     57
+    ],
+    "Freight": [
+     38,
+     30,
+     98,
+     15,
+     34,
+     22
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#4C78A8",
+     "#9D755D",
+     "#54A24B",
+     "#F58518",
+     "#B279A2",
+     "#72B7B2",
+     "#E45756"
+    ],
+    "fontsize": 9,
+    "ymax": 250,
+    "ystep": 50,
+    "startangle": 30
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

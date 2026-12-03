@@ -1,0 +1,249 @@
+{
+ "id": "gt-0017",
+ "seed": "7:16",
+ "family": "chart",
+ "kind": "line",
+ "theme": "saas",
+ "template": "threshold_count",
+ "reasoning": "counting",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Count the periods for the Resolved series whose value is greater than 77.",
+ "answer": 3,
+ "answer_type": "integer",
+ "options": null,
+ "tolerance": 0,
+ "space": {
+  "lo": 0,
+  "hi": 6
+ },
+ "derivation": "values [69, 85, 138, 26, 40, 105], threshold 77 -> 3 above",
+ "params": {
+  "s": "Resolved",
+  "t": 77,
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "saas",
+  "period_kind": "period",
+  "title": "Tickets by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Series",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "series": [
+   "Resolved",
+   "Escalated"
+  ],
+  "values": {
+   "Resolved": [
+    69,
+    85,
+    138,
+    26,
+    40,
+    105
+   ],
+   "Escalated": [
+    37,
+    46,
+    74,
+    89,
+    98,
+    126
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#B279A2",
+    "#72B7B2",
+    "#9D755D",
+    "#4C78A8",
+    "#54A24B",
+    "#F58518",
+    "#E45756"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 240
+  }
+ },
+ "spec_sha": "a4e83ed873211054fd0e2e0a0169deee022c26624065b7466c1ca8d2fb866e99",
+ "evidence": [
+  "pt:Resolved:Jan",
+  "pt:Resolved:Feb",
+  "pt:Resolved:Mar",
+  "pt:Resolved:Apr",
+  "pt:Resolved:May",
+  "pt:Resolved:Jun"
+ ],
+ "highlight": [
+  "pt:Resolved:Jan",
+  "pt:Resolved:Feb",
+  "pt:Resolved:Mar",
+  "pt:Resolved:Apr",
+  "pt:Resolved:May",
+  "pt:Resolved:Jun"
+ ],
+ "highlight_boxes": [
+  [
+   90.6,
+   86.4,
+   182.4,
+   432.0
+  ],
+  [
+   127.5,
+   257.0,
+   145.5,
+   270.9
+  ],
+  [
+   192.6,
+   86.4,
+   284.4,
+   432.0
+  ],
+  [
+   229.5,
+   222.4,
+   247.5,
+   236.3
+  ],
+  [
+   294.6,
+   86.4,
+   386.4,
+   432.0
+  ],
+  [
+   327.0,
+   107.9,
+   354.0,
+   121.8
+  ],
+  [
+   396.6,
+   86.4,
+   488.4,
+   432.0
+  ],
+  [
+   433.5,
+   349.9,
+   451.5,
+   363.7
+  ],
+  [
+   498.6,
+   86.4,
+   590.4,
+   432.0
+  ],
+  [
+   535.5,
+   319.6,
+   553.5,
+   333.5
+  ],
+  [
+   600.6,
+   86.4,
+   692.4,
+   432.0
+  ],
+  [
+   633.0,
+   179.2,
+   660.0,
+   193.1
+  ]
+ ],
+ "twin": {
+  "answer": 4,
+  "derivation": "values [69, 85, 138, 26, 125, 105], threshold 77 -> 4 above",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "saas",
+   "period_kind": "period",
+   "title": "Tickets by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Series",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    "Resolved",
+    "Escalated"
+   ],
+   "values": {
+    "Resolved": [
+     69,
+     85,
+     138,
+     26,
+     125,
+     105
+    ],
+    "Escalated": [
+     37,
+     46,
+     74,
+     89,
+     98,
+     126
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#B279A2",
+     "#72B7B2",
+     "#9D755D",
+     "#4C78A8",
+     "#54A24B",
+     "#F58518",
+     "#E45756"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 240
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

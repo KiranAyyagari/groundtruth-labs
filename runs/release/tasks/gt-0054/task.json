@@ -1,0 +1,230 @@
+{
+ "id": "gt-0054",
+ "seed": "7:54",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "logistics",
+ "template": "total",
+ "reasoning": "aggregation",
+ "difficulty": 4,
+ "labeled": false,
+ "question": "What is the total parcels shipped for the Freight series across all depots, in thousand?",
+ "answer": 494,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 20,
+ "space": {
+  "lo": 0,
+  "hi": 200
+ },
+ "derivation": "104 + 69 + 76 + 45 + 31 + 169 = 494",
+ "params": {
+  "s": "Freight",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Chicago",
+   "Gary",
+   "Denver",
+   "Austin",
+   "Fresno",
+   "Eugene"
+  ],
+  "series": [
+   "Ground",
+   "Air",
+   "Freight"
+  ],
+  "values": {
+   "Ground": [
+    105,
+    33,
+    117,
+    30,
+    114,
+    144
+   ],
+   "Air": [
+    132,
+    78,
+    123,
+    119,
+    173,
+    82
+   ],
+   "Freight": [
+    104,
+    69,
+    76,
+    45,
+    31,
+    169
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#54A24B",
+    "#72B7B2",
+    "#9D755D",
+    "#E45756",
+    "#4C78A8",
+    "#B279A2",
+    "#F58518"
+   ],
+   "fontsize": 9,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 120
+  }
+ },
+ "spec_sha": "bb5312adb761f616bd759abbc87766aa0cf9550589a75ebb3ad3499c531337c8",
+ "evidence": [
+  "bar:Freight:Chicago",
+  "bar:Freight:Gary",
+  "bar:Freight:Denver",
+  "bar:Freight:Austin",
+  "bar:Freight:Fresno",
+  "bar:Freight:Eugene"
+ ],
+ "highlight": [
+  "bar:Freight:Chicago",
+  "bar:Freight:Gary",
+  "bar:Freight:Denver",
+  "bar:Freight:Austin",
+  "bar:Freight:Fresno",
+  "bar:Freight:Eugene"
+ ],
+ "highlight_boxes": [
+  [
+   160.0,
+   252.3,
+   186.5,
+   432.0
+  ],
+  [
+   262.0,
+   312.8,
+   288.5,
+   432.0
+  ],
+  [
+   364.0,
+   300.7,
+   390.5,
+   432.0
+  ],
+  [
+   466.0,
+   354.2,
+   492.5,
+   432.0
+  ],
+  [
+   568.0,
+   378.4,
+   594.5,
+   432.0
+  ],
+  [
+   670.0,
+   140.0,
+   696.5,
+   432.0
+  ]
+ ],
+ "twin": {
+  "answer": 591,
+  "derivation": "104 + 166 + 76 + 45 + 31 + 169 = 591",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Chicago",
+    "Gary",
+    "Denver",
+    "Austin",
+    "Fresno",
+    "Eugene"
+   ],
+   "series": [
+    "Ground",
+    "Air",
+    "Freight"
+   ],
+   "values": {
+    "Ground": [
+     105,
+     33,
+     117,
+     30,
+     114,
+     144
+    ],
+    "Air": [
+     132,
+     78,
+     123,
+     119,
+     173,
+     82
+    ],
+    "Freight": [
+     104,
+     166,
+     76,
+     45,
+     31,
+     169
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#54A24B",
+     "#72B7B2",
+     "#9D755D",
+     "#E45756",
+     "#4C78A8",
+     "#B279A2",
+     "#F58518"
+    ],
+    "fontsize": 9,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 120
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

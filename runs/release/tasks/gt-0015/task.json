@@ -1,0 +1,176 @@
+{
+ "id": "gt-0015",
+ "seed": "7:14",
+ "family": "chart",
+ "kind": "pie",
+ "theme": "saas",
+ "template": "subset_sum",
+ "reasoning": "aggregation",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Add the shares of Mobile and Alerts. What is the combined percentage?",
+ "answer": 29,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 100
+ },
+ "derivation": "Mobile=19 + Alerts=10 = 29",
+ "params": {
+  "s": "Share",
+  "c1": "Mobile",
+  "c2": "Alerts",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "pie",
+  "theme": "saas",
+  "period_kind": "entity",
+  "title": "Share of tickets by product",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Tickets (tickets)",
+  "legend_title": "Share",
+  "unit": "tickets",
+  "metric": "tickets",
+  "entity_singular": "product",
+  "entity_plural": "products",
+  "categories": [
+   "Sync",
+   "Mobile",
+   "Alerts",
+   "Login",
+   "Reports",
+   "Search"
+  ],
+  "series": [
+   "Share"
+  ],
+  "values": {
+   "Share": [
+    13,
+    19,
+    10,
+    28,
+    23,
+    7
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#B279A2",
+    "#72B7B2",
+    "#54A24B",
+    "#4C78A8",
+    "#E45756",
+    "#9D755D"
+   ],
+   "fontsize": 11,
+   "ymax": 100,
+   "ystep": 25,
+   "startangle": 255
+  }
+ },
+ "spec_sha": "64318c3f3f3f32486064bb38e272aa8eee548d7d2a1f4c521578e46e07355d90",
+ "evidence": [
+  "slice:Mobile",
+  "slice:Alerts"
+ ],
+ "highlight": [
+  "slice:Mobile",
+  "slice:Alerts"
+ ],
+ "highlight_boxes": [
+  [
+   124.2,
+   169.3,
+   297.0,
+   362.5
+  ],
+  [
+   152.3,
+   259.8,
+   187.3,
+   275.1
+  ],
+  [
+   165.0,
+   113.0,
+   297.0,
+   280.8
+  ],
+  [
+   212.1,
+   164.5,
+   247.1,
+   179.8
+  ]
+ ],
+ "twin": {
+  "answer": 16,
+  "derivation": "Mobile=6 + Alerts=10 = 16",
+  "spec": {
+   "family": "chart",
+   "kind": "pie",
+   "theme": "saas",
+   "period_kind": "entity",
+   "title": "Share of tickets by product",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Tickets (tickets)",
+   "legend_title": "Share",
+   "unit": "tickets",
+   "metric": "tickets",
+   "entity_singular": "product",
+   "entity_plural": "products",
+   "categories": [
+    "Sync",
+    "Mobile",
+    "Alerts",
+    "Login",
+    "Reports",
+    "Search"
+   ],
+   "series": [
+    "Share"
+   ],
+   "values": {
+    "Share": [
+     13,
+     6,
+     10,
+     28,
+     23,
+     20
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#B279A2",
+     "#72B7B2",
+     "#54A24B",
+     "#4C78A8",
+     "#E45756",
+     "#9D755D"
+    ],
+    "fontsize": 11,
+    "ymax": 100,
+    "ystep": 25,
+    "startangle": 255
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

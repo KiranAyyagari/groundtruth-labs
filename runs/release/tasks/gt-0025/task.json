@@ -1,0 +1,199 @@
+{
+ "id": "gt-0025",
+ "seed": "7:24",
+ "family": "chart",
+ "kind": "line",
+ "theme": "retail",
+ "template": "compare",
+ "reasoning": "comparison",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Which is higher for the Footwear series: Q1 '25 or Q1 '24?",
+ "answer": "Q1 '25",
+ "answer_type": "category",
+ "options": [
+  "Q1 '25",
+  "Q1 '24"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Q1 '25",
+   "Q1 '24"
+  ]
+ },
+ "derivation": "Q1 '25=144, Q1 '24=49 -> Q1 '25",
+ "params": {
+  "s": "Footwear",
+  "c1": "Q1 '25",
+  "c2": "Q1 '24",
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "retail",
+  "period_kind": "period",
+  "title": "Revenue by quarter",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Q1 '24",
+   "Q2 '24",
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25"
+  ],
+  "series": [
+   "Footwear",
+   "Apparel"
+  ],
+  "values": {
+   "Footwear": [
+    49,
+    72,
+    95,
+    117,
+    144,
+    153
+   ],
+   "Apparel": [
+    28,
+    41,
+    60,
+    80,
+    89,
+    105
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#E45756",
+    "#54A24B",
+    "#F58518",
+    "#4C78A8",
+    "#9D755D",
+    "#72B7B2",
+    "#B279A2"
+   ],
+   "fontsize": 9,
+   "ymax": 175,
+   "ystep": 25,
+   "startangle": 165
+  }
+ },
+ "spec_sha": "daed67ca04250d028d6eaab48927c70e536bdddd455ad581f42c9b7432421cfa",
+ "evidence": [
+  "pt:Footwear:Q1 '25",
+  "pt:Footwear:Q1 '24"
+ ],
+ "highlight": [
+  "pt:Footwear:Q1 '25",
+  "pt:Footwear:Q1 '24"
+ ],
+ "highlight_boxes": [
+  [
+   498.6,
+   86.4,
+   590.4,
+   432.0
+  ],
+  [
+   534.0,
+   124.4,
+   555.0,
+   135.5
+  ],
+  [
+   90.6,
+   86.4,
+   182.4,
+   432.0
+  ],
+  [
+   129.5,
+   312.0,
+   143.5,
+   323.1
+  ]
+ ],
+ "twin": {
+  "answer": "Q1 '24",
+  "derivation": "Q1 '25=27, Q1 '24=49 -> Q1 '24",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "retail",
+   "period_kind": "period",
+   "title": "Revenue by quarter",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25"
+   ],
+   "series": [
+    "Footwear",
+    "Apparel"
+   ],
+   "values": {
+    "Footwear": [
+     49,
+     72,
+     95,
+     117,
+     27,
+     153
+    ],
+    "Apparel": [
+     28,
+     41,
+     60,
+     80,
+     89,
+     105
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#E45756",
+     "#54A24B",
+     "#F58518",
+     "#4C78A8",
+     "#9D755D",
+     "#72B7B2",
+     "#B279A2"
+    ],
+    "fontsize": 9,
+    "ymax": 175,
+    "ystep": 25,
+    "startangle": 165
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

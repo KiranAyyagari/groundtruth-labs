@@ -1,0 +1,198 @@
+{
+ "id": "gt-0075",
+ "seed": "7:75",
+ "family": "chart",
+ "kind": "stacked_bar",
+ "theme": "logistics",
+ "template": "total",
+ "reasoning": "aggregation",
+ "difficulty": 3,
+ "labeled": false,
+ "question": "Add up every bar or point for the Air series. What is the sum in thousand?",
+ "answer": 195,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 8,
+ "space": {
+  "lo": 0,
+  "hi": 140
+ },
+ "derivation": "23 + 45 + 17 + 52 + 58 = 195",
+ "params": {
+  "s": "Air",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "stacked_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Eugene",
+   "Austin",
+   "Boston",
+   "Gary",
+   "Fresno"
+  ],
+  "series": [
+   "Ground",
+   "Air"
+  ],
+  "values": {
+   "Ground": [
+    25,
+    73,
+    17,
+    36,
+    43
+   ],
+   "Air": [
+    23,
+    45,
+    17,
+    52,
+    58
+   ]
+  },
+  "style": {
+   "labeled": false,
+   "grid": true,
+   "palette": [
+    "#B279A2",
+    "#F58518",
+    "#4C78A8",
+    "#E45756",
+    "#54A24B",
+    "#72B7B2",
+    "#9D755D"
+   ],
+   "fontsize": 10,
+   "ymax": 140,
+   "ystep": 20,
+   "startangle": 210
+  }
+ },
+ "spec_sha": "f2e95875f5c6549cc3b249bec9465ff9caea628c8a109093eb152c2e023007ba",
+ "evidence": [
+  "bar:Air:Eugene",
+  "bar:Air:Austin",
+  "bar:Air:Boston",
+  "bar:Air:Gary",
+  "bar:Air:Fresno"
+ ],
+ "highlight": [
+  "bar:Air:Eugene",
+  "bar:Air:Austin",
+  "bar:Air:Boston",
+  "bar:Air:Gary",
+  "bar:Air:Fresno"
+ ],
+ "highlight_boxes": [
+  [
+   121.0,
+   313.5,
+   196.9,
+   370.3
+  ],
+  [
+   243.4,
+   140.7,
+   319.3,
+   251.8
+  ],
+  [
+   365.8,
+   348.1,
+   441.7,
+   390.0
+  ],
+  [
+   488.2,
+   214.8,
+   564.1,
+   343.1
+  ],
+  [
+   610.6,
+   182.7,
+   686.5,
+   325.9
+  ]
+ ],
+ "twin": {
+  "answer": 178,
+  "derivation": "23 + 40 + 17 + 52 + 46 = 178",
+  "spec": {
+   "family": "chart",
+   "kind": "stacked_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Eugene",
+    "Austin",
+    "Boston",
+    "Gary",
+    "Fresno"
+   ],
+   "series": [
+    "Ground",
+    "Air"
+   ],
+   "values": {
+    "Ground": [
+     25,
+     73,
+     17,
+     36,
+     43
+    ],
+    "Air": [
+     23,
+     40,
+     17,
+     52,
+     46
+    ]
+   },
+   "style": {
+    "labeled": false,
+    "grid": true,
+    "palette": [
+     "#B279A2",
+     "#F58518",
+     "#4C78A8",
+     "#E45756",
+     "#54A24B",
+     "#72B7B2",
+     "#9D755D"
+    ],
+    "fontsize": 10,
+    "ymax": 140,
+    "ystep": 20,
+    "startangle": 210
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

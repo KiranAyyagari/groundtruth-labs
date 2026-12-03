@@ -1,0 +1,304 @@
+{
+ "id": "gt-0006",
+ "seed": "7:5",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "retail",
+ "template": "extremum",
+ "reasoning": "comparison",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Find the region with the highest value for the Footwear series.",
+ "answer": "South",
+ "answer_type": "category",
+ "options": [
+  "North",
+  "West",
+  "South",
+  "Coastal",
+  "Central",
+  "Island",
+  "East"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "North",
+   "West",
+   "South",
+   "Coastal",
+   "Central",
+   "Island",
+   "East"
+  ]
+ },
+ "derivation": "highest: South=135 (next Island=92)",
+ "params": {
+  "s": "Footwear",
+  "mode": "highest",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "retail",
+  "period_kind": "entity",
+  "title": "Quarterly revenue by region",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Revenue ($K)",
+  "legend_title": "Series",
+  "unit": "$K",
+  "metric": "revenue",
+  "entity_singular": "region",
+  "entity_plural": "regions",
+  "categories": [
+   "North",
+   "West",
+   "South",
+   "Coastal",
+   "Central",
+   "Island",
+   "East"
+  ],
+  "series": [
+   "Accessories",
+   "Footwear",
+   "Apparel"
+  ],
+  "values": {
+   "Accessories": [
+    70,
+    45,
+    141,
+    128,
+    76,
+    32,
+    80
+   ],
+   "Footwear": [
+    59,
+    83,
+    135,
+    86,
+    68,
+    92,
+    53
+   ],
+   "Apparel": [
+    80,
+    123,
+    119,
+    42,
+    99,
+    49,
+    55
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": false,
+   "palette": [
+    "#72B7B2",
+    "#9D755D",
+    "#E45756",
+    "#54A24B",
+    "#F58518",
+    "#4C78A8",
+    "#B279A2"
+   ],
+   "fontsize": 11,
+   "ymax": 160,
+   "ystep": 20,
+   "startangle": 180
+  }
+ },
+ "spec_sha": "0daff95c4f4b2d12971e24f305ddf6d3633014f6cb89720d05be89aab382e8c9",
+ "evidence": [
+  "bar:Footwear:North",
+  "bar:Footwear:West",
+  "bar:Footwear:South",
+  "bar:Footwear:Coastal",
+  "bar:Footwear:Central",
+  "bar:Footwear:Island",
+  "bar:Footwear:East"
+ ],
+ "highlight": [
+  "bar:Footwear:North",
+  "bar:Footwear:West",
+  "bar:Footwear:South",
+  "bar:Footwear:Coastal",
+  "bar:Footwear:Central",
+  "bar:Footwear:Island",
+  "bar:Footwear:East"
+ ],
+ "highlight_boxes": [
+  [
+   126.6,
+   304.6,
+   149.3,
+   432.0
+  ],
+  [
+   129.0,
+   286.5,
+   147.0,
+   300.4
+  ],
+  [
+   214.0,
+   252.7,
+   236.8,
+   432.0
+  ],
+  [
+   216.4,
+   234.7,
+   234.4,
+   248.6
+  ],
+  [
+   301.4,
+   140.4,
+   324.2,
+   432.0
+  ],
+  [
+   299.3,
+   122.4,
+   326.3,
+   136.3
+  ],
+  [
+   388.9,
+   246.2,
+   411.6,
+   432.0
+  ],
+  [
+   391.2,
+   228.2,
+   409.2,
+   242.1
+  ],
+  [
+   476.3,
+   285.1,
+   499.0,
+   432.0
+  ],
+  [
+   478.7,
+   267.1,
+   496.7,
+   281.0
+  ],
+  [
+   563.7,
+   233.3,
+   586.5,
+   432.0
+  ],
+  [
+   566.1,
+   215.2,
+   584.1,
+   229.1
+  ],
+  [
+   651.2,
+   317.5,
+   673.9,
+   432.0
+  ],
+  [
+   653.5,
+   299.5,
+   671.5,
+   313.4
+  ]
+ ],
+ "twin": {
+  "answer": "Coastal",
+  "derivation": "highest: Coastal=127 (next South=117)",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "retail",
+   "period_kind": "entity",
+   "title": "Quarterly revenue by region",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Revenue ($K)",
+   "legend_title": "Series",
+   "unit": "$K",
+   "metric": "revenue",
+   "entity_singular": "region",
+   "entity_plural": "regions",
+   "categories": [
+    "North",
+    "West",
+    "South",
+    "Coastal",
+    "Central",
+    "Island",
+    "East"
+   ],
+   "series": [
+    "Accessories",
+    "Footwear",
+    "Apparel"
+   ],
+   "values": {
+    "Accessories": [
+     70,
+     45,
+     141,
+     128,
+     76,
+     32,
+     80
+    ],
+    "Footwear": [
+     59,
+     83,
+     117,
+     127,
+     68,
+     92,
+     53
+    ],
+    "Apparel": [
+     80,
+     123,
+     119,
+     42,
+     99,
+     49,
+     55
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": false,
+    "palette": [
+     "#72B7B2",
+     "#9D755D",
+     "#E45756",
+     "#54A24B",
+     "#F58518",
+     "#4C78A8",
+     "#B279A2"
+    ],
+    "fontsize": 11,
+    "ymax": 160,
+    "ystep": 20,
+    "startangle": 180
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

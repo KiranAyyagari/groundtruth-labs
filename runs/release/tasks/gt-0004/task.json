@@ -1,0 +1,240 @@
+{
+ "id": "gt-0004",
+ "seed": "7:3",
+ "family": "chart",
+ "kind": "grouped_bar",
+ "theme": "logistics",
+ "template": "rank_k",
+ "reasoning": "multi-step",
+ "difficulty": 3,
+ "labeled": true,
+ "question": "Which depot has the second-highest parcels shipped for the Air series?",
+ "answer": "Austin",
+ "answer_type": "category",
+ "options": [
+  "Austin",
+  "Fresno",
+  "Boston",
+  "Gary",
+  "Denver"
+ ],
+ "tolerance": 0,
+ "space": {
+  "options": [
+   "Austin",
+   "Fresno",
+   "Boston",
+   "Gary",
+   "Denver"
+  ]
+ },
+ "derivation": "order: Denver=129 > Austin=114 > Gary=85 > Fresno=65 > Boston=31",
+ "params": {
+  "s": "Air",
+  "k": 2,
+  "v": 0
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "grouped_bar",
+  "theme": "logistics",
+  "period_kind": "entity",
+  "title": "Parcels shipped by depot",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "depot",
+  "entity_plural": "depots",
+  "categories": [
+   "Austin",
+   "Fresno",
+   "Boston",
+   "Gary",
+   "Denver"
+  ],
+  "series": [
+   "Freight",
+   "Air"
+  ],
+  "values": {
+   "Freight": [
+    155,
+    147,
+    40,
+    172,
+    61
+   ],
+   "Air": [
+    114,
+    65,
+    31,
+    85,
+    129
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#9D755D",
+    "#54A24B",
+    "#72B7B2",
+    "#E45756",
+    "#F58518",
+    "#B279A2",
+    "#4C78A8"
+   ],
+   "fontsize": 9,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 120
+  }
+ },
+ "spec_sha": "cd0375db5abdbac99cb821d7805beed8f23ca02b4122da3d6809b6e30713a463",
+ "evidence": [
+  "bar:Air:Austin",
+  "bar:Air:Fresno",
+  "bar:Air:Boston",
+  "bar:Air:Gary",
+  "bar:Air:Denver"
+ ],
+ "highlight": [
+  "bar:Air:Austin",
+  "bar:Air:Fresno",
+  "bar:Air:Boston",
+  "bar:Air:Gary",
+  "bar:Air:Denver"
+ ],
+ "highlight_boxes": [
+  [
+   158.9,
+   235.0,
+   206.7,
+   432.0
+  ],
+  [
+   172.3,
+   219.7,
+   193.3,
+   230.9
+  ],
+  [
+   281.3,
+   319.7,
+   329.1,
+   432.0
+  ],
+  [
+   298.2,
+   304.4,
+   312.2,
+   315.5
+  ],
+  [
+   403.7,
+   378.4,
+   451.5,
+   432.0
+  ],
+  [
+   420.6,
+   363.2,
+   434.6,
+   374.3
+  ],
+  [
+   526.1,
+   285.1,
+   573.9,
+   432.0
+  ],
+  [
+   543.0,
+   269.9,
+   557.0,
+   281.0
+  ],
+  [
+   648.5,
+   209.1,
+   696.3,
+   432.0
+  ],
+  [
+   661.9,
+   193.8,
+   682.9,
+   204.9
+  ]
+ ],
+ "twin": {
+  "answer": "Fresno",
+  "derivation": "order: Denver=129 > Fresno=106 > Gary=85 > Boston=31 > Austin=22",
+  "spec": {
+   "family": "chart",
+   "kind": "grouped_bar",
+   "theme": "logistics",
+   "period_kind": "entity",
+   "title": "Parcels shipped by depot",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "depot",
+   "entity_plural": "depots",
+   "categories": [
+    "Austin",
+    "Fresno",
+    "Boston",
+    "Gary",
+    "Denver"
+   ],
+   "series": [
+    "Freight",
+    "Air"
+   ],
+   "values": {
+    "Freight": [
+     155,
+     147,
+     40,
+     172,
+     61
+    ],
+    "Air": [
+     22,
+     106,
+     31,
+     85,
+     129
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#9D755D",
+     "#54A24B",
+     "#72B7B2",
+     "#E45756",
+     "#F58518",
+     "#B279A2",
+     "#4C78A8"
+    ],
+    "fontsize": 9,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 120
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "gt-0003",
+ "seed": "7:2",
+ "family": "chart",
+ "kind": "line",
+ "theme": "logistics",
+ "template": "lookup",
+ "reasoning": "perception",
+ "difficulty": 2,
+ "labeled": true,
+ "question": "Read the value of Jun for the Air series from the chart, in thousand.",
+ "answer": 84,
+ "answer_type": "number",
+ "options": null,
+ "tolerance": 4,
+ "space": {
+  "lo": 0,
+  "hi": 200
+ },
+ "derivation": "Air[Jun] = 84",
+ "params": {
+  "s": "Air",
+  "c": "Jun",
+  "v": 1
+ },
+ "spec": {
+  "family": "chart",
+  "kind": "line",
+  "theme": "logistics",
+  "period_kind": "period",
+  "title": "Parcels shipped by month",
+  "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+  "ylabel": "Parcels shipped (thousand)",
+  "legend_title": "Series",
+  "unit": "thousand",
+  "metric": "parcels shipped",
+  "entity_singular": "period",
+  "entity_plural": "periods",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul"
+  ],
+  "series": [
+   "Air",
+   "Ground",
+   "Freight"
+  ],
+  "values": {
+   "Air": [
+    155,
+    149,
+    140,
+    31,
+    102,
+    84,
+    81
+   ],
+   "Ground": [
+    31,
+    61,
+    84,
+    114,
+    134,
+    149,
+    177
+   ],
+   "Freight": [
+    119,
+    102,
+    174,
+    140,
+    159,
+    33,
+    38
+   ]
+  },
+  "style": {
+   "labeled": true,
+   "grid": true,
+   "palette": [
+    "#F58518",
+    "#54A24B",
+    "#9D755D",
+    "#72B7B2",
+    "#4C78A8",
+    "#B279A2",
+    "#E45756"
+   ],
+   "fontsize": 10,
+   "ymax": 200,
+   "ystep": 25,
+   "startangle": 60
+  }
+ },
+ "spec_sha": "4994f5087bb02d1869c3f0adf8a6156270030bf7176e0866d2721ff0af706dca",
+ "evidence": [
+  "pt:Air:Jun"
+ ],
+ "highlight": [
+  "pt:Air:Jun"
+ ],
+ "highlight_boxes": [
+  [
+   527.0,
+   86.4,
+   605.7,
+   432.0
+  ],
+  [
+   558.4,
+   262.3,
+   574.4,
+   274.8
+  ]
+ ],
+ "twin": {
+  "answer": 129,
+  "derivation": "Air[Jun] = 129",
+  "spec": {
+   "family": "chart",
+   "kind": "line",
+   "theme": "logistics",
+   "period_kind": "period",
+   "title": "Parcels shipped by month",
+   "subtitle": "Synthetic benchmark data - GroundTruth Labs",
+   "ylabel": "Parcels shipped (thousand)",
+   "legend_title": "Series",
+   "unit": "thousand",
+   "metric": "parcels shipped",
+   "entity_singular": "period",
+   "entity_plural": "periods",
+   "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "series": [
+    "Air",
+    "Ground",
+    "Freight"
+   ],
+   "values": {
+    "Air": [
+     155,
+     149,
+     140,
+     31,
+     102,
+     129,
+     81
+    ],
+    "Ground": [
+     31,
+     61,
+     84,
+     114,
+     134,
+     149,
+     177
+    ],
+    "Freight": [
+     119,
+     102,
+     174,
+     140,
+     159,
+     33,
+     38
+    ]
+   },
+   "style": {
+    "labeled": true,
+    "grid": true,
+    "palette": [
+     "#F58518",
+     "#54A24B",
+     "#9D755D",
+     "#72B7B2",
+     "#4C78A8",
+     "#B279A2",
+     "#E45756"
+    ],
+    "fontsize": 10,
+    "ymax": 200,
+    "ystep": 25,
+    "startangle": 60
+   }
+  }
+ },
+ "files": {
+  "image": "image.png",
+  "twin": "twin.png",
+  "ablated": "ablated.png",
+  "card": "card.png"
+ }
+}
